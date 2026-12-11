@@ -68,6 +68,10 @@ dl div{background:var(--white);padding:14px 18px;border-left:6px solid var(--tea
 dt{font:800 1.1rem var(--serif)}dd{margin:2px 0 0;color:var(--muted);font-size:.95rem}
 footer{background:var(--navy);color:#C9D3E6;padding:40px 0 56px;font-size:.9rem}footer a{color:var(--amber)}
 @media(max-width:560px){section{padding:44px 0}.hero .w{padding-top:56px;padding-bottom:56px}.btn{margin-bottom:10px}}
+
+.brandfix{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:40;background:#071833;color:#FFC247;border:1.5px solid #FFC247;border-radius:999px;padding:7px 14px;font:italic 600 .85rem Fraunces,Georgia,serif;text-decoration:none;box-shadow:0 2px 10px #0006}
+.brandfix:hover{background:#FFC247;color:#071833}
+@media print{.brandfix{display:none}}
 </style>
 </head>
 <body>
@@ -225,5 +229,6 @@ function photo(el,title,big,cb){fetch("https://en.wikipedia.org/api/rest_v1/page
 document.querySelectorAll(".ph").forEach(function(el){photo(el,el.dataset.w,false);});
 photo(document.getElementById("hero"),"Pavagada_Solar_Park",true,function(d){var u=d.content_urls&&d.content_urls.desktop.page;document.getElementById("heroCr").innerHTML="Photo: <a href='"+u+"' target='_blank' rel='noopener'>"+d.title+" (Wikipedia)</a>";});
 </script>
+<a class="brandfix" href="mailto:vinayvastard777@gmail.com" aria-label="Crafted by Vinay Vastrad">Crafted by Vinay Vastrad</a>
 </body>
 </html>
