@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Urja Desk: learn renewable energy and track India's clean energy tenders</title>
+<title>Urja Desk by Vinay Vastrad: renewable energy guide and tender board</title>
 <meta name="description" content="A plain-language guide to renewable energy in India, plus a tender board for SECI, NTPC Green, NHPC, NLC and state solar, wind, BESS, FDRE and green hydrogen tenders.">
 <meta name="theme-color" content="#071833">
-<meta property="og:title" content="Urja Desk">
+<meta property="og:title" content="Urja Desk by Vinay Vastrad">
 <meta property="og:description" content="Learn renewable energy and track India's clean energy tenders in one place.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%23071833'/%3E%3Ccircle cx='24' cy='19' r='8' fill='%23FFC247'/%3E%3Cpath d='M8 38L15 28H33L40 38Z' fill='%231455C0'/%3E%3C/svg%3E">
@@ -21,7 +21,7 @@ body{margin:0;background:#071833;font-family:"Instrument Sans","Segoe UI",system
 .s-skip{position:absolute;left:-999px;top:0;background:#FFC247;color:#071833;padding:8px 14px;z-index:99}.s-skip:focus{left:8px;top:8px}
 #site{position:sticky;top:0;z-index:50;background:#071833;color:#fff;padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));box-shadow:0 2px 12px #0006}
 .s-row{max-width:1140px;margin:0 auto;display:flex;align-items:center;gap:12px;min-height:52px}
-.s-brand{font:800 1.2rem Fraunces,Georgia,serif;color:#FFC247;text-decoration:none;white-space:nowrap}.s-by{margin-right:auto;font:italic 600 .8rem Fraunces,Georgia,serif;color:#C9D3E6;white-space:nowrap}@media(max-width:700px){.s-by{display:none}.s-brand{margin-right:auto}}
+.s-brand{display:flex;flex-direction:column;line-height:1.1;margin-right:auto;text-decoration:none;white-space:nowrap}.s-n{font:800 1.2rem Fraunces,Georgia,serif;color:#FFC247}.s-by{font:italic 600 .78rem Fraunces,Georgia,serif;color:#C9D3E6;margin-top:2px}
 #subnav a[aria-current="true"]{color:#FFC247;font-weight:600}
 .s-main{display:flex;gap:6px}
 .s-main a{color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:7px 14px;border-radius:999px;border:1.5px solid transparent;white-space:nowrap}
@@ -36,7 +36,13 @@ body{margin:0;background:#071833;font-family:"Instrument Sans","Segoe UI",system
 #tenders #tabs{top:var(--nav-h,56px)}
 #tenders .bar{top:calc(var(--nav-h,56px) + var(--tabs-h,0px))}
 #tenders details.t{scroll-margin-top:calc(var(--nav-h,56px) + var(--tabs-h,0px) + 90px)}
-@media(max-width:480px){.s-brand{font-size:1.05rem}.s-main a{padding:6px 10px;font-size:.85rem}}
+
+.brandfix{position:fixed;left:max(12px,env(safe-area-inset-left,0px));bottom:calc(env(safe-area-inset-bottom,0px) + 12px);z-index:60;background:#071833;color:#FFC247;border:1.5px solid #FFC247;border-radius:999px;padding:7px 14px;font:italic 600 .85rem Fraunces,Georgia,serif;text-decoration:none;box-shadow:0 2px 10px #0006;animation:bfloat 3.2s ease-in-out infinite}
+.brandfix:hover{background:#FFC247;color:#071833}
+@keyframes bfloat{50%{transform:translateY(-5px)}}
+@media(prefers-reduced-motion:reduce){.brandfix{animation:none}}
+@media print{.brandfix{display:none}}
+@media(max-width:480px){.s-n{font-size:1.05rem}.s-main a{padding:6px 10px;font-size:.85rem}}
 
 /* ===== Learn view ===== */
 #learn{--navy:#071833;--blue:#0B2A5B;--amber:#FFC247;--teal:#0B6B5B;--sand:#F3EEE3;--white:#fff;--ink:#14213A;--muted:#4C5A72;--serif:Fraunces,Georgia,serif;--sans:"Instrument Sans","Segoe UI",system-ui,sans-serif}
@@ -132,6 +138,14 @@ body{margin:0;background:#071833;font-family:"Instrument Sans","Segoe UI",system
 #learn .dir .cos a:hover{border-color:var(--teal)}#learn .dir .cos b{display:block;font-family:var(--serif)}#learn .dir .cos span{font-size:.8rem;color:var(--muted);overflow-wrap:anywhere}
 #learn .by{display:inline-block;margin-top:16px;padding:7px 16px;border:1.5px solid var(--amber);border-radius:999px;color:var(--amber);font:italic 600 1rem var(--serif)}
 #learn .eyebrow{font:600 .8rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin:0 0 14px}
+#learn .gal{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+#learn .gal a,#learn .pstrip a{position:relative;flex:0 0 min(300px,80%);height:200px;border-radius:8px;overflow:hidden;background:var(--navy) center/cover;scroll-snap-align:start;color:#fff;text-decoration:none}
+#learn .gal span,#learn .pstrip span{position:absolute;left:0;right:0;bottom:0;padding:22px 12px 8px;background:linear-gradient(transparent,#000c);font:600 .95rem var(--serif)}
+#learn .credit{font-size:.78rem;color:var(--muted);margin:8px 0 0}
+#learn .tcards a{background:var(--navy) center/cover;min-height:110px;display:flex;align-items:flex-end}
+#learn .banner{margin:0 0 16px;height:clamp(200px,38vw,380px);border-radius:10px;background:var(--navy) center/cover;position:relative;overflow:hidden}
+#learn .banner figcaption{position:absolute;right:0;bottom:0;background:#000a;color:#fff;font-size:.75rem;padding:4px 10px}#learn .banner figcaption a{color:#FFC247}
+#learn .pstrip{display:flex;gap:12px;overflow-x:auto;margin-bottom:10px}#learn .pstrip a{height:150px;flex-basis:min(240px,70%)}
 
 /* ===== Tender board view ===== */
 #tenders{--bg:#ECF0EE; --surface:#F8FAF9; --ink:#0F2420; --muted:#55696A; --line:#CFDAD6;
@@ -295,7 +309,7 @@ html[data-theme=dark] #tenders{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--mu
 <body>
 <a class="s-skip" href="#learn">Skip to content</a>
 <header id="site">
- <div class="s-row"><a class="s-brand" href="#learn">&#9728; Urja Desk</a><span class="s-by">Crafted by Vinay Vastrad</span>
+ <div class="s-row"><a class="s-brand" href="#learn"><span class="s-n">&#9728; Urja Desk</span><span class="s-by">by Vinay Vastrad</span></a>
  <nav class="s-main" aria-label="Main"><a href="#learn" data-v="learn">Learn</a><a href="#tenders" data-v="tenders">Tender board</a></nav></div>
  <nav id="subnav" aria-label="Learn topics"></nav>
 </header>
@@ -319,6 +333,9 @@ html[data-theme=dark] #tenders{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--mu
 <div><h3 class="h3">Our Vision</h3><p>To promote sustainable energy development through innovative technologies, knowledge sharing, efficient project implementation and responsible utilisation of renewable energy resources.</p></div>
 <div><h3 class="h3">Our Mission</h3><ol><li>Promote awareness and adoption of renewable energy technologies.</li><li>Provide technical knowledge and information on renewable energy projects.</li><li>Encourage innovation in energy storage and grid integration.</li><li>Support the development of green hydrogen and emerging energy technologies.</li><li>Facilitate sustainable investment and renewable energy project development.</li><li>Promote energy efficiency, decarbonisation and environmental sustainability.</li></ol></div>
 </div>
+<h3 class="h3">Photo gallery</h3>
+<div class="gal" id="gal"></div>
+<p class="credit">Photos load from linked Wikipedia articles; open a photo for its credit and licence.</p>
 <h3 class="h3">Explore topics</h3>
 <div class="tcards" id="tcards"></div>
 </div></section>
@@ -376,7 +393,7 @@ html[data-theme=dark] #tenders{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--mu
 <header class="top">
   <div>
     <div class="eyebrow">Renewable and clean energy procurement · India</div>
-    <div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#fff"/><circle cx="24" cy="19" r="8" fill="#F5A623"/><path d="M8 38L15 28H33L40 38Z" fill="#1455C0"/></svg><h1>Urja tender desk</h1></div>
+    <div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#fff"/><circle cx="24" cy="19" r="8" fill="#F5A623"/><path d="M8 38L15 28H33L40 38Z" fill="#1455C0"/></svg><h1>Urja Desk: Tender Board</h1></div>
     <p>Solar, wind, storage, hybrid, round-the-clock, FDRE and green hydrogen tenders from SECI, NTPC Green, NHPC, NLC, state utilities and GeM, with the money terms, dates, amendments and results in one place.</p>
     <a class="by" href="#learn" style="text-decoration:none">Home: renewable energy guide</a>
   </div>
@@ -543,11 +560,6 @@ document.getElementById("oth").innerHTML=O.map(function(o){return"<div><b>"+o[0]
 var G=[["Watt, kW, MW, GW","Units of power. 1 kW = 1,000 watts, 1 MW = 1,000 kW, 1 GW = 1,000 MW. A home rooftop is usually 2 to 5 kW."],["kWh (a unit)","The 'unit' on your electricity bill. A 1 kW heater running for one hour uses 1 kWh."],["Grid","The network of wires that carries power from plants to homes and factories."],["DISCOM","Your local electricity distribution company, such as BESCOM."],["Net metering","Extra power from your roof goes to the grid and is deducted from your bill."],["BESS","Battery energy storage system: a large battery that supports the grid."],["Tariff","The price per unit of electricity. In auctions, bidders offer their tariff, and the lowest wins (called L1)."],["RfS","Request for Selection: the main document of a tender, with its rules."],["EMD and PBG","Earnest money deposit (paid to bid) and performance bank guarantee (paid to secure the contract)."],["FDRE","Firm and dispatchable renewable energy: solar, wind and storage mixed so power is available when promised."]];
 document.getElementById("gl").innerHTML=G.map(function(g){return"<div><dt>"+g[0]+"</dt><dd>"+g[1]+"</dd></div>";}).join("");
 
-/* Photos from Wikipedia, with a solid-colour fallback if one cannot load */
-function photo(el,title,big,cb){fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+title).then(function(r){return r.json();}).then(function(d){
- if(!d.thumbnail)return;var u=d.thumbnail.source.replace(/\/\d+px-/,big?"/1400px-":"/900px-");el.style.backgroundImage="url("+u+")";if(cb)cb(d);}).catch(function(){});}
-document.querySelectorAll(".ph").forEach(function(el){photo(el,el.dataset.w,false);});
-photo(document.getElementById("hero"),"Pavagada_Solar_Park",true,function(d){var u=d.content_urls&&d.content_urls.desktop.page;document.getElementById("heroCr").innerHTML="Photo: <a href='"+u+"' target='_blank' rel='noopener'>"+d.title+" (Wikipedia)</a>";});
 /* ===== Topic pages, directory, menu ===== */
 var NAV=[["Home","#learn"],["About Renewable Energy","#what"],["Solar Energy","#t-solar"],["Wind Energy","#t-wind"],["Hybrid Energy","#t-hybrid"],["Green Hydrogen","#t-h2"],["Biogas & Biomass","#t-bio"],["Floating Solar","#t-floating"],["FDRE & RTC","#t-fdre"],["BESS & Energy Storage","#t-bess"],["Hydropower","#t-hydro"],["Waste-to-Energy","#t-wte"],["Cogeneration","#t-cogen"],["Open Access","#t-oa"],["Policies & Regulations","#t-policy"],["Projects & Case Studies","#t-projects"],["Knowledge Centre","#words"],["Companies","#t-companies"],["Contact Us","#t-contact"]];
 var FOCUS=["Solar Photovoltaic Energy","Onshore and Offshore Wind Energy","Solar-Wind Hybrid Power Projects","Green Hydrogen Production and Utilisation","Biogas and Biomass Energy","Floating Solar Photovoltaic Projects","Firm and Dispatchable Renewable Energy (FDRE)","Round-the-Clock Renewable Energy (RTC)","Battery Energy Storage Systems (BESS)","Pumped Storage Hydropower","Small Hydropower Projects","Waste-to-Energy","Cogeneration and Combined Heat and Power","Renewable Energy Integration and Smart Grids"];
@@ -657,6 +669,41 @@ tops.appendChild(d);
 document.getElementById("focus").innerHTML=FOCUS.map(function(f){return"<li>"+f+"</li>";}).join("");
 document.getElementById("tcards").innerHTML=NAV.slice(2).map(function(n){return'<a href="'+n[1]+'">'+n[0]+"</a>";}).join("");
 document.getElementById("subnav").innerHTML=NAV.map(function(n){return'<a href="'+n[1]+'">'+n[0]+"</a>";}).join("");
+
+/* ===== Photos (Wikipedia, standard sizes with fallback) ===== */
+var WC={};
+function wimg(t,w,cb){var k=t+"|"+w;
+ (WC[k]=WC[k]||fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+t).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+  var th=d.thumbnail&&d.thumbnail.source;if(!th)throw 0;var big=th.replace(/\/\d+px-/,"/"+w+"px-");
+  return new Promise(function(res){var im=new Image();im.onload=function(){res({u:big,d:d});};im.onerror=function(){res({u:th,d:d});};im.src=big;});})).then(cb).catch(function(){});}
+function pg(d){return d.content_urls&&d.content_urls.desktop?d.content_urls.desktop.page:"https://en.wikipedia.org/wiki/"+d.title;}
+var PICS={solar:["Solar_power","Pavagada_Solar_Park","Rooftop_photovoltaic_power_station","Bhadla_Solar_Park"],
+wind:["Wind_power","Muppandal_Wind_Farm","Wind_turbine","Offshore_wind_power"],
+hybrid:["Hybrid_power","Wind_power","Solar_power","Smart_grid"],
+h2:["Green_hydrogen","Electrolysis_of_water","Hydrogen_storage","Fuel_cell"],
+bio:["Biogas","Biomass","Anaerobic_digestion","Bioenergy"],
+floating:["Floating_solar","Omkareshwar_Dam","Photovoltaic_system","Solar_panel"],
+fdre:["Grid_energy_storage","Wind_power","Solar_power","Smart_grid"],
+bess:["Battery_storage_power_station","Grid_energy_storage","Lithium-ion_battery","Flow_battery"],
+hydro:["Hydroelectricity","Tehri_Dam","Pumped-storage_hydroelectricity","Run-of-the-river_hydroelectricity"],
+wte:["Waste-to-energy","Biogas","Incineration","Landfill_gas_utilization"],
+cogen:["Cogeneration","Bagasse","Combined_cycle","Trigeneration"],
+oa:["Electric_power_transmission","Electricity_pylon","Power_station","Smart_grid"],
+policy:["Renewable_energy_in_India","Solar_power_in_India","Wind_power_in_India","Hydroelectricity"],
+projects:["Bhadla_Solar_Park","Pavagada_Solar_Park","Muppandal_Wind_Farm","Tehri_Dam"],
+companies:["Solar_farm","Wind_farm","Battery_storage_power_station","Green_hydrogen"],
+contact:["Renewable_energy"]};
+Object.keys(PICS).forEach(function(id){var sec=document.getElementById("t-"+id);if(!sec)return;var w=sec.querySelector(".w"),h1=w.querySelector("h1"),P=PICS[id];
+ var ban=document.createElement("figure");ban.className="banner";ban.hidden=true;h1.parentNode.insertBefore(ban,w.querySelector(".tag").nextSibling);
+ var strip=document.createElement("div");strip.className="pstrip";ban.after(strip);
+ wimg(P[0],1280,function(r){ban.style.backgroundImage="url("+r.u+")";ban.innerHTML='<figcaption>Photo: <a href="'+pg(r.d)+'" target="_blank" rel="noopener">'+r.d.title+" (Wikipedia)</a></figcaption>";ban.hidden=false;});
+ P.slice(1).forEach(function(t){wimg(t,500,function(r){var a=document.createElement("a");a.href=pg(r.d);a.target="_blank";a.rel="noopener";a.title="Photo credit and licence on Wikipedia";a.style.backgroundImage="url("+r.u+")";a.innerHTML="<span>"+r.d.title+"</span>";strip.appendChild(a);});});});
+/* home: topic cards with photos, gallery, section photos */
+document.querySelectorAll("#tcards a").forEach(function(a){var id=a.getAttribute("href").slice(3);if(PICS[id])wimg(PICS[id][0],500,function(r){a.style.backgroundImage="linear-gradient(#071833aa,#071833dd),url("+r.u+")";});});
+var GAL=["Pavagada_Solar_Park","Bhadla_Solar_Park","Muppandal_Wind_Farm","Floating_solar","Pumped-storage_hydroelectricity","Tehri_Dam","Rooftop_photovoltaic_power_station","Biogas","Green_hydrogen","Battery_storage_power_station","Solar-powered_pump","Offshore_wind_power"];
+GAL.forEach(function(t){wimg(t,500,function(r){var a=document.createElement("a");a.href=pg(r.d);a.target="_blank";a.rel="noopener";a.title="Photo credit and licence on Wikipedia";a.style.backgroundImage="url("+r.u+")";a.innerHTML="<span>"+r.d.title.replace(/_/g," ")+"</span>";document.getElementById("gal").appendChild(a);});});
+document.querySelectorAll("#learn .ph").forEach(function(el){wimg(el.dataset.w,960,function(r){el.style.backgroundImage="url("+r.u+")";});});
+wimg("Pavagada_Solar_Park",1280,function(r){document.getElementById("hero").style.backgroundImage="url("+r.u+")";document.getElementById("heroCr").innerHTML="Photo: <a href='"+pg(r.d)+"' target='_blank' rel='noopener'>"+r.d.title+" (Wikipedia)</a>";});
 
 })();
 </script>
@@ -1033,7 +1080,7 @@ loadLive();setInterval(loadLive,600000);
   document.getElementById("home").hidden=!!topic;
   document.querySelectorAll("#learn .tp").forEach(function(x){x.hidden=x!==topic;});
   document.querySelectorAll("#subnav a").forEach(function(a){var on=(a.getAttribute("href")==="#"+id)||(!id&&a.getAttribute("href")==="#learn");if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");});
-  document.title=tender?"Tender board | Urja Desk":"Urja Desk: learn renewable energy and track India's clean energy tenders";
+  document.title=tender?"Tender board | Urja Desk by Vinay Vastrad":"Urja Desk by Vinay Vastrad: renewable energy guide and tender board";
   document.querySelectorAll("[data-v]").forEach(function(a){if((a.dataset.v==="tenders")===tender)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   measure();
   requestAnimationFrame(function(){measure();if(el&&el!==L&&el!==T)el.scrollIntoView();else window.scrollTo(0,0);});
@@ -1043,5 +1090,6 @@ loadLive();setInterval(loadLive,600000);
  route();
 })();
 </script>
+<a class="brandfix" href="mailto:vinayvastard777@gmail.com" aria-label="Crafted by Vinay Vastrad">Crafted by Vinay Vastrad</a>
 </body>
 </html>
