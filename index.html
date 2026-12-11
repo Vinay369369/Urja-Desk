@@ -457,7 +457,7 @@ html[data-theme=dark] #tenders{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--mu
   </div>
 </section>
 
-<div class="gal" id="gal"></div>
+<div class="gal" id="tgal"></div>
 <footer>
   Contact me: <a href="mailto:vinayvastard777@gmail.com">vinayvastard777@gmail.com</a><br>
   <span class="by" style="color:var(--accent);border-color:var(--accent)">Crafted by Vinay Vastrad</span><br><br>
@@ -685,10 +685,10 @@ document.getElementById("subnav").innerHTML=NAV.map(function(n){return'<a href="
 
 /* ===== Photos (Wikipedia, standard sizes with fallback) ===== */
 var WC={};
-function wimg(t,w,cb){var k=t+"|"+w;
+function wimg(t,w,cb,fail){var k=t+"|"+w;
  (WC[k]=WC[k]||fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+t).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
   var th=d.thumbnail&&d.thumbnail.source;if(!th)throw 0;var big=th.replace(/\/\d+px-/,"/"+w+"px-");
-  return new Promise(function(res){var L=[big,th,big,th],i=0;(function nx(){var im=new Image();im.onload=function(){res({u:L[i],d:d});};im.onerror=function(){if(++i<L.length)setTimeout(nx,i*800);else res({u:th,d:d});};im.src=L[i];})();});})).then(cb).catch(function(){});}
+  return new Promise(function(res){var L=[big,th,big,th],i=0;(function nx(){var im=new Image();im.onload=function(){res({u:L[i],d:d});};im.onerror=function(){if(++i<L.length)setTimeout(nx,i*800);else res({u:th,d:d});};im.src=L[i];})();});})).then(cb).catch(function(){if(fail)fail();});}
 function pg(d){return d.content_urls&&d.content_urls.desktop?d.content_urls.desktop.page:"https://en.wikipedia.org/wiki/"+d.title;}
 var PICS={solar:["Solar_power","Pavagada_Solar_Park","Rooftop_photovoltaic_power_station","Bhadla_Solar_Park"],
 wind:["Wind_power","Muppandal_Wind_Farm","Wind_turbine","Offshore_wind_power"],
@@ -720,6 +720,9 @@ var GAL=["Pavagada_Solar_Park","Bhadla_Solar_Park","Muppandal_Wind_Farm","Floati
 GAL.forEach(function(t){wimg(t,500,function(r){var a=document.createElement("a");a.href=pg(r.d);a.target="_blank";a.rel="noopener";a.title="Photo credit and licence on Wikipedia";a.style.backgroundImage="url("+r.u+")";a.innerHTML="<span>"+r.d.title.replace(/_/g," ")+"</span>";document.getElementById("lgal").appendChild(a);});});
 document.querySelectorAll("#learn .ph").forEach(function(el){wimg(el.dataset.w,960,function(r){el.style.backgroundImage="url("+r.u+")";});});
 wimg("Pavagada_Solar_Park",1280,function(r){document.getElementById("hero").style.backgroundImage="url("+r.u+")";document.getElementById("heroCr").innerHTML="Photo: <a href='"+pg(r.d)+"' target='_blank' rel='noopener'>"+r.d.title+" (Wikipedia)</a>";});
+
+function wany(L,w,cb){var i=0;(function nx(){if(i<L.length)wimg(L[i++],w,cb,nx);})();}
+window.wimg=wimg;window.wany=wany;window.wpg=pg;
 
 })();
 </script>
@@ -1021,20 +1024,19 @@ var old=hero.querySelector(".arc");if(old)old.remove();
 hero.insertAdjacentHTML("afterbegin",'<svg class="scene" viewBox="0 0 1100 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'+turbine(760,390,1.6)+turbine(920,400,2.1)+turbine(1040,385,1.2)+'<path d="M0 390Q300 340 600 385T1100 375V440H0Z" fill="#0d3b2e"/></svg>');
 var v=document.createElement("video");v.className="heroimg";v.muted=v.loop=v.autoplay=v.playsInline=true;v.onloadeddata=function(){hero.prepend(v);};v.src="assets/hero.mp4";
 /* Photo tiles */
-[["solar","Solar","Pavagada_Solar_Park"],["wind","Wind","Wind_power_in_India"],["bess","Battery storage","Battery_energy_storage_system"],["h2","Green hydrogen","Green_hydrogen"]].forEach(function(c){
+[["solar","Solar",["Pavagada_Solar_Park","Solar_power"]],["wind","Wind",["Wind_power_in_India","Wind_power"]],["bess","Battery storage",["Battery_storage_power_station","Grid_energy_storage"]],["h2","Green hydrogen",["Green_hydrogen","Electrolysis_of_water"]]].forEach(function(c){
  var b=document.createElement("button");b.type="button";b.className="tile";b.innerHTML="<b>"+c[1]+"</b>";document.getElementById("tiles").appendChild(b);
  b.onclick=function(){show("all");state.sec=c[0];render();document.getElementById("tabs").scrollIntoView();};
- fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+c[2]).then(function(r){return r.json();}).then(function(d){if(!d.thumbnail)return;var i=new Image();i.alt=c[1];i.src=d.thumbnail.source;b.prepend(i);
-  b.insertAdjacentHTML("afterend","");i.title="Source: Wikipedia, "+d.title;
-  document.querySelector(".credit").insertAdjacentHTML("beforeend",' <a href="'+d.content_urls.desktop.page+'" target="_blank" rel="noopener">'+c[1]+"</a>");}).catch(function(){});});
+ wany(c[2],500,function(r){var i=new Image();i.alt=c[1];i.src=r.u;i.title="Source: Wikipedia, "+r.d.title;b.prepend(i);
+  document.querySelector("#tenders .credit").insertAdjacentHTML("beforeend",' <a href="'+wpg(r.d)+'" target="_blank" rel="noopener">'+c[1]+"</a>");});});
+wany(["Wind_power_in_India","Pavagada_Solar_Park","Solar_power"],1280,function(r){var im=document.createElement("img");im.className="heroimg";im.alt="";im.src=r.u;hero.prepend(im);});
 document.getElementById("tabs").addEventListener("click",function(){state.sec="all";render();});
 
 /* Credit line, three-line menu, photo gallery */
 hero.querySelector("div").insertAdjacentHTML("beforeend",'<span class="by">Crafted by Vinay Vastrad</span>');
 
-[["Solar park","Bhadla_Solar_Park"],["Wind farm","Muppandal_Wind_Farm"],["Floating solar","Floating_solar"],["Pumped storage","Pumped-storage_hydroelectricity"],["Pavagada, Karnataka","Pavagada_Solar_Park"]].forEach(function(c){
- fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+c[1]).then(function(r){return r.json();}).then(function(d){if(!d.originalimage)return;
-  document.getElementById("gal").insertAdjacentHTML("beforeend",'<a href="'+d.content_urls.desktop.page+'" target="_blank" rel="noopener" title="Photo credit and licence on Wikipedia"><img loading="lazy" alt="'+c[0]+'" src="'+d.thumbnail.source+'"><span>'+c[0]+"</span></a>");}).catch(function(){});});
+[["Solar park","Bhadla_Solar_Park"],["Wind farm","Muppandal_Wind_Farm"],["Floating solar","Floating_solar"],["Pumped storage","Pumped-storage_hydroelectricity"],["Pavagada, Karnataka","Pavagada_Solar_Park"],["Battery storage","Battery_storage_power_station"],["Green hydrogen","Electrolysis_of_water"],["Offshore wind","Offshore_wind_power"],["Rooftop solar","Rooftop_photovoltaic_power_station"],["Tehri Dam","Tehri_Dam"]].forEach(function(c){
+ wimg(c[1],500,function(r){document.getElementById("tgal").insertAdjacentHTML("beforeend",'<a href="'+wpg(r.d)+'" target="_blank" rel="noopener" title="Photo credit and licence on Wikipedia"><img alt="'+c[0]+'" src="'+r.u+'"><span>'+c[0]+"</span></a>");});});
 
 /* Live feed: reads data/live.json, which a GitHub Action refreshes every 10 minutes. */
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
