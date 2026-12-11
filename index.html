@@ -334,7 +334,7 @@ html[data-theme=dark] #tenders{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--mu
 <div><h3 class="h3">Our Mission</h3><ol><li>Promote awareness and adoption of renewable energy technologies.</li><li>Provide technical knowledge and information on renewable energy projects.</li><li>Encourage innovation in energy storage and grid integration.</li><li>Support the development of green hydrogen and emerging energy technologies.</li><li>Facilitate sustainable investment and renewable energy project development.</li><li>Promote energy efficiency, decarbonisation and environmental sustainability.</li></ol></div>
 </div>
 <h3 class="h3">Photo gallery</h3>
-<div class="gal" id="gal"></div>
+<div class="gal" id="lgal"></div>
 <p class="credit">Photos load from linked Wikipedia articles; open a photo for its credit and licence.</p>
 <h3 class="h3">Explore topics</h3>
 <div class="tcards" id="tcards"></div>
@@ -468,6 +468,19 @@ html[data-theme=dark] #tenders{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--mu
 
 
 </div>
+<script>
+(function(){var of=window.fetch,q=[],act=0,MAX=4,PFX="/api/rest_v1/page/summary/";
+function get(k){try{var v=JSON.parse(localStorage.getItem(k));if(v&&Date.now()-v.t<6048e5)return v.d;}catch(e){}}
+function put(k,d){try{localStorage.setItem(k,JSON.stringify({t:Date.now(),d:d}));}catch(e){}}
+function run(){while(act<MAX&&q.length){act++;job(q.shift());}}
+function job(j){var n=0;(function go(){of(j.u).then(function(r){if(!r.ok)throw r.status;return r.json();}).then(function(d){put("wk:"+j.u,d);act--;j.res(d);run();}).catch(function(e){if(++n<5&&e!==404){setTimeout(go,900*n);}else{act--;j.rej(e);run();}});})();}
+function mk(d){return new Response(JSON.stringify(d),{status:200,headers:{"Content-Type":"application/json"}});}
+window.fetch=function(u,o){var s=typeof u==="string"?u:(u&&u.url)||"";if(s.indexOf(PFX)<0||s.indexOf("wikipedia.org")<0)return of.apply(this,arguments);
+ var c=get("wk:"+s);if(c)return Promise.resolve(mk(c));
+ return new Promise(function(res,rej){q.push({u:s,res:res,rej:rej});run();}).then(mk);};
+})();
+
+</script>
 <script>
 (function(){
 
@@ -675,7 +688,7 @@ var WC={};
 function wimg(t,w,cb){var k=t+"|"+w;
  (WC[k]=WC[k]||fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+t).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
   var th=d.thumbnail&&d.thumbnail.source;if(!th)throw 0;var big=th.replace(/\/\d+px-/,"/"+w+"px-");
-  return new Promise(function(res){var im=new Image();im.onload=function(){res({u:big,d:d});};im.onerror=function(){res({u:th,d:d});};im.src=big;});})).then(cb).catch(function(){});}
+  return new Promise(function(res){var L=[big,th,big,th],i=0;(function nx(){var im=new Image();im.onload=function(){res({u:L[i],d:d});};im.onerror=function(){if(++i<L.length)setTimeout(nx,i*800);else res({u:th,d:d});};im.src=L[i];})();});})).then(cb).catch(function(){});}
 function pg(d){return d.content_urls&&d.content_urls.desktop?d.content_urls.desktop.page:"https://en.wikipedia.org/wiki/"+d.title;}
 var PICS={solar:["Solar_power","Pavagada_Solar_Park","Rooftop_photovoltaic_power_station","Bhadla_Solar_Park"],
 wind:["Wind_power","Muppandal_Wind_Farm","Wind_turbine","Offshore_wind_power"],
@@ -693,15 +706,18 @@ policy:["Renewable_energy_in_India","Solar_power_in_India","Wind_power_in_India"
 projects:["Bhadla_Solar_Park","Pavagada_Solar_Park","Muppandal_Wind_Farm","Tehri_Dam"],
 companies:["Solar_farm","Wind_farm","Battery_storage_power_station","Green_hydrogen"],
 contact:["Renewable_energy"]};
-Object.keys(PICS).forEach(function(id){var sec=document.getElementById("t-"+id);if(!sec)return;var w=sec.querySelector(".w"),h1=w.querySelector("h1"),P=PICS[id];
+var DONE={};function loadTopic(id){if(DONE[id])return;DONE[id]=1;var sec=document.getElementById("t-"+id);if(!sec)return;var w=sec.querySelector(".w"),h1=w.querySelector("h1"),P=PICS[id];
  var ban=document.createElement("figure");ban.className="banner";ban.hidden=true;h1.parentNode.insertBefore(ban,w.querySelector(".tag").nextSibling);
  var strip=document.createElement("div");strip.className="pstrip";ban.after(strip);
  wimg(P[0],1280,function(r){ban.style.backgroundImage="url("+r.u+")";ban.innerHTML='<figcaption>Photo: <a href="'+pg(r.d)+'" target="_blank" rel="noopener">'+r.d.title+" (Wikipedia)</a></figcaption>";ban.hidden=false;});
- P.slice(1).forEach(function(t){wimg(t,500,function(r){var a=document.createElement("a");a.href=pg(r.d);a.target="_blank";a.rel="noopener";a.title="Photo credit and licence on Wikipedia";a.style.backgroundImage="url("+r.u+")";a.innerHTML="<span>"+r.d.title+"</span>";strip.appendChild(a);});});});
+ P.slice(1).forEach(function(t){wimg(t,500,function(r){var a=document.createElement("a");a.href=pg(r.d);a.target="_blank";a.rel="noopener";a.title="Photo credit and licence on Wikipedia";a.style.backgroundImage="url("+r.u+")";a.innerHTML="<span>"+r.d.title+"</span>";strip.appendChild(a);});});}
+function chk(){var m=/^#t-(\w+)$/.exec(location.hash);if(m&&PICS[m[1]])loadTopic(m[1]);}
+window.addEventListener("hashchange",chk);chk();
+
 /* home: topic cards with photos, gallery, section photos */
 document.querySelectorAll("#tcards a").forEach(function(a){var id=a.getAttribute("href").slice(3);if(PICS[id])wimg(PICS[id][0],500,function(r){a.style.backgroundImage="linear-gradient(#071833aa,#071833dd),url("+r.u+")";});});
 var GAL=["Pavagada_Solar_Park","Bhadla_Solar_Park","Muppandal_Wind_Farm","Floating_solar","Pumped-storage_hydroelectricity","Tehri_Dam","Rooftop_photovoltaic_power_station","Biogas","Green_hydrogen","Battery_storage_power_station","Solar-powered_pump","Offshore_wind_power"];
-GAL.forEach(function(t){wimg(t,500,function(r){var a=document.createElement("a");a.href=pg(r.d);a.target="_blank";a.rel="noopener";a.title="Photo credit and licence on Wikipedia";a.style.backgroundImage="url("+r.u+")";a.innerHTML="<span>"+r.d.title.replace(/_/g," ")+"</span>";document.getElementById("gal").appendChild(a);});});
+GAL.forEach(function(t){wimg(t,500,function(r){var a=document.createElement("a");a.href=pg(r.d);a.target="_blank";a.rel="noopener";a.title="Photo credit and licence on Wikipedia";a.style.backgroundImage="url("+r.u+")";a.innerHTML="<span>"+r.d.title.replace(/_/g," ")+"</span>";document.getElementById("lgal").appendChild(a);});});
 document.querySelectorAll("#learn .ph").forEach(function(el){wimg(el.dataset.w,960,function(r){el.style.backgroundImage="url("+r.u+")";});});
 wimg("Pavagada_Solar_Park",1280,function(r){document.getElementById("hero").style.backgroundImage="url("+r.u+")";document.getElementById("heroCr").innerHTML="Photo: <a href='"+pg(r.d)+"' target='_blank' rel='noopener'>"+r.d.title+" (Wikipedia)</a>";});
 
