@@ -21,7 +21,8 @@ body{margin:0;background:#071833;font-family:"Instrument Sans","Segoe UI",system
 .s-skip{position:absolute;left:-999px;top:0;background:#FFC247;color:#071833;padding:8px 14px;z-index:99}.s-skip:focus{left:8px;top:8px}
 #site{position:sticky;top:0;z-index:50;background:#071833;color:#fff;padding:env(safe-area-inset-top,0px) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));box-shadow:0 2px 12px #0006}
 .s-row{max-width:1140px;margin:0 auto;display:flex;align-items:center;gap:12px;min-height:52px}
-.s-brand{font:800 1.2rem Fraunces,Georgia,serif;color:#FFC247;text-decoration:none;margin-right:auto;white-space:nowrap}
+.s-brand{font:800 1.2rem Fraunces,Georgia,serif;color:#FFC247;text-decoration:none;white-space:nowrap}.s-by{margin-right:auto;font:italic 600 .8rem Fraunces,Georgia,serif;color:#C9D3E6;white-space:nowrap}@media(max-width:700px){.s-by{display:none}.s-brand{margin-right:auto}}
+#subnav a[aria-current="true"]{color:#FFC247;font-weight:600}
 .s-main{display:flex;gap:6px}
 .s-main a{color:#fff;text-decoration:none;font-weight:600;font-size:.92rem;padding:7px 14px;border-radius:999px;border:1.5px solid transparent;white-space:nowrap}
 .s-main a:hover{border-color:#ffffff55}
@@ -108,6 +109,30 @@ body{margin:0;background:#071833;font-family:"Instrument Sans","Segoe UI",system
 @media(max-width:560px){#learn section{padding:44px 0}
 #learn .hero .w{padding-top:56px;padding-bottom:56px}
 #learn .btn{margin-bottom:10px}}
+#learn .h3{font:800 1.35rem var(--serif);margin:34px 0 12px}
+#learn .focus{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+#learn .focus li{background:#fff;border-left:6px solid var(--teal);padding:11px 16px;border-radius:4px;font-weight:600;font-size:.95rem}
+#learn .vm{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:10px 40px}
+#learn .vm ol{padding-left:22px;margin:0}#learn .vm li{margin:5px 0}
+#learn .tcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:12px}
+#learn .tcards a{background:var(--navy);color:#fff;text-decoration:none;padding:16px 18px;border-radius:6px;font:800 1.05rem var(--serif);border-bottom:4px solid var(--amber)}
+#learn .tcards a:hover{background:var(--blue)}
+#learn .tp{padding:48px 0 70px}
+#learn .tp .back{display:inline-block;margin-bottom:18px;font-weight:600}
+#learn .tp h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;color:var(--navy)}
+#learn .tp .tag{font:600 1.1rem var(--sans);color:var(--muted);margin:8px 0 26px}
+#learn .tp h2{font-size:1.5rem;margin:30px 0 8px;color:var(--teal)}
+#learn .tp h3{font-size:1.15rem;margin:18px 0 4px;color:var(--blue)}
+#learn .tp p{max-width:72ch;margin:0 0 12px}
+#learn .tp ul{max-width:72ch;margin:0 0 12px;padding-left:22px}#learn .tp li{margin:3px 0}
+#learn .tp .note{background:#fff;border-left:6px solid var(--amber);padding:12px 16px;border-radius:4px;font-size:.92rem;color:var(--muted);max-width:72ch;margin-top:26px}
+#learn .dir h2{margin-top:36px}
+#learn .dir .cos{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px;margin-top:10px}
+#learn .dir .cos a{display:block;background:#fff;border:1px solid #d9d2c3;border-radius:6px;padding:11px 14px;text-decoration:none;color:var(--ink)}
+#learn .dir .cos a:hover{border-color:var(--teal)}#learn .dir .cos b{display:block;font-family:var(--serif)}#learn .dir .cos span{font-size:.8rem;color:var(--muted);overflow-wrap:anywhere}
+#learn .by{display:inline-block;margin-top:16px;padding:7px 16px;border:1.5px solid var(--amber);border-radius:999px;color:var(--amber);font:italic 600 1rem var(--serif)}
+#learn .eyebrow{font:600 .8rem var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin:0 0 14px}
+
 /* ===== Tender board view ===== */
 #tenders{--bg:#ECF0EE; --surface:#F8FAF9; --ink:#0F2420; --muted:#55696A; --line:#CFDAD6;
   --accent:#0B6B5B; --accent-ink:#FFFFFF; --soft:#DCEAE5;
@@ -270,20 +295,33 @@ html[data-theme=dark] #tenders{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--mu
 <body>
 <a class="s-skip" href="#learn">Skip to content</a>
 <header id="site">
- <div class="s-row"><a class="s-brand" href="#learn">&#9728; Urja Desk</a>
+ <div class="s-row"><a class="s-brand" href="#learn">&#9728; Urja Desk</a><span class="s-by">Crafted by Vinay Vastrad</span>
  <nav class="s-main" aria-label="Main"><a href="#learn" data-v="learn">Learn</a><a href="#tenders" data-v="tenders">Tender board</a></nav></div>
- <nav id="subnav" aria-label="On this page"><a href="#what">What is it</a><a href="#why">Why India</a><a href="#history">History</a><a href="#types">Energy types</a><a href="#schemes">Schemes</a><a href="#words">Simple words</a></nav>
+ <nav id="subnav" aria-label="Learn topics"></nav>
 </header>
 <div id="learn">
-<header class="hero" id="hero">
+<div id="home"><header class="hero" id="hero">
 <div class="w">
-<h1>Energy from the sun, wind and water</h1>
-<p>A plain-language guide to renewable energy: what it is, how it works, where India stands, and the schemes that put it on rooftops and farms.</p>
+<div class="eyebrow">Renewable Energy &middot; Powering a Sustainable Future</div><h1>Powering a Sustainable and Carbon-Neutral Future</h1><p>Building a cleaner, greener and energy-secure tomorrow. Plain-language guides, project knowledge and a live tender board for India.</p>
 <a class="btn" href="#types">Start with the basics</a><a class="btn o" href="#schemes">See the schemes</a><a class="btn o" href="#tenders">Open the tender board</a>
-<div class="cr" id="heroCr"></div>
+<span class="by">Crafted by Vinay Vastrad</span><div class="cr" id="heroCr"></div>
 </div>
 </header>
 
+<section id="intro"><div class="w">
+<h2>Powering a Sustainable and Carbon-Neutral Future</h2>
+<p class="lead">Renewable energy is transforming the global energy landscape by providing sustainable, reliable and environmentally responsible alternatives to conventional fossil fuel-based electricity generation.</p>
+<p class="lead">Harnessing naturally replenished energy resources such as sunlight, wind, water, biomass and geothermal heat enables countries to reduce carbon emissions, strengthen energy security, promote technological innovation and achieve long-term sustainable development.</p>
+<p class="lead">This platform provides information on renewable energy technologies, project development, engineering solutions, energy storage systems, emerging technologies, policies, regulations and investment opportunities.</p>
+<h3 class="h3">Our Focus Areas</h3>
+<ul class="focus" id="focus"></ul>
+<div class="vm">
+<div><h3 class="h3">Our Vision</h3><p>To promote sustainable energy development through innovative technologies, knowledge sharing, efficient project implementation and responsible utilisation of renewable energy resources.</p></div>
+<div><h3 class="h3">Our Mission</h3><ol><li>Promote awareness and adoption of renewable energy technologies.</li><li>Provide technical knowledge and information on renewable energy projects.</li><li>Encourage innovation in energy storage and grid integration.</li><li>Support the development of green hydrogen and emerging energy technologies.</li><li>Facilitate sustainable investment and renewable energy project development.</li><li>Promote energy efficiency, decarbonisation and environmental sustainability.</li></ol></div>
+</div>
+<h3 class="h3">Explore topics</h3>
+<div class="tcards" id="tcards"></div>
+</div></section>
 <section id="what"><div class="w">
 <h2>What is renewable energy?</h2>
 <p class="lead">Renewable energy comes from sources that nature refills all the time: sunlight, wind, flowing water, plants, heat from inside the earth and ocean tides. Coal, oil and gas took millions of years to form and run out as we burn them. The sun rises again tomorrow.</p>
@@ -325,7 +363,7 @@ html[data-theme=dark] #tenders{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--mu
 <dl id="gl"></dl>
 </div></section>
 
-<footer><div class="w">
+</div><div id="topics"></div><footer><div class="w">
 <p><b>Unofficial explainer.</b> Written in simple language, so some detail is left out. Scheme rules, subsidies and deadlines change; always confirm on the official portals linked above.</p>
 <p>Photos load from linked Wikipedia articles; open an article for credit and licence. Figures checked 11 Dec 2026 against PIB, MNRE and news reports.</p>
 <p><a href="#tenders">Open the tender board</a> &middot; Crafted by Vinay Vastrad &middot; <a href="mailto:vinayvastard777@gmail.com">vinayvastard777@gmail.com</a></p>
@@ -510,6 +548,115 @@ function photo(el,title,big,cb){fetch("https://en.wikipedia.org/api/rest_v1/page
  if(!d.thumbnail)return;var u=d.thumbnail.source.replace(/\/\d+px-/,big?"/1400px-":"/900px-");el.style.backgroundImage="url("+u+")";if(cb)cb(d);}).catch(function(){});}
 document.querySelectorAll(".ph").forEach(function(el){photo(el,el.dataset.w,false);});
 photo(document.getElementById("hero"),"Pavagada_Solar_Park",true,function(d){var u=d.content_urls&&d.content_urls.desktop.page;document.getElementById("heroCr").innerHTML="Photo: <a href='"+u+"' target='_blank' rel='noopener'>"+d.title+" (Wikipedia)</a>";});
+/* ===== Topic pages, directory, menu ===== */
+var NAV=[["Home","#learn"],["About Renewable Energy","#what"],["Solar Energy","#t-solar"],["Wind Energy","#t-wind"],["Hybrid Energy","#t-hybrid"],["Green Hydrogen","#t-h2"],["Biogas & Biomass","#t-bio"],["Floating Solar","#t-floating"],["FDRE & RTC","#t-fdre"],["BESS & Energy Storage","#t-bess"],["Hydropower","#t-hydro"],["Waste-to-Energy","#t-wte"],["Cogeneration","#t-cogen"],["Open Access","#t-oa"],["Policies & Regulations","#t-policy"],["Projects & Case Studies","#t-projects"],["Knowledge Centre","#words"],["Companies","#t-companies"],["Contact Us","#t-contact"]];
+var FOCUS=["Solar Photovoltaic Energy","Onshore and Offshore Wind Energy","Solar-Wind Hybrid Power Projects","Green Hydrogen Production and Utilisation","Biogas and Biomass Energy","Floating Solar Photovoltaic Projects","Firm and Dispatchable Renewable Energy (FDRE)","Round-the-Clock Renewable Energy (RTC)","Battery Energy Storage Systems (BESS)","Pumped Storage Hydropower","Small Hydropower Projects","Waste-to-Energy","Cogeneration and Combined Heat and Power","Renewable Energy Integration and Smart Grids"];
+var P=function(h,t){return[["h",h],["p",t]];};
+var TP={
+wind:["Wind Energy","Harnessing moving air for clean power",[
+["h","1. Introduction"],["p","Wind energy is a renewable energy technology that converts the kinetic energy of moving air into mechanical energy and subsequently into electrical energy through wind turbines."],["p","Wind power has become an important component of the global renewable energy transition. It is suitable for locations with favourable wind speeds, consistent wind patterns and adequate land or offshore development potential."],["p","India has substantial onshore wind energy potential, particularly in states such as Karnataka, Tamil Nadu, Gujarat, Maharashtra, Rajasthan and Andhra Pradesh."],
+["h","2. Working Principle"],["p","Wind turbines capture the kinetic energy of wind through aerodynamic rotor blades. The rotation of the blades drives a generator, which converts mechanical energy into electrical energy."],["p","The generated electricity is conditioned through power electronic converters and supplied to the electrical grid through suitable transformers and switchgear."],
+["h","3. Types of Wind Energy Projects"],["s","A. Onshore Wind Energy"],["p","Wind turbines are installed on land in locations having suitable wind resources."],["s","B. Offshore Wind Energy"],["p","Wind turbines are installed in marine environments, generally in coastal waters where wind resources can be favourable."],["s","C. Hybrid Wind Projects"],["p","Wind turbines are combined with solar PV installations and may also incorporate battery storage."],["s","D. Repowering of Wind Farms"],["p","Existing wind turbines are replaced with modern, higher-capacity and more efficient turbines to improve energy generation from existing wind sites."],
+["h","4. Major Components"],["l",["Rotor blades","Hub and rotor assembly","Nacelle","Gearbox or direct-drive generator","Generator","Power converter","Yaw system","Pitch control system","Tower and foundation","Wind monitoring equipment","Transformer and switchgear","SCADA and communication systems"]],
+["h","5. Important Technical Parameters"],["l",["Rated turbine capacity (MW)","Hub height","Rotor diameter","Swept area","Cut-in wind speed","Rated wind speed","Cut-out wind speed","Wind power density","Annual Energy Production (AEP)","Capacity Utilisation Factor (CUF)","Wake losses","Availability","Grid evacuation capacity"]],
+["h","6. Advantages"],["l",["Renewable and clean electricity generation","No fuel consumption during operation","Suitable for large-scale power generation","Can coexist with certain agricultural and other land uses","Complements solar generation in suitable locations","Supports local manufacturing and employment"]],
+["h","7. Applications"],["p","Wind power is utilised in utility-scale electricity generation, industrial power procurement, hybrid renewable energy projects, green hydrogen production and renewable energy supply arrangements."]]],
+solar:["Solar Energy","Electricity straight from sunlight",[
+["h","1. Introduction"],["p","Solar energy converts sunlight into electricity using photovoltaic (PV) panels, or into heat using solar thermal systems. India receives strong sunshine across most of the year, which makes solar the fastest-growing renewable source in the country."],
+["h","2. Working Principle"],["p","Solar cells, usually made of silicon, release electrons when light falls on them. Cells are joined into modules, and modules into strings. An inverter converts the DC output into AC power for the grid."],
+["h","3. Types of Solar Projects"],["l",["Utility-scale ground-mounted solar parks","Rooftop solar for homes, industry and government buildings","Floating solar on reservoirs and lakes","Agrivoltaics: solar above or between crops","Solar with battery storage and solar thermal"]],
+["h","4. Major Components"],["l",["Solar modules","Mounting structures or trackers","String and central inverters","DC and AC cables","Transformers and switchgear","Monitoring and SCADA","Battery system, where used"]],
+["h","5. Important Technical Parameters"],["l",["Capacity in MWp (DC) and MWac","DC to AC ratio","Capacity Utilisation Factor (CUF)","Performance ratio","Module efficiency and annual degradation","Solar irradiation at the site"]],
+["h","6. Advantages"],["l",["No fuel and very low running cost","Quick to build and easy to scale","Works from a rooftop to a gigawatt park","Pairs well with storage and wind"]],
+["h","7. Applications"],["p","Utility power supply, rooftop self-use, farm pumping, open-access supply to industry, and green hydrogen production."]]],
+hybrid:["Hybrid Energy","Wind and solar working together",[
+["h","1. Introduction"],["p","A hybrid project combines two or more generation sources, most often wind and solar, and sometimes a battery, behind one grid connection."],
+["h","2. Why Hybrid"],["l",["Wind and solar often peak at different times, so output is smoother","The same transmission line carries more energy, so it is used better","Fewer swings in supply make grid management easier"]],
+["h","3. Types"],["l",["Wind-solar hybrid","Solar plus battery","Wind-solar plus storage","Co-located and non-co-located hybrids"]],
+["h","4. In Indian tenders"],["p","SECI has run many wind-solar hybrid auctions. They are listed in the archive on the Tender board."]]],
+h2:["Green Hydrogen","A clean fuel made with renewable power",[
+["h","1. Introduction"],["p","Green hydrogen is made by splitting water into hydrogen and oxygen in an electrolyser powered by renewable electricity. It can replace fossil-based hydrogen and fuels in industry and transport."],
+["h","2. Electrolyser Types"],["l",["Alkaline","Proton exchange membrane (PEM)","Anion exchange membrane (AEM)","Solid oxide (SOEC)"]],
+["h","3. Uses"],["l",["Fertiliser and green ammonia","Refineries","Steel and chemicals","Heavy transport, shipping and long-term energy storage"]],
+["h","4. Policy"],["p","The National Green Hydrogen Mission was approved in January 2023, with a target of 5 million tonnes a year by 2030. SECI runs the SIGHT incentive tenders for electrolyser manufacturing and green hydrogen production."]]],
+bio:["Biogas & Biomass","Power and fuel from organic waste",[
+["h","1. Introduction"],["p","Crop residue, bagasse, cattle dung, food waste and other organic matter can be burned, gasified or digested to make heat, power, gas or liquid fuel."],
+["h","2. Types"],["l",["Biomass power: burns agro-residue or wood pellets","Biogas: gas from anaerobic digestion","Compressed biogas (CBG): purified biogas for vehicles and industry","Biofuels: ethanol and biodiesel"]],
+["h","3. Major Components"],["l",["Feedstock storage and handling","Boiler or digester","Gas cleaning","Turbine or gas engine","Generator and grid connection"]],
+["h","4. Advantages"],["l",["Uses waste that would otherwise be burned or dumped","Provides rural income and jobs","Can supply steady power, day and night"]]]],
+floating:["Floating Solar","Solar panels on water",[
+["h","1. Introduction"],["p","Floating solar places PV modules on floats anchored on reservoirs, lakes or ponds. It saves land and suits places where land is scarce."],
+["h","2. Benefits"],["l",["No land acquisition","Water cooling can raise panel output","Shade reduces evaporation from the reservoir","Can share the grid connection of an existing hydro plant"]],
+["h","3. Major Components"],["l",["Floats","Anchoring and mooring system","Modules","Floating or shore inverters","Underwater and floating cables"]],
+["h","4. Considerations"],["l",["Water level changes","Wind loading","Bird droppings and corrosion","Environmental and fisheries impact"]],
+["h","5. In Indian tenders"],["p","SECI has tendered floating solar with battery storage in the Andaman Islands. See the archive on the Tender board."]]],
+fdre:["FDRE & RTC","Renewable power that is available when you need it",[
+["h","1. Introduction"],["p","Plain solar and wind produce power only when the sun shines or the wind blows. FDRE and RTC tenders ask developers to mix solar, wind and storage so power is delivered to a promised pattern."],
+["h","2. FDRE"],["p","Firm and Dispatchable Renewable Energy: supply matched to a demand profile set by the buyer, such as a peak-hour block of 4 hours a day."],
+["h","3. RTC"],["p","Round-the-Clock: renewable supply across 24 hours, made reliable with storage, and in some tenders with balancing from other sources."],
+["h","4. Key terms"],["l",["Peak supply: assured power in set hours","Demand profile: the hourly pattern the buyer needs","Shortfall penalty: charged if supply falls short","Storage: batteries or pumped storage that shift energy in time"]],
+["h","5. Where to see them"],["p","Open FDRE, RTC and peak-supply tenders are listed on the Tender board."]]],
+bess:["BESS & Energy Storage","Keeping clean power for when it is needed",[
+["h","1. Introduction"],["p","A battery energy storage system (BESS) charges when power is cheap or plentiful and discharges when the grid needs it."],
+["h","2. Technologies"],["l",["Lithium-ion (mostly LFP chemistry)","Flow batteries","Pumped hydro storage","Thermal and hydrogen storage"]],
+["h","3. Major Components"],["l",["Battery cells, modules and racks","Power conversion system (inverter)","Battery management and energy management systems","Cooling and fire protection","Transformer and grid connection"]],
+["h","4. Applications"],["l",["Shifting solar energy to the evening","Peak supply","Grid frequency and voltage support","Reducing curtailment"]],
+["h","5. Parameters"],["l",["Power (MW) and energy (MWh)","Duration in hours","Round-trip efficiency","Cycle life and degradation"]],
+["h","6. Policy"],["p","Viability Gap Funding (VGF) supports standalone BESS tenders. Standalone storage tenders in Kerala and Odisha appear on the Tender board archive."]]],
+hydro:["Hydropower","Energy from falling water",[
+["h","1. Introduction"],["p","Hydropower uses the flow of water to spin a turbine. It is the oldest large renewable source and can respond in minutes."],
+["h","2. Types"],["l",["Large dam-based","Run-of-river","Small hydro","Pumped storage hydropower"]],
+["h","3. Pumped Storage"],["p","Water is pumped uphill when power is cheap and released through turbines when power is needed, like a giant battery. SECI has tendered pumped storage of 1,500 MW / 12,000 MWh."],
+["h","4. Major Components"],["l",["Dam or weir and reservoir","Intake and penstock","Turbine and generator","Powerhouse, switchyard and spillway"]],
+["h","5. Advantages and concerns"],["l",["Clean, flexible, long-lived","Needs suitable terrain and water","Resettlement and ecology need careful handling"]]]],
+wte:["Waste-to-Energy","Power and fuel from municipal and industrial waste",[
+["h","1. Introduction"],["p","Waste-to-Energy (WtE) turns waste into electricity, heat or fuel while reducing the volume going to landfill."],
+["h","2. Routes"],["l",["Incineration with energy recovery","Refuse-derived fuel (RDF)","Anaerobic digestion and biomethanation","Gasification and pyrolysis"]],
+["h","3. Considerations"],["l",["Waste segregation at source is very important","Emission control and ash handling","Tipping fees and power tariff decide project viability"]]]],
+cogen:["Cogeneration","One fuel, two useful outputs",[
+["h","1. Introduction"],["p","Cogeneration, or Combined Heat and Power (CHP), produces electricity and useful heat from the same fuel, which raises overall efficiency."],
+["h","2. Examples"],["l",["Bagasse cogeneration in sugar mills","Industrial CHP in process plants","Trigeneration: power, heat and cooling"]],
+["h","3. Advantages"],["l",["Less fuel for the same useful energy","Lower cost for industry","Biomass cogeneration counts as renewable"]]]],
+oa:["Open Access","Buying renewable power directly from a generator",[
+["h","1. Introduction"],["p","Open access lets an electricity consumer buy power from a generator of its choice and use the grid to carry it, instead of buying only from the local DISCOM."],
+["h","2. Green Energy Open Access"],["p","The Green Energy Open Access Rules, 2022 made it easier for consumers to buy renewable power. The eligibility limit was lowered to 100 kW."],
+["h","3. Charges that apply"],["l",["Transmission and wheeling charges","Cross-subsidy surcharge","Additional surcharge","Scheduling and other charges"]],
+["h","4. Models"],["l",["Captive and group captive projects","Third-party sale","Banking of energy, as allowed by each state"]]],
+"Rules and charges differ by state. Check your State Electricity Regulatory Commission's latest order before planning a project."],
+policy:["Policies & Regulations","The rules behind the growth",[
+["h","1. Key laws and schemes"],["l",["Electricity Act, 2003","National Solar Mission (2010) and later targets","Renewable Purchase Obligations set by regulators","Green Energy Open Access Rules, 2022","National Green Hydrogen Mission (2023)","PM Surya Ghar, PM-KUSUM and the PLI scheme for solar modules","Competitive bidding guidelines for solar, wind, hybrid and storage"]],
+["h","2. Who regulates"],["l",["Ministry of New and Renewable Energy (MNRE): policy and schemes","Central Electricity Regulatory Commission (CERC): inter-state rules and tariffs","State Electricity Regulatory Commissions (SERCs)","Central Electricity Authority (CEA): technical standards"]],
+["h","3. Details"],["p","The Schemes section on the home page covers PM Surya Ghar, PM-KUSUM and the Green Hydrogen Mission."]],
+"Rules change often. Confirm on the MNRE, CERC and state regulator websites."],
+projects:["Projects & Case Studies","Well-known projects in India",[
+["h","Pavagada Solar Park, Karnataka"],["p","One of the largest solar parks in the world, built on dry farmland in Tumakuru district."],
+["h","Bhadla Solar Park, Rajasthan"],["p","A very large solar park in the Thar desert region with strong sunshine."],
+["h","Muppandal Wind Farm, Tamil Nadu"],["p","One of India's best-known wind farm areas, with turbines spread across the coastal plain."],
+["h","KREDL Pavagada tender"],["p","A 250 MW solar plus 1,100 MWh battery tender, awarded in 2026. See the Awarded tab on the Tender board."],
+["h","SECI storage and hybrid tenders"],["p","SECI is tendering standalone BESS, pumped storage, FDRE and RTC projects. See the Tender board."]]],
+contact:["Contact Us","Get in touch",[
+["h","Vinay Vastrad"],["p","Email: vinayvastard777@gmail.com"],["p","Suggestions, corrections and tender updates are welcome."]]]
+};
+function topicHTML(id){var t=TP[id],h='<div class="w"><a class="back" href="#learn">&larr; Home</a><h1>'+t[0]+'</h1><div class="tag">'+t[1]+'</div>',L=t[2],i,x;
+ for(i=0;i<L.length;i++){x=L[i];
+  if(x[0]=="h")h+="<h2>"+x[1]+"</h2>";else if(x[0]=="s")h+="<h3>"+x[1]+"</h3>";else if(x[0]=="p")h+="<p>"+x[1]+"</p>";else h+="<ul>"+x[1].map(function(s){return"<li>"+s+"</li>";}).join("")+"</ul>";}
+ if(t[3])h+='<div class="note">'+t[3]+"</div>";
+ return h+'<span class="by">Crafted by Vinay Vastrad</span></div>';}
+var tops=document.getElementById("topics");
+Object.keys(TP).forEach(function(id){var s=document.createElement("section");s.className="tp";s.id="t-"+id;s.hidden=true;s.innerHTML=topicHTML(id);tops.appendChild(s);});
+var CO=[["Renewable Energy Developers, India",[["ReNew","https://www.renew.com/"],["Adani Green Energy","https://www.adanigreenenergy.com/"],["Tata Power","https://www.tatapower.com/"],["JSW Energy","https://www.jswenergy.in/"],["Avaada Group","https://www.avaada.com/"],["Greenko","https://www.greenko.com/"],["ACME Solar","https://www.acmesolar.in/"],["Juniper Green Energy","https://www.junipergreenenergy.com/"]]],
+["Solar Manufacturing and EPC",[["Waaree Energies","https://waaree.com/"],["Vikram Solar","https://www.vikramsolar.com/"],["Premier Energies","https://premierenergies.com/"],["Emmvee","https://www.emmvee.com/"]]],
+["Wind Energy",[["Suzlon Energy","https://www.suzlon.com/"],["Inox Wind","https://www.inoxwind.com/"],["Vestas","https://www.vestas.com/"],["Siemens Gamesa","https://www.siemensgamesa.com/"]]],
+["Green Hydrogen",[["Ohmium","https://ohmium.com/"],["ACME Group","https://www.acme.in/"],["Larsen & Toubro","https://www.larsentoubro.com/"],["Thermax","https://www.thermaxglobal.com/"]]],
+["Battery Energy Storage (BESS)",[["Fluence","https://fluenceenergy.com/"],["W\u00e4rtsil\u00e4","https://www.wartsila.com/energy"],["Amara Raja","https://www.amararaja.com/"],["Exide Industries","https://www.exideindustries.com/"],["Sungrow","https://en.sungrowpower.com/"]]],
+["International Renewable Energy",[["\u00d8rsted","https://orsted.com/"],["NextEra Energy","https://www.nexteraenergy.com/"],["Iberdrola","https://www.iberdrola.com/"],["EDF Renewables","https://www.edf-renewables.com/"],["Enel Green Power","https://www.enelgreenpower.com/"],["Masdar","https://masdar.ae/"],["ACWA Power","https://www.acwapower.com/"],["Brookfield Renewable","https://bep.brookfield.com/"],["Canadian Solar","https://www.canadiansolar.com/"],["LONGi","https://www.longi.com/"]]],
+["Technology and Research",[["NREL","https://www.nrel.gov/"],["First Solar","https://www.firstsolar.com/"],["Enphase Energy","https://enphase.com/"]]]];
+var d=document.createElement("section");d.className="tp dir";d.id="t-companies";d.hidden=true;
+d.innerHTML='<div class="w"><a class="back" href="#learn">&larr; Home</a><h1>Renewable Energy Companies</h1><div class="tag">Website directory</div>'+CO.map(function(c,i){return"<h2>"+(i+1)+". "+c[0]+'</h2><div class="cos">'+c[1].map(function(x){return'<a href="'+x[1]+'" target="_blank" rel="noopener"><b>'+x[0]+"</b><span>"+x[1].replace(/^https:\/\/(www\.)?/,"").replace(/\/$/,"")+"</span></a>";}).join("")+"</div>";}).join("")+'<div class="note">Links go to each company\'s own website. This is a directory, not an endorsement. Websites change, so a link may move.</div><span class="by">Crafted by Vinay Vastrad</span></div>';
+tops.appendChild(d);
+document.getElementById("focus").innerHTML=FOCUS.map(function(f){return"<li>"+f+"</li>";}).join("");
+document.getElementById("tcards").innerHTML=NAV.slice(2).map(function(n){return'<a href="'+n[1]+'">'+n[0]+"</a>";}).join("");
+document.getElementById("subnav").innerHTML=NAV.map(function(n){return'<a href="'+n[1]+'">'+n[0]+"</a>";}).join("");
 
 })();
 </script>
@@ -882,6 +1029,10 @@ loadLive();setInterval(loadLive,600000);
   var id="";try{id=decodeURIComponent(location.hash.slice(1));}catch(e){}
   var el=id?document.getElementById(id):null,tender=!!el&&(el===T||T.contains(el));
   L.hidden=tender;T.hidden=!tender;S.hidden=tender;
+  var topic=(!tender&&el&&el.classList.contains("tp"))?el:null;
+  document.getElementById("home").hidden=!!topic;
+  document.querySelectorAll("#learn .tp").forEach(function(x){x.hidden=x!==topic;});
+  document.querySelectorAll("#subnav a").forEach(function(a){var on=(a.getAttribute("href")==="#"+id)||(!id&&a.getAttribute("href")==="#learn");if(on)a.setAttribute("aria-current","true");else a.removeAttribute("aria-current");});
   document.title=tender?"Tender board | Urja Desk":"Urja Desk: learn renewable energy and track India's clean energy tenders";
   document.querySelectorAll("[data-v]").forEach(function(a){if((a.dataset.v==="tenders")===tender)a.setAttribute("aria-current","page");else a.removeAttribute("aria-current");});
   measure();
