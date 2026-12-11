@@ -180,6 +180,7 @@ summary{padding:22px 24px}
     <div class="eyebrow">Renewable and clean energy procurement · India</div>
     <div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#fff"/><circle cx="24" cy="19" r="8" fill="#F5A623"/><path d="M8 38L15 28H33L40 38Z" fill="#1455C0"/></svg><h1>Urja tender desk</h1></div>
     <p>Solar, wind, storage, hybrid, round-the-clock, FDRE and green hydrogen tenders from SECI, NTPC Green, NHPC, NLC, state utilities and GeM, with the money terms, dates, amendments and results in one place.</p>
+    <a class="by" href="learn.html" style="text-decoration:none">Learn renewable energy basics</a>
   </div>
   <svg class="arc" viewBox="0 0 320 160" role="img" aria-label="Solar panels, wind turbines and a battery">
 <circle cx="55" cy="40" r="22" fill="#FFC247"/><path d="M0 130Q80 100 160 128T320 118V160H0Z" fill="#1F7A5A"/>
@@ -557,7 +558,7 @@ document.getElementById("tabs").addEventListener("click",function(){state.sec="a
 /* Credit line, three-line menu, photo gallery */
 hero.querySelector("div").insertAdjacentHTML("beforeend",'<span class="by">Crafted by Vinay Vastrad</span>');
 var M=[["all","All current tenders"],["open","Open now"],["result","Awarded tenders"],["old","Old tenders by year"],["money","Money terms (EMD, PBG)"],["news","Live feed and news"],["portals","All bidding portals"]];
-document.body.insertAdjacentHTML("beforeend",'<button id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">☰</button><nav id="menu" hidden><h2>Explore</h2>'+M.map(function(m){return'<button type="button" data-m="'+m[0]+'">'+m[1]+"</button>";}).join("")+'<h2>Bid here</h2><a href="https://www.bharat-electronictender.com/etshome/ETSPreReq.aspx" target="_blank" rel="noopener">Bharat Electronic Tender (ISN-ETS)</a><a href="https://kppp.karnataka.gov.in" target="_blank" rel="noopener">KPPP Karnataka</a><a href="https://eprocure.gov.in/eprocure/app" target="_blank" rel="noopener">CPPP</a><a href="https://bidplus.gem.gov.in" target="_blank" rel="noopener">GeM</a><h2>Contact me</h2><a href="mailto:vinayvastard777@gmail.com">vinayvastard777@gmail.com</a></nav>');
+document.body.insertAdjacentHTML("beforeend",'<button id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">☰</button><nav id="menu" hidden><h2>Explore</h2><a href="learn.html">Learn the basics</a>'+M.map(function(m){return'<button type="button" data-m="'+m[0]+'">'+m[1]+"</button>";}).join("")+'<h2>Bid here</h2><a href="https://www.bharat-electronictender.com/etshome/ETSPreReq.aspx" target="_blank" rel="noopener">Bharat Electronic Tender (ISN-ETS)</a><a href="https://kppp.karnataka.gov.in" target="_blank" rel="noopener">KPPP Karnataka</a><a href="https://eprocure.gov.in/eprocure/app" target="_blank" rel="noopener">CPPP</a><a href="https://bidplus.gem.gov.in" target="_blank" rel="noopener">GeM</a><h2>Contact me</h2><a href="mailto:vinayvastard777@gmail.com">vinayvastard777@gmail.com</a></nav>');
 var menu=document.getElementById("menu"),mb=document.getElementById("menuBtn");
 function setMenu(o){menu.hidden=!o;mb.textContent=o?"✕":"☰";mb.setAttribute("aria-expanded",o);}
 mb.onclick=function(){setMenu(menu.hidden);};
