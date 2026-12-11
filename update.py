@@ -111,6 +111,13 @@ def main():
         n["first_seen"] = seen_news.get(n["url"]) or (stamp if prev.get("news") else None)
     items.sort(key=lambda n: n["published"], reverse=True)
 
+    # Archive: tenders stay here even after SECI removes them.
+    ap = OUT.with_name("archive.json")
+    arch = {x["id"]: x for x in (json.loads(ap.read_text("utf-8")) if ap.exists() else [])}
+    for x in seci:
+        arch[x["id"]] = {k: x.get(k) for k in ("id", "ref", "title", "published", "due", "url")}
+    ap.write_text(json.dumps(list(arch.values()), ensure_ascii=False, indent=1), "utf-8")
+
     data = {"updated": stamp, "status": status, "seci": seci, "news": items[:60]}
     new = json.dumps(data, ensure_ascii=False, indent=1)
     # Keep the file unchanged when only the timestamp moved, so we do not commit every run.

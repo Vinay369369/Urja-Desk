@@ -121,22 +121,35 @@ footer{margin-top:44px;color:var(--muted);font-size:.84rem;max-width:72ch}
   dl.kv dd{padding-top:2px}
 }
 @media (prefers-reduced-motion:no-preference){details.t{transition:border-color .15s}}
+
+:root{--bg:#F3F6FB;--surface:#fff;--ink:#0B1F3A;--muted:#52637D;--line:#D8E0EC;--accent:#1455C0;--soft:#E7EEF9}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--muted:#93A5C0;--line:#233652;--accent:#7FB0FF;--accent-ink:#08111F;--soft:#182B47}}
+:root[data-theme=dark]{--bg:#08111F;--surface:#101D31;--ink:#E8EFFA;--muted:#93A5C0;--line:#233652;--accent:#7FB0FF;--accent-ink:#08111F;--soft:#182B47}
+header.top{margin:16px 0 20px;padding:28px;border-radius:18px;color:#fff;background:#0B2A5B var(--photo,none) center/cover;grid-template-columns:1fr 320px;align-items:center}
+header.top p{color:#D5E3FA}
+.brand{display:flex;gap:14px;align-items:center}.brand svg{width:52px;height:52px;flex:none}
+.arc{width:100%}
+.stat{border-radius:12px;border-top:4px solid var(--accent)}
+details.t{border-radius:12px;border-left:5px solid var(--c,var(--accent))}
+.t-title a{color:var(--ink);text-decoration:none}.t-title a:hover{text-decoration:underline}
+.go{display:inline-block;margin-top:10px;padding:8px 14px;border-radius:8px;background:var(--accent);color:var(--accent-ink);font-weight:600;font-size:.85rem;text-decoration:none}
+.more{margin-left:12px;font-size:.84rem;color:var(--muted)}
+.ico{margin-right:8px}
+@media(max-width:720px){header.top{grid-template-columns:1fr;padding:20px}.arc{display:none}}
 </style>
 
 <div class="wrap">
 <header class="top">
   <div>
     <div class="eyebrow">Renewable and clean energy procurement · India</div>
-    <h1>Urja tender desk</h1>
+    <div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="12" fill="#fff"/><circle cx="24" cy="19" r="8" fill="#F5A623"/><path d="M8 38L15 28H33L40 38Z" fill="#1455C0"/></svg><h1>Urja tender desk</h1></div>
     <p>Solar, wind, storage, hybrid, round-the-clock, FDRE and green hydrogen tenders from SECI, NTPC Green, NHPC, NLC, state utilities and GeM, with the money terms, dates, amendments and results in one place.</p>
   </div>
-  <svg class="arc" viewBox="0 0 220 110" role="img" aria-label="Solar generation arc with a storage line">
-    <path d="M10 98 Q110 -30 210 98" fill="none" stroke="var(--accent)" stroke-width="3"/>
-    <path d="M10 98 H210" stroke="var(--line)" stroke-width="2"/>
-    <rect x="150" y="62" width="52" height="36" fill="var(--warn-bg)" stroke="var(--warn)" stroke-width="1.5"/>
-    <text x="176" y="84" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="10" fill="var(--warn)">4h peak</text>
-    <circle cx="110" cy="21" r="7" fill="var(--warn)"/>
-  </svg>
+  <svg class="arc" viewBox="0 0 320 160" role="img" aria-label="Solar panels, wind turbines and a battery">
+<circle cx="55" cy="40" r="22" fill="#FFC247"/><path d="M0 130Q80 100 160 128T320 118V160H0Z" fill="#1F7A5A"/>
+<g stroke="#fff" stroke-width="4"><path d="M215 125V45M215 45V15M215 45l26 16M215 45l-26 16M280 120V65M280 65V42M280 65l20 12M280 65l-20 12"/></g>
+<g fill="#4C8DF0" stroke="#fff"><path d="M30 135l16-32h40l-8 32zM92 135l16-32h40l-8 32z"/></g>
+<rect x="160" y="108" width="44" height="30" rx="4" fill="#fff"/><path d="M168 115h8v16h-8zM180 115h8v16h-8z" fill="#1F7A5A"/></svg>
 </header>
 
 <div class="stats" id="stats"></div>
@@ -150,12 +163,14 @@ footer{margin-top:44px;color:var(--muted);font-size:.84rem;max-width:72ch}
   <div class="row">
     <input class="search" id="q" type="search" placeholder="Search tender, agency, reference, state…" aria-label="Search tenders">
     <select id="fStatus" aria-label="Status"><option value="all">All statuses</option><option value="open">Open now</option><option value="closed">Closed, awaiting result</option><option value="result">Awarded / results</option></select>
+    <select id="fYear" aria-label="Year"></select>
     <select id="fAgency" aria-label="Agency"></select>
     <button class="theme" id="themeBtn" type="button">Theme</button>
   </div>
 </div>
 
 <main id="main"></main>
+<section class="grp" id="archive"></section>
 
 <section class="grp" id="money">
   <h2>Money terms at a glance <small>SECI RfS, per MW or MWh</small></h2>
@@ -191,6 +206,9 @@ footer{margin-top:44px;color:var(--muted);font-size:.84rem;max-width:72ch}
 
 <script>
 var DATA = [
+{"id": "kredl-pavagada-2025", "sec": "state", "ag": "KREDL", "st": "result", "due": "2025-07-05T17:00:00+05:30", "title": "KREDL Tranche I: 250 MW solar + 1,100 MWh BESS, Pavagada", "cap": "250 MW · 250 MW / 1,100 MWh", "portal": "Karnataka", "ref": "kredl-pavagada-2025", "tags": ["BESS", "Karnataka"], "flags": ["EMD formula gives about ₹60.59 crore, but SolarQuarter states ₹59.35 crore. Check the RfS.", "Closing date is from a tender aggregator and may have been extended."], "kv": [["RfS", "15 May 2025"], ["EMD", "₹9.54 lakh/MW solar + ₹3.34 lakh/MWh BESS"], ["PBG", "₹23.85 lakh/MW solar + ₹8.35 lakh/MWh BESS"], ["Fees", "RfS ₹41,300 incl. GST; processing ₹25 lakh + GST"], ["Land", "1,000 acres leased by KREDL at ₹30,000 per acre a year, +5% every two years"], ["Key condition", "At least 80% of annual solar generation stored in BESS"], ["Result", "Pace Digitek, ₹5.51 per unit"]], "pts": [], "amend": "Not checked.", "src": [["SolarQuarter", "https://solarquarter.com/2025/05/27/karnataka-floats-tender-for-250-mw-solar-with-1100-mwh-bess-project-at-pavagada/"], ["Saur Energy (result)", "https://www.saurenergy.com/solar-energy-news/karnataka-awards-250-mwac-solar-plus-bess-project-to-pace-digitek-at-rs-551unit-11095502"], ["RESI (PBG, fees)", "https://www.resiindia.org/post/kredl-floats-250-mw-solar-1-1-gwh-bess-tender-to-deliver-dispatchable-re-for-karnataka"]]},
+{"id": "kredl-kalaburagi-2024", "sec": "state", "ag": "KREDL", "st": "live", "due": "2024-08-16T17:00:00+05:30", "title": "KREDL: 100 MW solar with BESS, Firozabad, Kalaburagi", "cap": "100 MW solar · 50 MW / 130 MWh", "portal": "Karnataka", "ref": "kredl-kalaburagi-2024", "tags": ["BESS", "Karnataka"], "flags": ["The RfP copy's file name says 100 MWh while the text and press say 130 MWh. Result not collected."], "kv": [["Reference", "KREDL/SG/Kalaburagi/100MW/2024-25, 15 Jul 2024"], ["Pre-bid", "26 Jul 2024, 11:30"], ["EMD", "₹5.63 crore"], ["PBG", "5% of awarded value"], ["Eligibility and scope", "Connect to 220 kV side of Firozabad substation; ALMM modules"]], "pts": [], "amend": "Not checked.", "src": [["RfP copy (PDF)", "https://jmkresearch.com/wp-content/uploads/2024/07/RFP-dated-15-07-2024-for-100MW-solar-with-100MWhr-BESS-at-Kalaburgi-1_compressed.pdf"], ["Renewable Watch", "https://renewablewatch.in/2024/07/17/karnataka-issues-tender-for-100-mw-solar-with-130-mwh-bess/"]]},
+{"id": "kptcl-bess-2025", "sec": "state", "ag": "KPTCL", "st": "result", "due": "2025-04-04T17:00:00+05:30", "title": "KPTCL: 500 MW / 1,000 MWh standalone BESS", "cap": "350 MW / 700 MWh awarded", "portal": "Karnataka", "ref": "kptcl-bess-2025", "tags": ["BESS", "Karnataka"], "flags": [], "kv": [["Issued", "February 2025"], ["Model", "Build-own-operate near KPTCL substations; VGF eligible"], ["Winners", "Pace Digitek 250 MW at ₹2.5449 lakh/MW/month; Sarala 50 MW at ₹2.49 lakh; Oriana Power at ₹2.54 lakh"], ["EMD / PBG", "Not collected"]], "pts": [], "amend": "Not checked.", "src": [["Renewable Watch", "https://renewablewatch.in/2025/04/04/kptcl-awards-700-mwh-in-1-gwh-bess-tender/"], ["P&W Solar", "https://www.pandwsolar.com/kptcl-awards-1-gwh-bess-auction-to-pace-digitek-sarala-projects-and-oriana-power/"]]},
 {id:"seci-6gw",sec:"solar",ag:"SECI",st:"live",due:"2026-12-31T18:00:00+05:30",
  title:"6,000 MW ISTS solar with BESS for 24,000 MWh assured peak supply",cap:"6,000 MW · 24,000 MWh · 4 h daily",portal:"ETS · CPPP · SECI",
  ref:"SECI/C&P/IPP/13/0015/26-27",tags:["Solar","BESS","Peak","ISTS"],
@@ -227,7 +245,7 @@ var DATA = [
 {id:"fdre-ix",sec:"fdre",ag:"SECI",st:"live",due:"2026-07-20T18:00:00+05:30",
  title:"SECI-FDRE-IX: assured peak supply from ISTS-connected RE with storage",cap:"1,200 MW · 4,800 MWh (see flag)",portal:"ETS · CPPP · SECI",
  ref:"SECI/C&P/IPP/13/0006/26-27",tags:["FDRE","Solar","Wind","ESS"],
- flags:["Capacity conflict: the RfS and press say 1,200 MW × 4 h = 4,800 MWh. SECI's tender page title and Amendment-01 say 1,500 MW × 4 h = 6,000 MWh. Bid deadline is 20 Jul in the RfS timeline and 22 Jul in one report. Results not found."],
+ flags:["SECI's results list shows 6,000 MWh and bid date 7 Aug 2026, which supersedes the older figures below.","Capacity conflict: the RfS and press say 1,200 MW × 4 h = 4,800 MWh. SECI's tender page title and Amendment-01 say 1,500 MW × 4 h = 6,000 MWh. Bid deadline is 20 Jul in the RfS timeline and 22 Jul in one report. Results not found."],
  kv:[["Tender ID","SECI000258 · ETS code SECI-2026-TN000014 · CPPP 2026_SECI_841613_1"],["Issued","RfS 5 Jun 2026"],["Pre-bid","17 Jun 2026, 14:30 on Microsoft Teams"],["Bid due","20 Jul 2026, 18:00 (one report: 22 Jul)"],["Opening","23 Jul 2026, 10:00. Then e-reverse auction."],["Scope","Build-own-operate ISTS-connected RE with mandatory ESS. Developer may own or contract storage; only RE-charged storage counts as RE power. Land and connectivity with the developer."],["Bid size","50 MW to 600 MW per bidder"],["PPA / SCSD","25-year PPA. Supply starts 18 months after PPA effective date."],["EMD","₹9.68 lakh/MW solar + ₹13.68 lakh/MW wind and other RE + ₹2.40 lakh/MWh ESS. BG, POI or surety bond valid 12 months; also submitted offline within 2 working days."],["Fees","RfS cost ₹59,000. EMD can be encashed on withdrawal or variation of bid, or failure to execute the PPA."],["PBG / LAD","Not found"],["Result","Not found as of 11 Dec 2026"]],
  pts:[],amend:"Amendment-01 dated 8 Jul 2026 changes the PSA document and the recital.",
  src:[["RfS (PDF)","https://www.seci.co.in/uploads/tenders/RfS_for_4800_MWh_Peak_Supply_(FDRE-IX)-_final_upload.pdf"],["Amendment-01 (PDF)","https://www.seci.co.in/uploads/tenders/Amendment-01-SECI-FDRE-IX-final_upload.pdf"],["SECI tender page","https://www.seci.co.in/tender-details/Ymd_"],["Energetica India","https://www.energetica-india.net/news/seci-invites-bids-for-4800-mwh-assured-peak-supply-for-ists-connected-re-projects"],["SolarQuarter","https://solarquarter.com/2026/06/09/seci-issues-tender-for-1200-mw-4800-mwh-assured-peak-renewable-energy-projects-across-india/"]]},
@@ -265,7 +283,7 @@ var DATA = [
 
 {id:"wind-20",sec:"wind",ag:"SECI",st:"result",due:"2026-07-15T18:00:00+05:30",
  title:"Tranche-XX wind: bidding concluded, 1,200 MW tender",cap:"EMD ₹13.68 L/MW · PBG ₹34.20 L/MW",portal:"SECI",
- ref:"RfS 21 Apr 2026",tags:["Wind","Award"],flags:["Awarded capacity differs: the tender was 1,200 MW, while Swarajya reports 2,000 MW awarded at ₹3.78 to ₹3.85. Treat the award size as unconfirmed."],
+ ref:"RfS 21 Apr 2026",tags:["Wind","Award"],flags:["SECI's results list titles this tender 2,000 MW with bid date 19 Jun 2026, so the 1,200 MW and June 2 figures below are outdated.","Awarded capacity differs: the tender was 1,200 MW, while Swarajya reports 2,000 MW awarded at ₹3.78 to ₹3.85. Treat the award size as unconfirmed."],
  kv:[["RfS issued","21 Apr 2026"],["Bid deadlines","Offline 29 May and online 2 Jun 2026"],["Size","1,200 MW; 50 to 600 MW per bidder"],["EMD","₹13.68 lakh per MW"],["PBG","₹34.20 lakh per MW"],["Net worth","At least ₹1.368 crore per MW"],["Outcome","Auction concluded July 2026 with tariffs of ₹3.78 to ₹3.85 per kWh (reported)"]],
  pts:[],amend:"Not found.",
  src:[["Renewable Watch","https://renewablewatch.in/2026/04/23/seci-floats-tender-for-1200-mw-wind-projects/"],["EQ Mag","https://www.eqmagpro.com/seci-issue-tender-for-selection-of-wpd-for-setting-up-of-1-2-gw-ists-connected-wind-power-projects-seci-tranche-xx-eq/"],["Swarajya","https://swarajyamag.com/infrastructure/indias-wind-power-push-expands-as-seci-floats-tender-for-another-1200-mw-of-ists-connected-capacity"]]},
@@ -381,7 +399,7 @@ var SECS=[
  {k:"land",n:"Land and developer awards",d:"NLC India Renewables land packages and awards."},
  {k:"state",n:"State and small works",d:"Karnataka bodies, BEL and GeM."}
 ];
-var state={sec:"all",status:"all",agency:"all",q:""};
+var state={sec:"all",status:"all",agency:"all",year:"all",q:""};
 var NOW=new Date();
 function dleft(t){return Math.ceil((new Date(t.due)-NOW)/86400000);}
 function status(t){if(t.st==="result")return"result";return new Date(t.due)>NOW?"open":"closed";}
@@ -392,13 +410,21 @@ function pill(t){var s=status(t),d=dleft(t);
  var cls=d<=7?"soon":"open";var lab=d<=0?"Closes today":d===1?"1 day left":d+" days left";
  return'<span class="pill '+cls+'">'+lab+'</span>';}
 function dueLabel(t){var s=status(t);return s==="result"?"Result "+fmt(t):(s==="open"?"Due ":"Was due ")+fmt(t);}
+function year(t){return t.due.slice(0,4);}
+function primary(t){
+ var f=function(re){return t.src.filter(function(x){return re.test(x[1]);})[0];};
+ var a=f(/seci\.co\.in\/(uploads|tender-details)|ngel\.in\/public\/tender/);if(a)return[a[1],"Open official tender"];
+ a=f(/seci\.co\.in|ntpc|ngel\.in|gem\.gov/);if(a)return[a[1],"Open official portal"];
+ return[t.src[0][1],/infralens/.test(t.src[0][1])?"Open listing":"Open news report"];}
+var ICON={solar:"☀️",bess:"🔋",fdre:"⚡",wind:"🌬️",h2:"💧",epc:"🏗️",land:"🗺️",state:"🏛️"};
 function card(t){
  var kv=t.kv.map(function(r){var na=/^Not found/.test(r[1]);return"<dt>"+r[0]+"</dt><dd"+(na?' class="na"':"")+">"+r[1]+"</dd>";}).join("");
  var fl=(t.flags||[]).map(function(f){return'<div class="flag"><b>Check:</b> '+f+"</div>";}).join("");
  var pts=t.pts&&t.pts.length?'<h3 class="sub">Also worth knowing</h3><ul class="pts">'+t.pts.map(function(p){return"<li>"+p+"</li>";}).join("")+"</ul>":"";
  var src=t.src.map(function(s){return'<a href="'+s[1]+'" target="_blank" rel="noopener">'+s[0]+" ↗</a>";}).join("");
- return'<details class="t" id="'+t.id+'"><summary><div class="t-head"><div class="tags"><span class="tag ag">'+t.ag+"</span>"+t.tags.map(function(x){return'<span class="tag">'+x+"</span>";}).join("")+'</div><div class="t-title">'+t.title+'</div><div class="t-cap">'+t.cap+'</div></div><div class="t-due">'+pill(t)+'<div class="t-date">'+dueLabel(t)+'</div></div></summary><div class="body">'+fl+'<dl class="kv"><dt>Reference</dt><dd class="mono">'+t.ref+'</dd><dt>Portal</dt><dd>'+t.portal+"</dd>"+kv+'<dt>Amendments</dt><dd'+(/^(Not found|None found)/.test(t.amend)?' class="na"':"")+">"+t.amend+"</dd></dl>"+pts+'<div class="src">'+src+"</div></div></details>";}
+ return'<details class="t" id="'+t.id+'"><summary><div class="t-head"><div class="tags"><span class="tag ag">'+t.ag+"</span>"+t.tags.map(function(x){return'<span class="tag">'+x+"</span>";}).join("")+'</div><div class="t-title"><span class="ico">'+ICON[t.sec]+'</span><a href="'+primary(t)[0]+'" target="_blank" rel="noopener">'+t.title+'</a></div><div class="t-cap">'+t.cap+'</div></div><div class="t-due">'+pill(t)+'<div class="t-date">'+dueLabel(t)+'</div></div><div><a class="go" href="'+primary(t)[0]+'" target="_blank" rel="noopener">'+primary(t)[1]+'</a><span class="more">Click the card for full details</span></div></summary><div class="body">'+fl+'<dl class="kv"><dt>Reference</dt><dd class="mono">'+t.ref+'</dd><dt>Portal</dt><dd>'+t.portal+"</dd>"+kv+'<dt>Amendments</dt><dd'+(/^(Not found|None found)/.test(t.amend)?' class="na"':"")+">"+t.amend+"</dd></dl>"+pts+'<div class="src">'+src+"</div></div></details>";}
 function match(t){
+ if(state.year!=="all"&&year(t)!==state.year)return false;
  if(state.sec!=="all"&&t.sec!==state.sec)return false;
  if(state.status!=="all"&&status(t)!==state.status)return false;
  if(state.agency!=="all"&&t.ag!==state.agency)return false;
@@ -427,11 +453,14 @@ function boot(){
  var ags=["all"].concat(Array.from(new Set(DATA.map(function(t){return t.ag;}))));
  document.getElementById("fAgency").innerHTML=ags.map(function(a){return'<option value="'+a+'">'+(a==="all"?"All agencies":a)+"</option>";}).join("");
  document.getElementById("secChips").addEventListener("click",function(e){var b=e.target.closest("[data-sec]");if(!b)return;state.sec=b.dataset.sec;document.querySelectorAll("#secChips .chip").forEach(function(c){c.setAttribute("aria-pressed",c===b?"true":"false");});render();});
+ var ys=Array.from(new Set(DATA.map(year))).sort().reverse();
+ document.getElementById("fYear").innerHTML='<option value="all">All years</option>'+ys.map(function(y){return"<option>"+y+"</option>";}).join("");
+ document.getElementById("fYear").addEventListener("change",function(e){state.year=e.target.value;render();});
  document.getElementById("q").addEventListener("input",function(e){state.q=e.target.value.trim();render();});
  document.getElementById("fStatus").addEventListener("change",function(e){state.status=e.target.value;render();});
  document.getElementById("fAgency").addEventListener("change",function(e){state.agency=e.target.value;render();});
  document.getElementById("strip").addEventListener("click",function(e){var b=e.target.closest("[data-go]");if(!b)return;
-  state={sec:"all",status:"all",agency:"all",q:""};document.getElementById("q").value="";document.getElementById("fStatus").value="all";document.getElementById("fAgency").value="all";
+  state={sec:"all",status:"all",agency:"all",year:"all",q:""};document.getElementById("fYear").value="all";document.getElementById("q").value="";document.getElementById("fStatus").value="all";document.getElementById("fAgency").value="all";
   document.querySelectorAll("#secChips .chip").forEach(function(c){c.setAttribute("aria-pressed",c.dataset.sec==="all"?"true":"false");});
   render();var el=document.getElementById(b.dataset.go);if(el){el.open=true;el.scrollIntoView({block:"start"});}});
  document.getElementById("themeBtn").addEventListener("click",function(){var r=document.documentElement;var dark=r.getAttribute("data-theme")==="dark"||(!r.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme: dark)").matches);r.setAttribute("data-theme",dark?"light":"dark");});
@@ -459,6 +488,29 @@ function renderLive(d){
  body.className="";body.innerHTML=h;}
 function loadLive(){
  fetch("data/live.json?t="+Date.now(),{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(renderLive).catch(function(){renderLive(null);});}
+function explain(t){t=t.toLowerCase();
+ if(/contractor|supply of bess/.test(t))return"Equipment or works contract: the winner supplies or builds for SECI.";
+ if(/manufacturing/.test(t))return"Selects manufacturers to set up production capacity under an incentive scheme.";
+ if(/hydrogen|ammonia/.test(t))return"Selects producers of green hydrogen or ammonia under the SIGHT scheme.";
+ if(/rooftop/.test(t))return"A developer installs and runs rooftop solar and sells the power to the building owner (RESCO).";
+ if(/standalone|pumped/.test(t))return"A developer builds and runs energy storage: charge, hold and discharge power when needed.";
+ if(/fdre|peak|round-the-clock|firm/.test(t))return"A developer must supply renewable power at assured times, usually using storage.";
+ return"A developer builds and owns the project and sells power under a long-term agreement, chosen by tariff bidding.";}
+var ARCH=[];
+var NOTES={
+SECI000221:"Result: Adyant 100 MW at ₹6.27/kWh; Serentica 600, ACME 301, AMPIN 199 MW at ₹6.28.",
+SECI000250:"EMD ₹13.68 lakh/MW, PBG ₹34.20 lakh/MW. Reported tariffs ₹3.78 to ₹3.85/kWh.",
+SECI000170:"Reported result: Altra Xergi, 200 MW at about ₹8.1/kWh.",
+SECI000162:"EMD ₹16.24 lakh/MW, PBG ₹40.60 lakh/MW (per RfS)."};
+function drawArchive(){var q=(document.getElementById("aq").value||"").toLowerCase(),by={};
+ ARCH.filter(function(x){return((x.title||"")+" "+x.ref+" "+x.id+" "+x.published).toLowerCase().indexOf(q)>=0;}).forEach(function(x){var y=(x.published||"Undated").slice(0,4);(by[y]=by[y]||[]).push(x);});
+ document.getElementById("alist").innerHTML=Object.keys(by).sort().reverse().map(function(y){return"<details class='t'"+(q?" open":"")+"><summary><b>"+esc(y)+" ("+by[y].length+" tenders)</b></summary><div class='body'><ul class='pts'>"+by[y].sort(function(a,b){return(b.published||"").localeCompare(a.published||"");}).map(function(x){return'<li><a href="'+esc(x.url)+'" target="_blank" rel="noopener"><b>'+esc(x.title||x.ref)+"</b></a><br>"+explain(x.title||"")+(NOTES[x.id]?"<br><b>"+NOTES[x.id]+"</b>":"")+"<br><small>Published "+esc(x.published||"?")+", bid date "+esc(x.due||"?")+". "+esc(x.ref||x.id)+"</small></li>";}).join("")+"</ul></div></details>";}).join("")||"<p>No tender matches.</p>";}
+function loadArchive(){fetch("data/archive.json?t="+Date.now()).then(function(r){return r.json();}).then(function(a){ARCH=a;
+ document.getElementById("archive").innerHTML='<h2>SECI tenders by year, 2020 onwards</h2><p>From SECI\'s results list. Each title opens SECI\'s own tender page. The one-line explanation is a general guide to that tender type; EMD and other terms are in the SECI documents.</p><input class="search" id="aq" type="search" placeholder="Search old tenders: wind, BESS, Karnataka, 2023" aria-label="Search old tenders"><div class="list" id="alist"></div>';
+ document.getElementById("aq").addEventListener("input",drawArchive);drawArchive();}).catch(function(){});}
+loadArchive();
+// Optional photo: add assets/hero.jpg to the repo.
+var ph=new Image();ph.onload=function(){document.querySelector("header.top").style.setProperty("--photo","linear-gradient(#0B2A5Bcc,#0B2A5Bcc),url(assets/hero.jpg)");};ph.src="assets/hero.jpg";
 loadLive();setInterval(loadLive,600000);
 </script>
 
