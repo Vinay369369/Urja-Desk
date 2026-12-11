@@ -136,7 +136,43 @@ details.t{border-radius:12px;border-left:5px solid var(--c,var(--accent))}
 .more{margin-left:12px;font-size:.84rem;color:var(--muted)}
 .ico{margin-right:8px}
 @media(max-width:720px){header.top{grid-template-columns:1fr;padding:20px}.arc{display:none}}
+
+.wrap{max-width:1140px}
+h1,h2{font-family:Fraunces,Georgia,serif}
+header.top{position:relative;overflow:hidden;min-height:440px;margin:16px 0 0;padding:48px;border-radius:24px;grid-template-columns:1fr;align-content:center;background:linear-gradient(180deg,#071833,#164a7a 65%,#e8a04b)}
+header.top>div{position:relative;z-index:2;text-shadow:0 2px 12px #0009}
+header.top h1{font-size:clamp(2.4rem,6vw,4.4rem)}header.top p{font-size:1.1rem;max-width:46ch}
+.scene,.heroimg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.heroimg{opacity:.55}
+.blade{transform-box:view-box;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.blade{animation:none}}
+.eyebrow,.note,.tags .tag:not(.ag),.more,section.grp>p{display:none}
+.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin:24px 0}
+.tile{position:relative;height:190px;border:0;border-radius:18px;overflow:hidden;cursor:pointer;background:#123a63;color:#fff;text-align:left;padding:0}
+.tile img{width:100%;height:100%;object-fit:cover}
+.tile b{position:absolute;left:0;right:0;bottom:0;padding:32px 16px 14px;background:linear-gradient(transparent,#000c);font:600 1.15rem Fraunces,Georgia,serif}
+#tabs{position:sticky;top:0;z-index:6;background:var(--bg);padding:12px 0;justify-content:center}
+#tabs .chip{padding:10px 20px;font-size:.95rem}
+.bar{position:static;border:0}#secChips{display:none}
+section.grp{margin-top:44px}.list{gap:16px}
+details.t{border:0;border-radius:16px;box-shadow:0 6px 24px #0b1f3a14}
+summary{padding:22px 24px}
+.credit{font-size:.75rem;color:var(--muted);text-align:right;margin-top:-14px}
+@media(max-width:720px){header.top{padding:24px;min-height:380px}.tiles{grid-template-columns:1fr 1fr}.tile{height:130px}}
+
+#menuBtn{position:fixed;top:28px;right:28px;z-index:30;width:48px;height:48px;border:0;border-radius:50%;background:#fff;color:#0b1f3a;font-size:24px;cursor:pointer;box-shadow:0 4px 16px #0005}
+#menu{position:fixed;top:0;right:0;bottom:0;width:min(320px,85vw);z-index:29;background:#071833;color:#fff;padding:96px 24px 24px;overflow:auto}
+#menu[hidden]{display:none}
+#menu a,#menu button{display:block;width:100%;text-align:left;padding:12px 0;border:0;border-bottom:1px solid #ffffff26;background:none;color:#fff;font:inherit;text-decoration:none;cursor:pointer}
+#menu h2{font-size:1.1rem;margin:24px 0 4px;color:#ffc247}
+.by{display:inline-block;margin-top:18px;padding:8px 16px;border:1px solid #ffc247;border-radius:999px;color:#ffc247;font:italic 600 1rem Fraunces,Georgia,serif}
+.gal{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;margin:32px 0}
+.gal a{position:relative;flex:0 0 min(420px,85%);height:260px;border-radius:20px;overflow:hidden;scroll-snap-align:start;color:#fff}
+.gal img{width:100%;height:100%;object-fit:cover}
+.gal span{position:absolute;left:16px;bottom:12px;text-shadow:0 2px 8px #000;font:600 1.2rem Fraunces,Georgia,serif}
 </style>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&display=swap">
 
 <div class="wrap">
 <header class="top">
@@ -152,11 +188,15 @@ details.t{border-radius:12px;border-left:5px solid var(--c,var(--accent))}
 <rect x="160" y="108" width="44" height="30" rx="4" fill="#fff"/><path d="M168 115h8v16h-8zM180 115h8v16h-8z" fill="#1F7A5A"/></svg>
 </header>
 
+<div class="tiles" id="tiles"></div>
+<div class="credit">Photos load from the linked Wikipedia articles; open a photo's article for its credit and licence.</div>
+<div class="row" id="tabs"></div>
 <div class="stats" id="stats"></div>
 <div class="strip" id="strip"></div>
 <div class="note"><b>Read before you bid.</b> This board is compiled from SECI's tender list and trade-press reports as of 11 Dec 2026. It is not the official document. Dates and money terms differ between sources in a few places (marked in red inside each tender). Always confirm against the RfS, corrigenda and the portal before bidding. Fields shown as "Not found" were not in any source I could open.</div>
 
 <div class="live" id="live"><h2>Live feed <small id="liveStamp">checking…</small></h2><div id="liveBody" class="msg">Loading the latest check.</div></div>
+
 
 <div class="bar">
   <div class="row" id="secChips"></div>
@@ -170,6 +210,7 @@ details.t{border-radius:12px;border-left:5px solid var(--c,var(--accent))}
 </div>
 
 <main id="main"></main>
+<section class="grp" id="awards" hidden></section>
 <section class="grp" id="archive"></section>
 
 <section class="grp" id="money">
@@ -190,6 +231,7 @@ details.t{border-radius:12px;border-left:5px solid var(--c,var(--accent))}
   <h2>Where to bid <small>official portals</small></h2>
   <p>Your own logins and class-3 DSC are needed on each. Some listings here require registration before documents download.</p>
   <div class="portals">
+    <a href="https://www.bharat-electronictender.com/etshome/ETSPreReq.aspx" target="_blank" rel="noopener"><b>Bharat Electronic Tender (ISN-ETS)</b><span>E-bidding portal used by SECI. Registration and DSC needed.</span></a>
     <a href="https://www.seci.co.in/tenders" target="_blank" rel="noopener"><b>SECI tenders</b><span>RfS, amendments, results. Bids run on ETS and CPPP.</span></a>
     <a href="https://ntpctender.ntpc.co.in" target="_blank" rel="noopener"><b>NTPC e-tender</b><span>NTPC and NTPC Green EPC packages.</span></a>
     <a href="https://www.ngel.in" target="_blank" rel="noopener"><b>NTPC Green Energy</b><span>IFBs and tender PDFs.</span></a>
@@ -199,7 +241,11 @@ details.t{border-radius:12px;border-left:5px solid var(--c,var(--accent))}
   </div>
 </section>
 
+<div class="gal" id="gal"></div>
 <footer>
+  Contact me: <a href="mailto:vinayvastard777@gmail.com">vinayvastard777@gmail.com</a><br>
+  <span class="by" style="color:var(--accent);border-color:var(--accent)">Crafted by Vinay Vastrad</span><br><br>
+  <b>Unofficial board. Confirm dates and money terms in the official RfS and corrigenda before bidding.</b><br>
   Compiled 11 Dec 2026 from SECI's public tender list and trade reports (Saur Energy, Mercom, Energetica India, SolarQuarter, TaiyangNews, Renewable Watch and others, linked per tender). Capacities and tariffs for results come from press reports of SECI results. Lakh = 100,000. L1 is the lowest tariff in the reverse auction.
 </footer>
 </div>
@@ -466,6 +512,59 @@ function boot(){
  document.getElementById("themeBtn").addEventListener("click",function(){var r=document.documentElement;var dark=r.getAttribute("data-theme")==="dark"||(!r.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme: dark)").matches);r.setAttribute("data-theme",dark?"light":"dark");});
  render();}
 boot();
+
+/* Separate sets: open, closed, awarded, old */
+var AW=[
+["SECI RTC thermal-mimic, 1,000 MW","Aug 2026","Kengeri 180, Resolven 150, Hero 120, EMIF II 100, Purvah 70 MW","₹5.25/kWh","pv magazine","https://www.pv-magazine-india.com/2026/08/07/secis-1-gw-fdre-rtc-power-tender-discovers-inr-5-25-kwh-tariff/"],
+["Same tender, other winners","Aug 2026","Juniper 230 MW, Hexa 150 MW","₹5.26 (one source puts Hexa at ₹5.25)","SolarQuarter","https://solarquarter.com/2026/08/07/seci-awards-1000-mw-rtc-thermal-mimic-power-tender-to-seven-developers-at-tariffs-starting-inr-5-25-kwh/"],
+["SECI FDRE-VII, 1,200 MW / 4,800 MWh","Feb 2026","Serentica 600, ACME 301, AMPIN 199, Adyant 100 MW","₹6.27 to 6.28/kWh","Renewable Watch","https://renewablewatch.in/2026/02/06/seci-announces-results-of-1-2-gw-fdre-auction/"],
+["SECI FDRE-VI","Reported 2026","Altra Xergi 200 MW","About ₹8.1/kWh","Megaproject","https://megaproject.com/news/powerplant/seci-awards-8-6-gw-of-ists-renewable-energy-projects-across-solar-hybrid-and-storage-tenders"],
+["SECI wind Tranche-XX (partial list)","Jul 2026","Powerica 100, Ayana 50 MW","₹3.85/kWh","Vyqon","https://vyqon.in/seci-concludes-2000-mw-ists-connected-wind-power-auction-tranche-xx-with-tariffs-starting-from-%E2%82%B93-78-kwh/"],
+["SECI solar 2,000 MW + BESS (partial list)","Oct 2025","Shivalaya 600, SAEL 300, Purvah 300 MW","₹2.86 to 2.87/kWh","JMK Research","https://jmkresearch.com/wp-content/uploads/2025/11/RE-Monthly-Report_Oct2025_JMKResearch.pdf"],
+["KREDL Pavagada 250 MW solar + 1,100 MWh","Feb 2026","Pace Digitek","₹5.51/kWh","Saur Energy","https://www.saurenergy.com/solar-energy-news/karnataka-awards-250-mwac-solar-plus-bess-project-to-pace-digitek-at-rs-551unit-11095502"],
+["KPTCL BESS, 350 of 500 MW awarded","Apr 2025","Pace Digitek 250 MW, Sarala 50 MW, Oriana","₹2.49 to 2.54 lakh/MW/month","P&W Solar","https://www.pandwsolar.com/kptcl-awards-1-gwh-bess-auction-to-pace-digitek-sarala-projects-and-oriana-power/"]];
+document.getElementById("awards").innerHTML='<h2>Awarded tenders: who won and at what price</h2><p>A partial list from press reports. Confirm on the official result notice.</p><div class="tblwrap"><table><thead><tr><th>Tender</th><th>When</th><th>Winners</th><th>Tariff</th><th>Source</th></tr></thead><tbody>'+AW.map(function(a){return"<tr><td><b>"+a[0]+"</b></td><td>"+a[1]+"</td><td>"+a[2]+"</td><td>"+a[3]+'</td><td><a href="'+a[5]+'" target="_blank" rel="noopener">'+a[4]+"</a></td></tr>";}).join("")+"</tbody></table></div>";
+var TABS=[["open","Open now"],["closed","Closed"],["result","Awarded"],["old","Old tenders"],];
+function show(k){
+ document.querySelectorAll("#tabs .chip").forEach(function(c){c.setAttribute("aria-pressed",c.dataset.k===k?"true":"false");});
+ var list=k==="all"||k==="open"||k==="closed";
+ document.getElementById("main").hidden=!list;document.querySelector(".bar").style.display=list?"":"none";
+ document.getElementById("awards").hidden=k!=="result";document.getElementById("archive").hidden=k!=="old";
+ document.getElementById("portalsec").hidden=k!=="portals";
+ document.getElementById("money").hidden=k!=="money";document.getElementById("live").hidden=k!=="news";
+ document.getElementById("strip").hidden=k!=="open";document.getElementById("stats").style.display=k==="open"?"":"none";
+ if(list){state.status=k;document.getElementById("fStatus").value=k;render();}}
+document.getElementById("tabs").innerHTML=TABS.map(function(t){return'<button class="chip" type="button" data-k="'+t[0]+'">'+t[1]+"</button>";}).join("");
+document.getElementById("tabs").addEventListener("click",function(e){var b=e.target.closest("[data-k]");if(b)show(b.dataset.k);});
+document.getElementById("strip").addEventListener("click",function(e){var b=e.target.closest("[data-go]");if(!b)return;show("all");var el=document.getElementById(b.dataset.go);if(el){el.open=true;el.scrollIntoView();}});
+show("open");
+
+/* Animated sky and turbines; add assets/hero.mp4 to play your own video */
+function turbine(x,y,k){return'<g transform="translate('+x+' '+y+') scale('+k+')"><path d="M-3 0L-1 -120H1L3 0Z" fill="#fff"/><g transform="translate(0 -120)"><g class="blade" style="transform-origin:0 0"><path id="b" d="M0 0L-5 -14L0 -70L4 -12Z" fill="#fff"/><path d="M0 0L-5 -14L0 -70L4 -12Z" fill="#fff" transform="rotate(120)"/><path d="M0 0L-5 -14L0 -70L4 -12Z" fill="#fff" transform="rotate(240)"/></g></g></g>';}
+var hero=document.querySelector("header.top");
+var old=hero.querySelector(".arc");if(old)old.remove();
+hero.insertAdjacentHTML("afterbegin",'<svg class="scene" viewBox="0 0 1100 440" preserveAspectRatio="xMidYMax slice" aria-hidden="true">'+turbine(760,390,1.6)+turbine(920,400,2.1)+turbine(1040,385,1.2)+'<path d="M0 390Q300 340 600 385T1100 375V440H0Z" fill="#0d3b2e"/></svg>');
+var v=document.createElement("video");v.className="heroimg";v.muted=v.loop=v.autoplay=v.playsInline=true;v.onloadeddata=function(){hero.prepend(v);};v.src="assets/hero.mp4";
+/* Photo tiles */
+[["solar","Solar","Pavagada_Solar_Park"],["wind","Wind","Wind_power_in_India"],["bess","Battery storage","Battery_energy_storage_system"],["h2","Green hydrogen","Green_hydrogen"]].forEach(function(c){
+ var b=document.createElement("button");b.type="button";b.className="tile";b.innerHTML="<b>"+c[1]+"</b>";document.getElementById("tiles").appendChild(b);
+ b.onclick=function(){show("all");state.sec=c[0];render();document.getElementById("tabs").scrollIntoView();};
+ fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+c[2]).then(function(r){return r.json();}).then(function(d){if(!d.thumbnail)return;var i=new Image();i.alt=c[1];i.src=d.thumbnail.source;b.prepend(i);
+  b.insertAdjacentHTML("afterend","");i.title="Source: Wikipedia, "+d.title;
+  document.querySelector(".credit").insertAdjacentHTML("beforeend",' <a href="'+d.content_urls.desktop.page+'" target="_blank" rel="noopener">'+c[1]+"</a>");}).catch(function(){});});
+document.getElementById("tabs").addEventListener("click",function(){state.sec="all";render();});
+
+/* Credit line, three-line menu, photo gallery */
+hero.querySelector("div").insertAdjacentHTML("beforeend",'<span class="by">Crafted by Vinay Vastrad</span>');
+var M=[["all","All current tenders"],["open","Open now"],["result","Awarded tenders"],["old","Old tenders by year"],["money","Money terms (EMD, PBG)"],["news","Live feed and news"],["portals","All bidding portals"]];
+document.body.insertAdjacentHTML("beforeend",'<button id="menuBtn" type="button" aria-label="Menu" aria-expanded="false">☰</button><nav id="menu" hidden><h2>Explore</h2>'+M.map(function(m){return'<button type="button" data-m="'+m[0]+'">'+m[1]+"</button>";}).join("")+'<h2>Bid here</h2><a href="https://www.bharat-electronictender.com/etshome/ETSPreReq.aspx" target="_blank" rel="noopener">Bharat Electronic Tender (ISN-ETS)</a><a href="https://kppp.karnataka.gov.in" target="_blank" rel="noopener">KPPP Karnataka</a><a href="https://eprocure.gov.in/eprocure/app" target="_blank" rel="noopener">CPPP</a><a href="https://bidplus.gem.gov.in" target="_blank" rel="noopener">GeM</a><h2>Contact me</h2><a href="mailto:vinayvastard777@gmail.com">vinayvastard777@gmail.com</a></nav>');
+var menu=document.getElementById("menu"),mb=document.getElementById("menuBtn");
+function setMenu(o){menu.hidden=!o;mb.textContent=o?"✕":"☰";mb.setAttribute("aria-expanded",o);}
+mb.onclick=function(){setMenu(menu.hidden);};
+menu.onclick=function(e){var b=e.target.closest("[data-m]");if(!b)return;state.sec="all";show(b.dataset.m);render();setMenu(false);document.getElementById("tabs").scrollIntoView();};
+[["Solar park","Bhadla_Solar_Park"],["Wind farm","Muppandal_Wind_Farm"],["Floating solar","Floating_solar"],["Pumped storage","Pumped-storage_hydroelectricity"],["Pavagada, Karnataka","Pavagada_Solar_Park"]].forEach(function(c){
+ fetch("https://en.wikipedia.org/api/rest_v1/page/summary/"+c[1]).then(function(r){return r.json();}).then(function(d){if(!d.originalimage)return;
+  document.getElementById("gal").insertAdjacentHTML("beforeend",'<a href="'+d.content_urls.desktop.page+'" target="_blank" rel="noopener" title="Photo credit and licence on Wikipedia"><img loading="lazy" alt="'+c[0]+'" src="'+d.thumbnail.source+'"><span>'+c[0]+"</span></a>");}).catch(function(){});});
 
 /* Live feed: reads data/live.json, which a GitHub Action refreshes every 10 minutes. */
 function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];});}
