@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-12T12:26:28+00:00",
+ "updated": "2026-12-13T04:51:06+00:00",
  "status": {
-  "seci": "ok, 20 rows"
+  "seci": "failed: The read operation timed out"
  },
  "seci": [
   {
@@ -187,6 +187,13 @@
  ],
  "news": [
   {
+   "title": "Wind Power Tender Tracker | Latest India Wind Auction Results & Tariffs - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZE5aY1NUVGtNdy1TQk9RUVpCVUdFelVHS2xQRHdpaVBoSVhQNVFBT1ItN05rY2xBUVBPcGxrNGRMSFF5QXZjUDBCRGEyZ2YyajRpZ1dONW1xSXlfdWVmZw?oc=5",
+   "published": "2026-12-12T17:44:15+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
    "title": "NLC India Renewables Signs 12-Year Agreement with SJVN for 265 MW Battery Storage Project in Haryana - Indian Masterminds",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3VTSUdsekNsa294NkVrTjVBRmpVb2dXdV9zRlg1YTFibnJiS3p3eElsSFRmdy12bVh0VVRqQzlOVzAtNTItdzM4a0Y4Zmltbk9LOU55QzZQQXFLSUpJcTZib2tZTjN1R2hZQU1rTVpoOUFndFZMUlBaSHBLLVllYW40Zkhnc1ZxVHNBV2RHc1VBZ3kzTlRqWUdwcGZzcWY3YUhJcUd6UEVxc28?oc=5",
    "published": "2026-12-12T12:02:08+00:00",
@@ -201,11 +208,25 @@
    "first_seen": "2026-12-12T12:26:28+00:00"
   },
   {
+   "title": "NTPC subsidiary declares commercial operation of 6.3 MW wind energy capacity in Gujarat - Business Upturn",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTlFPUUFvb2dORGkta25MSjFoVFFpRGZKV2lIcEd4b1RLeHBvblU1WmlHcmg3aWVseDNkT05KWW0ybmw4WWNVZmdla21DLU1TUUlFRDhsUjBXVExuS0lRNFd2NXBFczR5ZUE1dmV1RXRpeXZMZnVTUFZpVWtRRjlLOXJUNzg1dndKUHE1aVEzb3ZJSDBTLUxuZ1ZnWnMxQUhTMVJvd24xeVNmTkFJOVNxMmtDdldxV2F3aXpfNGxyaGJrQQ?oc=5",
+   "published": "2026-12-12T06:22:22+00:00",
+   "source": "Business Upturn",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
    "title": "AT Capital Commits ₹50,000-Crore Green Capex - ESG News.earth",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVTFMcEVVdDZDSjRxYUhQbW83a0JhX3llZF80TkFocXVDYW1waUJNYVN3T3R3ME1YVzRUVEZZcmY1WWYyZEpfSG93bVBDTUJTcTdJeFpTUDlkNW8xNFQ1NW5PYUY3cXJLd3hzbng3U0NtSk9GU0NDU2JTS2dnWkhjamtQZTJpY1VYY0l3VWVRS0NiOTJCRk5aaTdsZVBya012cEE?oc=5",
    "published": "2026-12-12T05:58:11+00:00",
    "source": "ESG News.earth",
    "first_seen": "2026-12-12T12:26:28+00:00"
+  },
+  {
+   "title": "NTPC REL 110 MW Wind BoS Auction Winner Announced - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkVNWkZ1QmExMlhjS1VpZTJKNGwtbElCbloxd193eGg1TVhSREpsbHlPZm9MYm04VkVURzhvS2hPelREU3FZVnhiZENLTl9HZ2NWYi03aGRxR1kzOVc4UHV3NlJDU3JzamptdzBzTXo5TVZJNmJzQzVuOUQ2S29NZg?oc=5",
+   "published": "2026-12-12T02:30:52+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2026-12-13T04:51:06+00:00"
   },
   {
    "title": "News by CNBC TV18 on TradingView, 2026-12-11 — cnbctv:e88d20786094b:0 - TradingView",
@@ -243,13 +264,6 @@
    "first_seen": "2026-12-12T12:26:28+00:00"
   },
   {
-   "title": "Solapur Zilla Parishad Issues Solar Rooftop Tender - https://www.mvapulse.com/",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDh6Yi1RS0RpcUsycFVaSHlBa2t2QTVmQ083YzQxWnlwS0ROc0VtZVdwclJMS0NUTU5DdG1VT1RiUkpTUlJWLUl6VVN0V1NYWnBSajhtM29XMVBrdzFEYW1rSDNiVU13dGdmQkNpZEFnQkRKMzMxMEdHNkNnV05NbFdR?oc=5",
-   "published": "2026-12-11T13:31:47+00:00",
-   "source": "https://www.mvapulse.com/",
-   "first_seen": "2026-12-12T12:26:28+00:00"
-  },
-  {
    "title": "NLC India Subsidiary Named Successful Bidder for 1,000 MW Solar Projects - TipRanks",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjV4YU1xd2U3YzdBdlRBZGhpRUZReWFGMUJzRjB3UkNweUdqWWoySHU1VmFMM3MxbVAydnA4VjJYSGhJTlgxaUUtOXlzc2JzcFRmWG5kcHZ4bjdmdFVzWndzUkUteTAwZXBDbmxOREJrYnB1LUI0NTJRV2s3cTl5U3E3VEd3TnpQZWtuRXY0czd5VHRvYUJiZTVkUmMycWhMUlNtZUl5cTJxQklGcmJKcTU0R3ZiakEtbEJBajRXb1E?oc=5",
    "published": "2026-12-11T13:08:24+00:00",
@@ -271,23 +285,9 @@
    "first_seen": "2026-12-12T12:26:28+00:00"
   },
   {
-   "title": "NLC India Renewable Unit Wins Solar Storage Bid - Kalkine India",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VuV0RmcGlCVHh5S3BjU3JCQzVGRWlmOHEwU3kyZEpmVjZ2bTlHNHl2emhyZHU0VTh4TWFuS0x3X0lZeXRCeG8wekhhbUY2ZDlENk9iV05GN1dUMmNweERNd1pvcld2N3pqUFNIenRBQXlkZGxIeTJoRnEzUE9KaEhzRkwtamRFNjRtUHlhRXRZa1VrN0syWnFmUVZEbjdtdjhGTlBvcGsteTg5TC15S1diM19PRmRROXVrSElhSG5xUGVq?oc=5",
-   "published": "2026-12-11T10:25:00+00:00",
-   "source": "Kalkine India",
-   "first_seen": "2026-12-12T12:26:28+00:00"
-  },
-  {
-   "title": "NLC India Renewables Wins Solar-BESS Project at Rajasthan’s Pugal Solar Park - Energetica India Magazine",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOLVg4RzFaVEFrNDR0al9RQ1VLQ2pudm5sZjV2ZHZVMThNM1diUW16Z1NIY0FSdkZpSmR4LUdYUnZEWi1QWXlDODlsODVLU2ZFTExRWUlBejdQWlY0MXd5MlFwTUhyYkV1M2dqWjVJN2w0a1cyYjBxRHV2WmNOUy1LMmFqXzZTYXNtcjhUeHRydVVYVURHc21LU1FtS3IzaFdBMDhUZGUzdjhCX1N5SFE?oc=5",
-   "published": "2026-12-11T09:40:06+00:00",
-   "source": "Energetica India Magazine",
-   "first_seen": "2026-12-11T10:11:03+00:00"
-  },
-  {
    "title": "NLC India Renewables Wins Solar-BESS Project at Rajasthan’s Pugal Solar Park - Energetica India Magazine",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTY1MFdxUndQbGZjNWFyV242dDdXM0g1NVFrRXp6ZTV4YTR6Z2tVY3Aza2tMOWd6QUM5VzJ4eG5UNFdaemhzQ2JrUDYxR25xcEZILThuZklhWFJzRlZzbnduVk9JSXlJNTRFSWhnN2RyWDgyV0ppdF9SQUsyT0k1NUd0bW9JU2hscUFNVnRobzRlWVcwWW8wRG9rWFNKRzZfUFlWakxOMGIyR3FGRFJESXdHZw?oc=5",
-   "published": "2026-12-11T09:39:56+00:00",
+   "published": "2026-12-11T09:40:06+00:00",
    "source": "Energetica India Magazine",
    "first_seen": "2026-12-11T23:20:21+00:00"
   },
@@ -334,27 +334,6 @@
    "first_seen": "2026-12-11T23:20:21+00:00"
   },
   {
-   "title": "German Ambassador calls on Union Minister Pralhad Joshi, discusses deepening India-Germany cooperation in Renewable Energy sector - First Despatch",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORUtDeldlVEdtYmxNQmk0bUd6YV80N1VPN01nVjFoNHdLcFNZUjMxRjF3V2hjMXhFbkdKUmR1cTZoWENUdkd3YXR3TnJCZFdXbFN4RWgwTmtXSFg1Zm9ZQ24wc1BYU2tXVkZpUjVLSzJsQjMyNWJlaDgzQWN0T2JMcWhIVXRzUXE0SDNaeGZtbFdGb1VDZUpTRGI3SFQ1b0RxN29obWJNUWFSRXV6ZkVzWWI4TmN1aUJJWjVsVnJjSjJodWdZVTVzaF9LUXhqUENDX3VHQWtqdDVyaHZweEZmWDV4amNSZFh1cU10Mk1YM191QldrOUhsMFQzWTJaZw?oc=5",
-   "published": "2026-12-11T04:54:24+00:00",
-   "source": "First Despatch",
-   "first_seen": "2026-12-12T12:26:28+00:00"
-  },
-  {
-   "title": "Siemens to Acquire Manitoba Hydro’s Grid-Simulation Business - megaproject.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFZZdV9oX3E1VUZ2b0JxNEpQaTgyVzQ5TDBNTUpaZHdXNFpTSUprT1hva1d5MDZ4d09ocVhDYWdkYWtUaGhNTWJCTE03elhTRW5UZXpUMGF4ZXc1VDdxbnlrcDhZeklBS0ZvUjZtdTQ1Mkl4UXV4VkJIdS10U3dvc0hBWHktNWNyMGFhT0xjWlRVdmVtTE15NHUxV0xyQk4y?oc=5",
-   "published": "2026-12-10T23:33:36+00:00",
-   "source": "megaproject.com",
-   "first_seen": "2026-12-12T12:26:28+00:00"
-  },
-  {
-   "title": "Vertiv opens second UAE manufacturing facility - https://megaproject.com/",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdlhlWm5rX21OOHJyU081Z2F0SkZ4MllxTU9WR1RXTXJWNnRPTHJiNkdySXVPSjJQcXRYNTdKc0dsa0lNV2thMmtMcEZDbUpfWFdKeEhteWpBVjB3WURZdWwyQ1dYSWhyR1B6VmpYbWFzQkdjeW13OXdpSW5idjZ1N1o1SWRjNlpFb2VITFJ5Zw?oc=5",
-   "published": "2026-12-10T22:06:04+00:00",
-   "source": "https://megaproject.com/",
-   "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
    "title": "NTPC Green Energy issues 14.82 GWh BESS EPC tender - https://megaproject.com/",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZUE4MXlNbElhM2JHWGU5WEtzWkVvbldCWTFUTjIzOEY0bnJpYkNOVkFnUU5PZTdHMURHaVl2RjlxWUZBQnQtcWZBREc2RXNsaWpJV2hRYmQ5dVRoZHpoN0plZ190US1XZUI2ZGxOVG9pRmw3eXBUM1BkOUNvS1B5eGJqeUU3LXZjWFhMNW01WWtqOUVU?oc=5",
    "published": "2026-12-10T21:10:53+00:00",
@@ -367,13 +346,6 @@
    "published": "2026-12-10T20:15:40+00:00",
    "source": "https://megaproject.com/",
    "first_seen": "2026-12-11T23:20:21+00:00"
-  },
-  {
-   "title": "Toshiba TTDI to invest Rs 737 crore in Telangana manufacturing facilities - https://megaproject.com/",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBUOGF5emw5eG5PWW8taUJpNnhydXJvOS0zWGtSYmdkei1JcTZaUmc3cVpNaXFSTjRDUTMtc0tVYW5iNm1iekNKY1l2dloyQUNNMFdQWEhpanh6cWpCOWxDS3FxWXBXMFVYS0JGOTd4Um50ZzhNb2JoeDZhMUw1VXJScVdJXzBxU0pWTWRfZWlZeTgzUThsblFScS0wVExVZUd5UGJ4QXJ4blpCaHRNT3FzZw?oc=5",
-   "published": "2026-12-10T20:15:40+00:00",
-   "source": "https://megaproject.com/",
-   "first_seen": "2026-12-12T12:26:28+00:00"
   },
   {
    "title": "Hitachi Energy Launches Global Innovation Challenge - https://megaproject.com/",
@@ -408,13 +380,6 @@
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNWZxa2dpSzdhM2xUOTgyUEtZX0tWcmpjYWM1b0FmUnoxVXZvNmNad1Vnd3REbGFiclZRb3A0V1J6a2hfZWRjcGI0N0hYSFpUVEtzaENCcFFYMU1WV0stOWZGd0lCdUF0UkpWYkRGdXROMHZUS3BZWlNRNWNzN0dNYV9LMmxpLWtXeGpUR1BMbmNZR3lBeC1qaXBYcw?oc=5",
    "published": "2026-12-10T14:58:53+00:00",
    "source": "Indian Masterminds",
-   "first_seen": "2026-12-11T23:20:21+00:00"
-  },
-  {
-   "title": "SECI Names L1 Bidders for 12.25 MW Rooftop Solar Projects - https://www.mvapulse.com/",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPY0dhMkJGUUYyTjI5alFLY3pQUHRicTBna0lRMEYwZkZnblFkZ3ZBdDNMYmxLQk5VS0NRV1F4OGZpTDJjZzNxX2tSLXlSMlhiWTVHRFZaNmZWcjR5TEVfbjJxVksyMGdZQ3B6Yl9kbzZOZ0JQbGZVcldUdnNVUUYxX0ROMlRKaDl3bFY4?oc=5",
-   "published": "2026-12-10T13:40:47+00:00",
-   "source": "https://www.mvapulse.com/",
    "first_seen": "2026-12-11T23:20:21+00:00"
   },
   {
@@ -481,13 +446,6 @@
    "first_seen": "2026-12-11T23:20:21+00:00"
   },
   {
-   "title": "NSW Awards Record 7.1 GW Wind & Solar, 12.3 GWh Storage - TaiyangNews",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5NX1VVMUFTZkRYUnZTSWFoOFlFV2ZWVUcyMFo3LVRHUTZkSEpOTC0zOWFOT3ZDWWpqTTE3STNOMWVpSnphZVFsaE8yTk9pQkNxRHVNVUJHT21RYlJRUGhJVm1IcGlUOG1pUnhza3BZbFlmQUMzTUdUbA?oc=5",
-   "published": "2026-12-10T08:14:41+00:00",
-   "source": "TaiyangNews",
-   "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
    "title": "NTPC Green Launches 14.82 GWh BESS EPC Tender - https://www.mvapulse.com/",
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1GM1pOVHp1Sk9KczNpY3NVLVIxX2hIZTF5eUI5dU9wbmUzYkVsaVdxXzlBcmJsU05kanc2WWtCNzNSZHg4Y2gwSGFlbk1mRWxwbTJpdUtnRGtvcWRVeHBzRk50aFZvX0lPUVREem5UanpjZEhtcVBZcFBiWQ?oc=5",
    "published": "2026-12-10T07:33:10+00:00",
@@ -507,13 +465,6 @@
    "published": "2026-12-10T07:16:32+00:00",
    "source": "Chemical Industry Digest",
    "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "title": "JAKSON Green and Spirare Energy Team Up on Electrolysers for India - energynews.pro",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNeHlfcXE3c2JrdnRZdlN6aV9PX2NKVi16VTRhZVIwaEszUFpaT3V1MXRuREFteUR1dW5NOVBIWEpzbkdEZS1EYWhUMzFzMm1GalpYN18xZkU0NTBHNW51YjVzc1ZpMENNYzExeVpfeDlVc0xzb2JsdksyR2pEUzI0Tkl6Q1FOc0VxdDJQUS1adWNTOXp1TjA0?oc=5",
-   "published": "2026-12-10T07:02:11+00:00",
-   "source": "energynews.pro",
-   "first_seen": "2026-12-12T12:26:28+00:00"
   },
   {
    "title": "CSPDCL Seeks CSERC Approval To Procure 200 MW Solar Power From SECI At INR 2.86 Per Unit In Chhattisgarh - SolarQuarter",
@@ -544,13 +495,6 @@
    "first_seen": "2026-12-11T09:28:16+00:00"
   },
   {
-   "title": "AT Capital Group Commits ₹50,000 Crore to India’s Energy Transition by 2030 - Saur Energy",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcU9XYTRGRERIZEdVdk02Zml5N0NFQkxneENnRUU4bk1VbFhnV1drYUEyRnV2VnNXRW9IeTF2NUZlUk5xRHFEVnVyZ0dGM0kybW1xYUtyYXlQMjhzX3VQMzdlZGppN3Q0NTI3UnFNc3hDMV9uaDJub2NzZk5SLUt2dkRZSUxRYS1VcnFvRWJNVnJKVjgyempZSDMwM2djdmRfOTI0alk3Z2dGVjMxSExodTRDejNCYV9tYU5oaUw3SGJYRHZf?oc=5",
-   "published": "2026-12-10T03:49:36+00:00",
-   "source": "Saur Energy",
-   "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
    "title": "L&T, Torrent Power team up on green hydrogen, starting with IOC's Panipat refinery - Industry Odisha",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRjVhS2lsS2NBV3hCaHI1emJLdENna2NuQVg1d3lCbHVTdkc1UmxtUVJ4aVpsdmVlZXpjMlA2RW1xdmZqLWkxanhjSnZWelBxT2xqdkc0RzBid0xIZzI2TEU3Y0ZjQmlGUzlsTDFBSTkxUG1nQnBUanl0eW1HM3BoYnhNR2pDaTJHUk5KWnJFbnh1amZsdDhCTnRVQ2k3Qm1UMEtkUEtsa21DVEt2YWVXQ1Rab3o2V094VmpKWA?oc=5",
    "published": "2026-12-10T02:00:05+00:00",
@@ -579,13 +523,6 @@
    "first_seen": "2026-12-11T06:56:03+00:00"
   },
   {
-   "title": "Coal India Wins Rs 8,000-Cr Solar Project with Battery Storage - Rediff MoneyWiz",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQX09NWktOLTViVlBaUzA5MDBaVWRiN3NKRFIwbU1TNnBVOEZ5cTBCLVFtaXhQaTgycTRBeVQzcEJvbkJZOEEtTTFmUG83TnRObHUtd0hLUVRTWHV5V21uNTFOZ29SLUFqWURFV3JjREVZV1lXREdLNEd1c29ycU13a3FHWlhLdnpNRVJkRG9xcC1aQTQ5c2NFZ1dveVU2bFZWT2VNWk44d3NMTGdkS1dQUzhXY2JkcUNiVlHSAboBQVVfeXFMUF9PTVpLTi01YlZQWlMwOTAwWlVkYjdzSkRSMG1NUzZwVThGeXEwQi1RbWl4UGk4MnE0QXlUM3BCb25CWThBLU0xZlBvN050Tmx1LXdIS1FUU1h1eVdtbjUxTmdvUi1BallERVdyY0RFWVdZV0RHSzRHdXNvcnFNd2txR1pYS3Z6TUVSZERvcXAtWkE0OXNjRWdXb3lVNmxWVk9lTVpOOHdzTExnZEtXUFM4V2NiZHFDYlZR?oc=5",
-   "published": "2026-12-09T15:33:31+00:00",
-   "source": "Rediff MoneyWiz",
-   "first_seen": "2026-12-11T23:20:21+00:00"
-  },
-  {
    "title": "SECI Invites Bids for 6,000 MW Solar Projects With Battery Storage to Ensure 24,000 MWh of Assured Peak Power Supply - Indian Masterminds",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT3ZLMnBaRVF2UDQycDBscVI1dy1oQnBiN1V1bEpQS01PbWZBc3BJUG9Sa1ZXdkthYnV3WGJERlVwR2N1Q3M0b0I1UGNNdUo1RkdVVlc0NURpT3BGbFdTV3c2aDc5RElRajNBT0tQM19Za0EtNnBZbVpGRllMUHlZUFk2Vk5GZVpmRUFOMkNGUHpsQ1FVTk4zTA?oc=5",
    "published": "2026-12-09T13:39:59+00:00",
@@ -605,6 +542,69 @@
    "published": "2026-12-09T13:35:25+00:00",
    "source": "https://www.mvapulse.com/",
    "first_seen": "2026-12-11T06:56:03+00:00"
+  },
+  {
+   "title": "APTEL Quashes CERC Rejection of Wind Change-in-Law Claim - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNLW81M3ZDa2p4RUZ1WG0zRmNTX2hTLXRmajBLZGU1NWNKRUszZ2tVRjZPa0pFSDRWR1I4Z2NGQVRhMWkxclU1ZEJXcnNvU3hMOWphT0tha3VOaDFvRnh0MElNckVpTzQwZEJPQU1XTGFLSUhqRGo5X1RFZDYxMHZJUEJEYkxINFVJVXc?oc=5",
+   "published": "2026-12-09T13:33:55+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
+   "title": "Rajasthan REIL Floats Rooftop Solar BoS Tender - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBsa1pMVVRwcFAtQnBsRTI2MEhPSWc4U1F6V3ozdkR4UTFQWUR5bVlsTFpkUzNScjc5Ny1OLUxhR1FneHBQb3F4ckxwVFRfbm96aWN3djRNcDZWUk9OdC1EWGItSVNDSjdyOU9zZUw2OXRXT3RHRDZmek9mSGg?oc=5",
+   "published": "2026-12-09T13:31:44+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
+   "title": "AT Capital to invest INR 50,000 crore in India’s energy transition through Juniper - pv magazine India",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNM1loNEFtb2ZqTzM2bVFiRkxIbEplLTY3OVFaeXVrX3N5X0xRcDJkZTF4WndCWDVnZXZCeGNOODRQWC1lblFaZjJhRUNqOTdsd1RYSzhHNFRNUFNaNUY2QjBOUktVbk9YQmZsRU9MYXpFbmxMVGkxcmozSlpLN0txUlVmVjgtRkN4Z01wM3RzNFpyYjJ3T3BvWHl0WWVSM1NOa0JuZmxuMVViUVdxREdrbE1NYmxtS0w4blk2azZCaDIxS0tG?oc=5",
+   "published": "2026-12-09T12:45:06+00:00",
+   "source": "pv magazine India",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
+   "title": "India's wind energy sector to need nearly 38,000 technicians by 2030: GWEC - Business Standard",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONlRULS1YYTJtSVFOMThVSDd1UE1udnp5Q3hsMGNyTWc1UXpuR0tDZ0pidlM2aDUzMHBLMktfdnRTNk1VcW5hRkp0NFhJS2NjWXNuMTJyOFRHYVlaZ2VTUXJHaFVfZXRneUtPbGp6aFdBOWpqODNTRUd1Nmtvamk0V3NqT3FyTW5LVkprWGRMQkdoaFZmQnZDTFZHS2R2TE8zWE11M1dYX2NvNzIzQmFVc19QVGxTSy1lT21RV1RFQjVEcVdGTEliTEJQeUxtX2JGZmRDR1p0M1_SAd4BQVVfeXFMTmVNUnRwXzkyNG94TjhDUElUTGR6WTdlazB6QkhLY3lWRFh5RjFOaC1wbm42enhIQnMyX2diYXhIWC1mdVc5YlRveUhLazEtd2NxS1E3eDc5OFR5RFU1N3llSjlzdnJ3Qnc0MzJJM3VvQXFsVkJxSDRyTnZ1UVFGZXlJbHZPWEZfWHU0bGV6VGpuMkNVaWJMU1JQdzA3N3NLVFkxdnNMRDZjOC1xOVpveEJBQmNib2tocjZRc2VkN3dSYjBod1c2UVJjNnlZQlNEazFxZzVIMXhJb3pTYVVB?oc=5",
+   "published": "2026-12-09T12:18:26+00:00",
+   "source": "Business Standard",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
+   "title": "NTPC Green Floats Tender for Robotic Cleaning Systems at 296 MW Fatehgarh Solar Plant - Saur Energy",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQd3ZqVDBnUVFxVVBWQkVKeTN5b1BRT3JuOWZ3OTRDaTlvZ2h6Y3hOM3BkZTFJRUF3OVVHRHlHdVVsLTAxV05famJhSl85R1FBamw4Q2JPeFptc3RHcGJYVG5DTTFTRGFPMDJlNDZleXFMYmNDTlJoT1pwaWtTTXo5b0t3QlJUcmQ0UDJYX0haTlNhRGdBdE5MS3VFZ2pERjgzeS03Q0lYaFlINTZIdjc3ODFBVEtHemRZVUJsSGIybjhyQWtyMkMwYnlCbWxlWG0zMzlUVVVn?oc=5",
+   "published": "2026-12-09T09:31:53+00:00",
+   "source": "Saur Energy",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
+   "title": "AT Capital to invest Rs 50,000 crore in India’s energy transition by 2030 - The Economic Times",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOTFFaV0gxMmEweVhHcHpSRlduTHZYUnRjZXBTUEEwN18weDRidVdBTEVrMUxJcl9CcGMyRG9VdXBmRlZFbFFzbkJydF9MT0x4SUdLVlNPcklKV1k5NjRaU2otOGNpMG5ORVkzQ1EwaFF2dzZBTGhSREJfTnplS3FLODliUnVuaWZSd0ItSDNrUDd4OFpnMGllMGk0UHp2ckxrNHZNMzRoWl91XzcxSEg4Q3dUY2hqem51TjV3eEt1N1hsMHpwY2VFV3gyY1pTM08xTlMtVld2Zjdzd9IB3wFBVV95cUxQRTNCaVVybGVZbTRIem90d1JkaFQ3VWVUdmlHSFdzekpnLVpsMlQzQWZ5bFN6WmgzZXdMZE9POHFzQWZCSG85eC1SUDdjemRlV3lmdmd6X25BWjVSWkZoVWVFU0ZRYTgzZzE1eE5QQnA1M0hBcWE4ZlNMeUp2c1lYYW9uZ2pvSjMtQnNfV2NxS0pCQUNGNjJMMnBQZDZOd2dFMUNpazA5NDRPSjB3UEJZdndidGRtZXloRDREV1BFLW1rczlWQmNjNWlYc28yR0E0YnlWclotQW5jMXdtRzhB?oc=5",
+   "published": "2026-12-09T09:12:13+00:00",
+   "source": "The Economic Times",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
+   "title": "Nitin Gadkari Shares India's Highway Playbook With Nepal, Pitches Diaspora Bonds For Road Funding - Swarajya",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVEdHeGIxZmlJTVNYMlVoRWd2a2RBcUNPVWtLbzhZNjJlRzl6aDEtWTI3VlFCRmt1MVJaLXlna3NDMFFlRTBuaVJfdkxJQUtBT2NMR3A5NXZVUVVUNlVGN1ZVVWxTNk55WjVabkpTaVZfdmJUd2dudVBNd3VJSmtXbmNBc3d6UG9lWFpOVERZUTktWFJaV2dSRG16b1Njb2M4R1czRUdvYUlFaTREV2luU0RGcFBxcUZLUE1IQ2E5SndpZTVwZzhKTVVB0gHaAUFVX3lxTE8tU18zaFoxb1phcUtxY3JjUlRKVml1NUNiLVJ6RUU5c2J4Sk1PX3YwNDhIUXhmald0RVY4QkVteG83ZHhoNEhGeEY5LTRCMGxsWlRNWWVUekMyMmZXRG5TZ0E2STM1UWV2YTE4YVVDSFhJWEtNeVhOWFgycFk1dlktajVXYmdxR2p3dlpiX3lWOTlOSXVTWS1OblY2R29JdXh4QVNYYWU1U3M3N0RlQTdHM2puWk90YWZxS2tRUjNaV1hUSDlQVWk5RHBQd3NkSUdaX0dSd3R5Tnl3?oc=5",
+   "published": "2026-12-09T09:03:08+00:00",
+   "source": "Swarajya",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
+   "title": "SECI Plans Centralised Monitoring of Solar, Wind and BESS Assets, Invites Bids for Five Year Contract - Saur Energy",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQUUxjNlVWVW5hRVo5OHJQeGZsUHN4bDYwMDZNOEtWalNIZHhzZlhCNWM0MzAyQ3dfeUdzWndDRDdvSVE2Q29JR3VHUTQ3TXBPUzBkQUkybDhoUU44YWNhWHV6LXhjQV96Y01UbGRDMkdya1ZPaVk1b0hEZFhlSFo5V0h5eWpCNndlX2trdmJxYjZTN29wdzBtdjVvc25SWFVia2RSa251cy1udnRlLXNHandSZXRtdUx2ZFBIWXFMd0Q0VXo2ZDVNZGcwVE1YaTNrck5CRmNPb0VzUQ?oc=5",
+   "published": "2026-12-09T08:47:37+00:00",
+   "source": "Saur Energy",
+   "first_seen": "2026-12-13T04:51:06+00:00"
+  },
+  {
+   "title": "NTPC Green Energy Invites Bids For Robotic Solar Module Cleaning At 296 MW Rajasthan Plant - SolarQuarter",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZk11djBBTjNBT0R5T3c5Mk9pYXdSVkpNeVRmd05PVzJIbW5mMnRrUlUzVmctNHl3RDZRNHltUzA5SWQ5amZTOEM0Y05LeXUxUGNzLUZ1NVBoUG0xYkM0LUhmQzdUelMyS2JTU214RmIxd1FyRnBvanl6NXp4SmVVWmpaVHhGYnhRTEltTHlXdjVxT1gxVU1pNG1OcHBpVUxqazBHRld4LWN5TTNjYWFQVFdibG1wWG5JbklPbGE2ZWwyd0hDRGc?oc=5",
+   "published": "2026-12-09T08:08:26+00:00",
+   "source": "SolarQuarter",
+   "first_seen": "2026-12-13T04:51:06+00:00"
   }
  ]
 }
