@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T12:53:56+00:00",
+ "updated": "2026-12-16T21:36:10+00:00",
  "status": {
-  "seci": "ok, 22 rows"
+  "seci": "ok, 21 rows"
  },
  "seci": [
   {
@@ -192,37 +192,49 @@
    "due": "2026-12-04",
    "url": "https://www.seci.co.in/tender-details/Ymp_",
    "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "id": "SECI000263",
-   "ref": "SECI/C&P/OP/11/0003/26-27",
-   "title": "Setting up of grid-connected 45.6 MW Wind Power Project (Package 2: Wind)",
-   "published": "2026-07-16",
-   "due": "2026-12-01",
-   "url": "https://www.seci.co.in/tender-details/YmR0",
-   "first_seen": "2026-12-11T06:56:03+00:00"
   }
  ],
  "news": [
   {
-   "title": "SECI tenders 1.5 GW of pumped storage and 1.2 GW of solar-plus-storage in India - pv magazine Global",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN0tvRUdfVnd2YUtqWkJLSWJLd1cxTWQyWW9tc3ptYlo5OENRQlZ3V3dxRV9DRjdBU2VDVEZKSDl5d3g0bXg2RDE5ZFF4WWZZc3hwbzJxX3hTWU8wcjlYS2Z3RUlIM3E4My16OFI1NDFIZWN3NnhpenN6b01mYzZWTGY3UkY4VDdZd2NKUFpGelNncldfM2NJZVBaSWZtalh1RHhHS3VwRk5Id0l3VVlGTkIwM2s1bVlRWjhj?oc=5",
-   "published": "2026-12-16T12:32:36+00:00",
-   "source": "pv magazine Global",
+   "title": "SECI Invites Bids for 1,500 MW Pumped Storage Project in India, Sets January 2027 Deadlines - Indian Masterminds",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZWVLNVVWOThseXRUMGNLVGtlV2wxZk9hQkpRSVZuVDZNSmt0aUgxQ3RrdGQya21Lc3VhWGtQNDBRd3hTUjJmUWJKUDNwelEzYTllMXJHeWUtSmxNTEhXSXFIQW5aeDQ0dV9RMmctb2hMQ3ZFUnVuM3NzTWFhMzFDSHlxSjVQRTJxUGkxSU0wR2VxZ0FaVklxUnRXVmlpQQ?oc=5",
+   "published": "2026-12-16T20:55:26+00:00",
+   "source": "Indian Masterminds",
    "first_seen": "2026-12-16T12:53:56+00:00"
+  },
+  {
+   "title": "Centre bets big on Ladakh’s solar potential; SECI floats bid for 1.2 gigawattsproject - The News Now",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVHFuVzYxQy1EcmVQNnhHQUlDajRxQXM3MWxib0hEb1JUTjNwRjJpWUhpd0Z5d3pKU3k0Qmp6S2lXQV8wcENodXdqbXFxM1c5RlVld3Q4cmF4S19fRWhxR2c5dUhEMUlJLWI5YWI2QjZFaTlXaE9rYlJiYi1xRlFpNm5GeHBIdEdKanA0Umw1OEVDbFV4MVVyV09aeVNkd3E2NVdRU0dWNU83c0x2X05hVVdSbw?oc=5",
+   "published": "2026-12-16T18:40:08+00:00",
+   "source": "The News Now",
+   "first_seen": "2026-12-16T21:36:10+00:00"
+  },
+  {
+   "title": "SECI Tenders 1.2 GW of Ladakh Solar With 4.8 GWh of Batteries - ESG News",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EMTAycGd2THgxVV9QOEdRVnhKNFdzREpUSlQyUWV1bVhlZ0hPQ1YwR0NSVkVWTDNnMmZDbkgwR3h3bURBUlpwM25HSXAwY0tpZXhLZmo2WW1DbnhQT1NDS2lEZHVqSEt6VlFZa0plUzZMNTFr?oc=5",
+   "published": "2026-12-16T17:19:18+00:00",
+   "source": "ESG News",
+   "first_seen": "2026-12-16T21:36:10+00:00"
+  },
+  {
+   "title": "Kalpataru Projects Bags Rs. 25.34 bn Orders, Raises FY27 Guidance - Construction World",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPck55VDM3YWJ3eWxxR1dRb3YtblQtQ0Y0MkpHanl2eVBiLWhvVndJUUxiZGV4M3BXYXEtZzEwalhucDVYRnREUDctQkZuYmJuQURQX0ZIMjR5VlhNaGF4dy1XUEE0c3pyVEVvRGlDRkFRRUtSNHRPQ1hyQmpmdmNFVUJ1dFBlR3Zld29ZQ3NWYnRDVlhSVldaWHJubTVISHlOQTBqb3dUdFhYbWJlUi1UaTZBQkF6NUlOdTktMUttTU0tYWYxM05LdWhEWFhiZXNQalFV?oc=5",
+   "published": "2026-12-16T13:10:36+00:00",
+   "source": "Construction World",
+   "first_seen": "2026-12-16T12:53:56+00:00"
+  },
+  {
+   "title": "Terra Clean Tenders InSTS-Connected Wind Energy Project in Gujarat - Mercomindia.com",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGJJLVNtMDByYU1RLTZ3dURydEpPNVoxZ1Q5anpETGNIYTZTYi1wRDNLajQ0ZVlMWDY3LWJUOTRGMFhrVDh4Zk9MeGd6dVU1V09Ydk91R09wTHJyX3RKWG14aldYajhQbi1Qb1QtZTdEYk1rb2REV2lUZFJnemQyTElub2dLSmtyVWtVckg0RGdtRzlZaHRQV3Zn?oc=5",
+   "published": "2026-12-16T11:16:23+00:00",
+   "source": "Mercomindia.com",
+   "first_seen": "2026-12-16T21:36:10+00:00"
   },
   {
    "title": "SECI Invites Bids for 1,200 MW Solar Plus 1,200 MW/4,800 MWh BESS in Ladakh - Energetica India Magazine",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPNXJ1ZFZzYkpGV1BDX3ZvVW1zWGpLYmhXNUNfXzdIRnZqaV9VamwxZVdOV29GN1I3ZEhjYnhSZldDc0g3ek4xR0h0bWRRTzNENXJzUjFYcWFJOUkyMGpIcXVzdWRjMjNkRGpTQ3BTY3JScnZGakJWbktEYkw3aWhiN0cyQXRtOWpKcDBzTWxPWVFnbmIzSGxxR0ppNEZjbTRtVjJ6c0ZQUDRVZw?oc=5",
    "published": "2026-12-16T10:28:56+00:00",
    "source": "Energetica India Magazine",
-   "first_seen": "2026-12-16T12:53:56+00:00"
-  },
-  {
-   "title": "SECI Invites Bids for 1,500 MW Pumped Storage Project in India, Sets January 2027 Deadlines - Indian Masterminds",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZWVLNVVWOThseXRUMGNLVGtlV2wxZk9hQkpRSVZuVDZNSmt0aUgxQ3RrdGQya21Lc3VhWGtQNDBRd3hTUjJmUWJKUDNwelEzYTllMXJHeWUtSmxNTEhXSXFIQW5aeDQ0dV9RMmctb2hMQ3ZFUnVuM3NzTWFhMzFDSHlxSjVQRTJxUGkxSU0wR2VxZ0FaVklxUnRXVmlpQQ?oc=5",
-   "published": "2026-12-16T08:50:04+00:00",
-   "source": "Indian Masterminds",
    "first_seen": "2026-12-16T12:53:56+00:00"
   },
   {
@@ -251,13 +263,6 @@
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5RNTZkM19SUDBWWTFfaGN6VzFYeW12NXNnNDVlSHZ1VzdaSnR3UGhZOVVvWnJLZW9hdndiN3ZFZko2ZW15Y3k3bDlfRDVzaWxwLURVYlBwQW5hQkFvQnA1c1ZqOG9WTzdHVW5aeDdsUHlxaFo5NGs5UUNR?oc=5",
    "published": "2026-12-16T07:20:22+00:00",
    "source": "Urban Acres",
-   "first_seen": "2026-12-16T12:53:56+00:00"
-  },
-  {
-   "title": "Kalpataru Projects Bags Rs. 25.34 bn Orders, Raises FY27 Guidance - Construction World",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPck55VDM3YWJ3eWxxR1dRb3YtblQtQ0Y0MkpHanl2eVBiLWhvVndJUUxiZGV4M3BXYXEtZzEwalhucDVYRnREUDctQkZuYmJuQURQX0ZIMjR5VlhNaGF4dy1XUEE0c3pyVEVvRGlDRkFRRUtSNHRPQ1hyQmpmdmNFVUJ1dFBlR3Zld29ZQ3NWYnRDVlhSVldaWHJubTVISHlOQTBqb3dUdFhYbWJlUi1UaTZBQkF6NUlOdTktMUttTU0tYWYxM05LdWhEWFhiZXNQalFV?oc=5",
-   "published": "2026-12-16T07:13:07+00:00",
-   "source": "Construction World",
    "first_seen": "2026-12-16T12:53:56+00:00"
   },
   {
@@ -387,13 +392,6 @@
    "first_seen": "2026-12-16T01:38:10+00:00"
   },
   {
-   "title": "Sardinia Hydrogen Transport Tender 980000 Euro Opportunity - Fuel Cells Works",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPSDgwa04tSkpFUzVjMGs3Q1lORnRuOHlRU1g1ckIyNjhMaDZtVm9RY2JoMHlGdE1JZVo0dnlEVzVBS2VqLVhSSm03Vm9sZjhPcVNySVpUbVBUMWw5OEN6Xy04R3cwYkhNcDQ1b1hzZDU2cjBxemhvQ3E2WVlpbDd1aHB6dkVQSzNDZ2FSc2pQeDBibkpFT3hTLWdnUWRlSmpSRHVCSzFNSVlpUmU1dTh3b3FGQlZGTWhIMm1JWkZNMU5vWmZxNFBMWXVLRkdtV2JRcUNnU2h5dmVRNGFk?oc=5",
-   "published": "2026-12-14T16:23:00+00:00",
-   "source": "Fuel Cells Works",
-   "first_seen": "2026-12-15T05:45:50+00:00"
-  },
-  {
    "title": "India discusses measures to address wind energy development bottlenecks - Windtech International",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVVljUmJXLXNiLTJiNFF1OHJacThjWVR2cXAxc29JN01wcXdHd2lSOWJSMlFMSDZ6M2t5VmRzNnlxQzBiQWJRbHAxRk1pQzF5RDVfYmFGRDk5S0EtMm02TlZjTlpMQWNvTHVHMlctTGNnVzA0T2VJN3h0TXVXNktXVGZlNmdOcDl2emI2SS1ZRWlYS0NaMExGR3F5Y3UzRmRRZHAyYktmY2lJUTBCN2oyM3FrR1oybzFVRWJxR2FDbjlVdw?oc=5",
    "published": "2026-12-14T11:34:41+00:00",
@@ -457,13 +455,6 @@
    "first_seen": "2026-12-14T08:48:07+00:00"
   },
   {
-   "title": "Wind Power Tender Tracker | Latest India Wind Auction Results & Tariffs - https://www.mvapulse.com/",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZE5aY1NUVGtNdy1TQk9RUVpCVUdFelVHS2xQRHdpaVBoSVhQNVFBT1ItN05rY2xBUVBPcGxrNGRMSFF5QXZjUDBCRGEyZ2YyajRpZ1dONW1xSXlfdWVmZw?oc=5",
-   "published": "2026-12-12T17:44:15+00:00",
-   "source": "https://www.mvapulse.com/",
-   "first_seen": "2026-12-13T04:51:06+00:00"
-  },
-  {
    "title": "NLC India Renewables Signs 12-Year Agreement with SJVN for 265 MW Battery Storage Project in Haryana - Indian Masterminds",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3VTSUdsekNsa294NkVrTjVBRmpVb2dXdV9zRlg1YTFibnJiS3p3eElsSFRmdy12bVh0VVRqQzlOVzAtNTItdzM4a0Y4Zmltbk9LOU55QzZQQXFLSUpJcTZib2tZTjN1R2hZQU1rTVpoOUFndFZMUlBaSHBLLVllYW40Zkhnc1ZxVHNBV2RHc1VBZ3kzTlRqWUdwcGZzcWY3YUhJcUd6UEVxc28?oc=5",
    "published": "2026-12-12T12:02:08+00:00",
@@ -476,6 +467,13 @@
    "published": "2026-12-12T10:03:27+00:00",
    "source": "Solarbytes",
    "first_seen": "2026-12-12T12:26:28+00:00"
+  },
+  {
+   "title": "Wind Power Tender Tracker | Latest India Wind Auction Results & Tariffs - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZE5aY1NUVGtNdy1TQk9RUVpCVUdFelVHS2xQRHdpaVBoSVhQNVFBT1ItN05rY2xBUVBPcGxrNGRMSFF5QXZjUDBCRGEyZ2YyajRpZ1dONW1xSXlfdWVmZw?oc=5",
+   "published": "2026-12-12T08:00:00+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2026-12-13T04:51:06+00:00"
   },
   {
    "title": "AT Capital Commits ₹50,000-Crore Green Capex - ESG News.earth",
@@ -527,13 +525,6 @@
    "first_seen": "2026-12-12T12:26:28+00:00"
   },
   {
-   "title": "NLC India Subsidiary Named Successful Bidder for 1,000 MW Solar Projects - TipRanks",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdjV4YU1xd2U3YzdBdlRBZGhpRUZReWFGMUJzRjB3UkNweUdqWWoySHU1VmFMM3MxbVAydnA4VjJYSGhJTlgxaUUtOXlzc2JzcFRmWG5kcHZ4bjdmdFVzWndzUkUteTAwZXBDbmxOREJrYnB1LUI0NTJRV2s3cTl5U3E3VEd3TnpQZWtuRXY0czd5VHRvYUJiZTVkUmMycWhMUlNtZUl5cTJxQklGcmJKcTU0R3ZiakEtbEJBajRXb1E?oc=5",
-   "published": "2026-12-11T13:08:24+00:00",
-   "source": "TipRanks",
-   "first_seen": "2026-12-16T12:53:56+00:00"
-  },
-  {
    "title": "Battery Energy Storage Stocks in India: Tenders and Key Names - Univest",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0c4cHB3dl9USDZXQ1Vpb2lBeDVMc2xLNWUza1l6cmZIWDJQSC1KZWQ3clVEY2ppMUZtSFlNX0YzSkJ0RmdISWI2cF8wZlVLMXo4clZRdzRWcS1jb0NsS2w1VXBjclZRY1djdFNVRWFlUFVTOVJQYmJsUGx2eHktSEZkNHpuQ01YLXc?oc=5",
    "published": "2026-12-11T11:39:00+00:00",
@@ -569,6 +560,13 @@
    "first_seen": "2026-12-11T23:20:21+00:00"
   },
   {
+   "title": "SECI Names L1 Bidders for 12.25 MW Rooftop Solar Projects - Construction World",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOazEtLW01SHY4QzZkYUh3cUpEenJ4Y0hUUkx0MmxDN1dlX2lUaVBrNnBvZG5FeW9oSUh3Y0dOVXZoOGtWQlU1WW1uc1Q3WEhrT1IxRTBOSnQxTGxOUWh4RExzYk5aMmJoSFFaWHcxcEpGMzZIUHJodnh5Tk1MVVZsXzJTZUZMMkJzaTZtWU5yN0VPOXowa1prVFI1cjhHbUdWWnF3TGhFUEptR0F0YVV4NlZlbzhVZFhDbGNaT3NFbTRuYUM2NnpzYUR1YUhUWjVhbW9JVFVvYkN1eUpPRUpv?oc=5",
+   "published": "2026-12-11T05:48:10+00:00",
+   "source": "Construction World",
+   "first_seen": "2026-12-16T21:36:10+00:00"
+  },
+  {
    "title": "NTPC Green Energy Signs Telangana MoU for Projects Up to 9 GW - Construction World",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPNTE2UDJTenF5S2ZXQllIbVpGOVJSMzY4VWIyYk5leGZrVXN6enE5SHpNdEVKdkl2X3ZJMnEtLWhLM2hoV2ZCM0szSGtuemNLSG00eVN2Y2trODhnV1pKLVdaT1FlQ2Nzbk9IQW5UYmtvQ0piS1JOdG5yLXJ5TnNYREpPUnN0dHY1ei12RUZud1N1RjNvYndqdjNrcHNGUi1nUnZFSGJ5NURjUGZ4bXlnNVg4Nzg3dFBRb3dXYmFWMlBhY2h6eXU4cWpFaXBLazhZUWF1S1BRamp6S2hWcUdadENsMmY?oc=5",
    "published": "2026-12-11T05:48:02+00:00",
@@ -583,18 +581,11 @@
    "first_seen": "2026-12-11T06:56:03+00:00"
   },
   {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-10 — cnbctv:56c0c84fc094b:0 - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zYTVNZnF1MExLVnBIcm40UzlNYUdOWFZPUHVFMXBrd0tKQ0VUTmJLUGNoUVpmNFZvb05KMTJKNGtTM2tyU1huV1BpMDgtWjVNZmZ3Yms0NFdXX0Jtdm4tanFHS1EzVVk?oc=5",
+   "title": "NLC India arm bags 1,000 MW solar project in Rajasthan with battery storage - CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMFJ5UF8tRkxWTV83VGhKX290MjhORjQyaWNhdzJVXzZFU0F1Ymg0VENSNTlBaU9EaXkwTmV2Q1g3UlNSUjVLeVBaOUZmMHdsZGJpU1FkMUdXOG02a1pEU2lINE9EdURudjBLbEJSV1Q2UENQcDFuamduR1JkNmxleXZ5Ynp0bmJKYmlDRFFBLVlMQ01pMUkyVDAtOWZjMVBYeHB5cFRmN0ViZjYwMDd2ZDg3endGUlhvbkl4LTAyeS0yTFVwVVdsSFlaSQ?oc=5",
    "published": "2026-12-10T15:50:20+00:00",
-   "source": "TradingView",
-   "first_seen": "2026-12-16T01:38:10+00:00"
-  },
-  {
-   "title": "NTPC Green Energy appoints Sarit Maheshwari as MD, Nagendra Mishra as CFO - scanx.trade",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVF9JUnpjSFdZNUxzUzhkenhkaEpQVjdjeUdfQWRIWUdiV1I1RXNTWGI2Q2FYcTI2ZzU0b2phazc3Y0dGWTBPZDJ6MHp5WXFPY0MtVnRrLVhfcjJzVDlLR2wtUDNYVjF6a0dOclk3NWczZ01mQWd6akpXV19YZE51dlBJZ1pqQW1kSFJPanRlLXNYSlJmclNINThtVWYxZm9hVTUweUFnazdNVm4xWTQ2Z0ZjRjBoWWlXeFE?oc=5",
-   "published": "2026-12-10T15:50:13+00:00",
-   "source": "scanx.trade",
-   "first_seen": "2026-12-11T06:56:03+00:00"
+   "source": "CNBC TV18",
+   "first_seen": "2026-12-16T21:36:10+00:00"
   },
   {
    "title": "NLC India subsidiary wins 1,000 MW solar project with 660 MW battery storage in Rajasthan - PSU Watch",
