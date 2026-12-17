@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:48:38+00:00",
+ "updated": "2026-12-17T23:13:17+00:00",
  "status": {
   "seci": "ok, 21 rows"
  },
@@ -196,6 +196,13 @@
  ],
  "news": [
   {
+   "title": "NFL receives urea offers close to previous levels: report - Quantum Commodity Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSUs4LUZNZjZuWWJ2bDNPdFY4a2NZU2x5dzFuSHVLQjg0YS16MzAxTWJoQVJxZk5NemxrVHpEYnQ0cFlWWG1PZlAxZ0p6al9vSzJNd1VNUkN0TVJmdE1zRlZnVWpkZllRLXpaZE9TTzNjVHZSUmZPU3JNNzRRX1ZfMmxTbThSN0puelB6N2tyMDhXT0JqLWZjSS05UUtYQjNsTmxTajlyMmVtTEU?oc=5",
+   "published": "2026-12-17T16:43:29+00:00",
+   "source": "Quantum Commodity Intelligence",
+   "first_seen": "2026-12-17T23:13:17+00:00"
+  },
+  {
    "title": "Juniper Green Energy Partners With Gujarat Government For Renewable Energy Projects - Sahi",
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOX2xyajN6ZzNiVlpDRnZHcDI3ZTYyaDJsTHI3N2tkclE5czJfODRSWUxHem1hZk1EU1JmY05ZMEJQRVpveDVUM2gxMEtGcThwNTFqWnFRSmxSRzF2VlpvYllSQWJmWGJMNjJsZW5pVy1tM1YxclduMWo1bmFmY0lzYUZZZndQTXJRTGFiVG5NX1E5bl9uR29ONXJ3ejJFREViakFXd1I3MlJabkQ5N3c?oc=5",
    "published": "2026-12-17T14:04:52+00:00",
@@ -343,11 +350,25 @@
    "first_seen": "2026-12-16T12:53:56+00:00"
   },
   {
+   "title": "SECI Invites Bids for 1,200 MW Solar Plus 1,200 MW/4,800 MWh BESS in Ladakh - Energetica India Magazine",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRzlKeHkzd0tQR0JGTUFLeWJnbmtUcU5QVGNJenVveHF6SGNuSEFjSUdsMmVFd3VVVkZCYXNzSENCa21GWlV6RW9kTk56Vi1uaGt0NEdYV1FGY1JjVHNMZ0t6T1VTQVM5TU1OTm1uREl3Um5scGM5OEpQbmZYb3MwZ2VLVkdIVkhjSE9lcXFwMlJ5VXlXVXFpX0NRZkFFVVctREN2RVprX1Zfd1hMQXZj?oc=5",
+   "published": "2026-12-16T10:28:56+00:00",
+   "source": "Energetica India Magazine",
+   "first_seen": "2026-12-17T23:13:17+00:00"
+  },
+  {
    "title": "Ørsted Secures 840 MW Capacity For Dadu 1 Offshore Wind Project In Taiwan - SolarQuarter",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbDNYRVYwbkV2S212UUp1djBpRGNxdk9UZjVuVF9XMWJyYmg3VU5KbmZ0VUh5ZEVSYnROeWlWOE4xSUwtckZIUlJvVUw0LVZEODNJZWtqQi02VEhILTFLN3lHSWhnWEUtZHRjY3FnRy1qX1l2Ylk0aXh4S2NNVTI5UjRLMDRDMmlqY21JWWZaSi1NbmJFVk9aRFc5cHZOUTFaNkF2aUozUlhPMmczSldv?oc=5",
    "published": "2026-12-16T08:44:40+00:00",
    "source": "SolarQuarter",
    "first_seen": "2026-12-16T12:53:56+00:00"
+  },
+  {
+   "title": "NTPC Green Declares 6.3 MW Wind Capacity Operational in Gujarat - Construction World",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTktzVm1wQXJSYUpWaHNBeTNvWHBkLXlQLVg4MnJwOVU2aXlCcHg5QTltZVl2bmw1VGJHUm15TzJISGpDc2xJZnBFeWhhVXVGdzR3RGhVQzVzeVhMSEEtRU80emxCSGdsblpBMXhSd1J4YjlHcm9tSUYyWW5VMlZPTVJBc2RaX1JjaWZJdXdOYWY5N1NQM3diQ3gxY2EzMVY0cWJPRGxES0lwSkdtTmFLVDFDMDRJR2Mtd3VNX1FOalMteFBmX2hGSWNWZVZwTGd6Ui04eGFPZWh4MzFaTmU4M3dUbHdTN0E?oc=5",
+   "published": "2026-12-16T08:36:47+00:00",
+   "source": "Construction World",
+   "first_seen": "2026-12-16T01:38:10+00:00"
   },
   {
    "title": "SECI Floats 12 GWh Pumped Storage Tender with Eight-Hour Daily Discharge Cycle - Construction World",
@@ -424,13 +445,6 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzlCV2t3Sy1vYkZ0VUpGbmtubUZqekFxN1JSbkNaN0FXeWNpNkUteEZTSFFGNGhhQ3l4V0pMMjQ0dVJ5aGYzOGdMei0xLUpmYkF6bGd6MFhXNVVYTXd3YXFTajlPNmdDVmZlTzltU01SVndvTlcxczhfSEZjbVJLelkyUWlXQWZYRkZRZTJYZWNzUl83aEgtblVwaFhjWlp0ZTlvdUswM25nbVhubWJLeHMtajFjWU53?oc=5",
    "published": "2026-12-15T12:41:47+00:00",
    "source": "Renewable Watch",
-   "first_seen": "2026-12-16T01:38:10+00:00"
-  },
-  {
-   "title": "NTPC Green Declares 6.3 MW Wind Capacity Operational in Gujarat - Construction World",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTktzVm1wQXJSYUpWaHNBeTNvWHBkLXlQLVg4MnJwOVU2aXlCcHg5QTltZVl2bmw1VGJHUm15TzJISGpDc2xJZnBFeWhhVXVGdzR3RGhVQzVzeVhMSEEtRU80emxCSGdsblpBMXhSd1J4YjlHcm9tSUYyWW5VMlZPTVJBc2RaX1JjaWZJdXdOYWY5N1NQM3diQ3gxY2EzMVY0cWJPRGxES0lwSkdtTmFLVDFDMDRJR2Mtd3VNX1FOalMteFBmX2hGSWNWZVZwTGd6Ui04eGFPZWh4MzFaTmU4M3dUbHdTN0E?oc=5",
-   "published": "2026-12-15T11:51:47+00:00",
-   "source": "Construction World",
    "first_seen": "2026-12-16T01:38:10+00:00"
   },
   {
@@ -600,20 +614,6 @@
    "published": "2026-12-11T13:33:04+00:00",
    "source": "https://www.mvapulse.com/",
    "first_seen": "2026-12-12T12:26:28+00:00"
-  },
-  {
-   "title": "Battery Energy Storage Stocks in India: Tenders and Key Names - Univest",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPN0c4cHB3dl9USDZXQ1Vpb2lBeDVMc2xLNWUza1l6cmZIWDJQSC1KZWQ3clVEY2ppMUZtSFlNX0YzSkJ0RmdISWI2cF8wZlVLMXo4clZRdzRWcS1jb0NsS2w1VXBjclZRY1djdFNVRWFlUFVTOVJQYmJsUGx2eHktSEZkNHpuQ01YLXc?oc=5",
-   "published": "2026-12-11T11:39:00+00:00",
-   "source": "Univest",
-   "first_seen": "2026-12-16T12:53:56+00:00"
-  },
-  {
-   "title": "NLC India Renewables Wins Solar-BESS Project at Rajasthan’s Pugal Solar Park - Energetica India Magazine",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPOTY1MFdxUndQbGZjNWFyV242dDdXM0g1NVFrRXp6ZTV4YTR6Z2tVY3Aza2tMOWd6QUM5VzJ4eG5UNFdaemhzQ2JrUDYxR25xcEZILThuZklhWFJzRlZzbnduVk9JSXlJNTRFSWhnN2RyWDgyV0ppdF9SQUsyT0k1NUd0bW9JU2hscUFNVnRobzRlWVcwWW8wRG9rWFNKRzZfUFlWakxOMGIyR3FGRFJESXdHZw?oc=5",
-   "published": "2026-12-11T09:40:06+00:00",
-   "source": "Energetica India Magazine",
-   "first_seen": "2026-12-11T23:20:21+00:00"
   }
  ]
 }
