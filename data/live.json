@@ -1,7 +1,8 @@
 {
- "updated": "2026-12-16T21:36:10+00:00",
+ "updated": "2026-12-17T01:55:45+00:00",
  "status": {
-  "seci": "ok, 21 rows"
+  "seci": "ok, 21 rows",
+  "news:KPCL KREDL tender solar": "failed: HTTP Error 429: Too Many Requests"
  },
  "seci": [
   {
@@ -236,6 +237,13 @@
    "published": "2026-12-16T10:28:56+00:00",
    "source": "Energetica India Magazine",
    "first_seen": "2026-12-16T12:53:56+00:00"
+  },
+  {
+   "title": "SECI Invites Bids for 1,200 MW Solar Plus 1,200 MW/4,800 MWh BESS in Ladakh - Energetica India Magazine",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRzlKeHkzd0tQR0JGTUFLeWJnbmtUcU5QVGNJenVveHF6SGNuSEFjSUdsMmVFd3VVVkZCYXNzSENCa21GWlV6RW9kTk56Vi1uaGt0NEdYV1FGY1JjVHNMZ0t6T1VTQVM5TU1OTm1uREl3Um5scGM5OEpQbmZYb3MwZ2VLVkdIVkhjSE9lcXFwMlJ5VXlXVXFpX0NRZkFFVVctREN2RVprX1Zfd1hMQXZj?oc=5",
+   "published": "2026-12-16T10:28:56+00:00",
+   "source": "Energetica India Magazine",
+   "first_seen": "2026-12-17T01:55:45+00:00"
   },
   {
    "title": "Ørsted Secures 840 MW Capacity For Dadu 1 Offshore Wind Project In Taiwan - SolarQuarter",
@@ -476,13 +484,6 @@
    "first_seen": "2026-12-13T04:51:06+00:00"
   },
   {
-   "title": "AT Capital Commits ₹50,000-Crore Green Capex - ESG News.earth",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVTFMcEVVdDZDSjRxYUhQbW83a0JhX3llZF80TkFocXVDYW1waUJNYVN3T3R3ME1YVzRUVEZZcmY1WWYyZEpfSG93bVBDTUJTcTdJeFpTUDlkNW8xNFQ1NW5PYUY3cXJLd3hzbng3U0NtSk9GU0NDU2JTS2dnWkhjamtQZTJpY1VYY0l3VWVRS0NiOTJCRk5aaTdsZVBya012cEE?oc=5",
-   "published": "2026-12-12T05:58:11+00:00",
-   "source": "ESG News.earth",
-   "first_seen": "2026-12-12T12:26:28+00:00"
-  },
-  {
    "title": "NTPC REL 110 MW Wind BoS Auction Winner Announced - https://www.mvapulse.com/",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWkVNWkZ1QmExMlhjS1VpZTJKNGwtbElCbloxd193eGg1TVhSREpsbHlPZm9MYm04VkVURzhvS2hPelREU3FZVnhiZENLTl9HZ2NWYi03aGRxR1kzOVc4UHV3NlJDU3JzamptdzBzTXo5TVZJNmJzQzVuOUQ2S29NZg?oc=5",
    "published": "2026-12-12T02:30:52+00:00",
@@ -490,11 +491,11 @@
    "first_seen": "2026-12-13T04:51:06+00:00"
   },
   {
-   "title": "News by CNBC TV18 on TradingView, 2026-12-11 — cnbctv:e88d20786094b:0 - TradingView",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiazFYMnFCcklZc1ZkT0wyUmczTGxRSGRGellyRXBNVS1kaUk2VmdTVnZ4RUtMYzljaE50clBPOEt6eU1NSkxFY09SVmhwZDBiNXJRM19Kc2xOcTZySHBOekJJUk84V0k?oc=5",
+   "title": "NLC India subsidiary signs 12-year battery storage deal with SJVN - CNBC TV18",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPSEV5Y0xjNDVTMVUxcHd3SXQwdlRQYUZNbzRodG9QYlN1dVVQbzYya2FiNExBckhkS0JwVmlZMFljeVlNSFJfeWIxMDFNc1hzcjB1VWZ1ejNlcVQwdDJCOVpWbVUtZnRrWWlCdEJVbzUxa1oyaUt0V3ZCUjVWeVJqODlxRFJHUUdhdDZQdzlHRG9SZ05HcU1XNDBaSVMzNXBHVW9fX20yUl9icEozVkVXcnZzZkxfTF9aWEw5a2tEb9IBxAFBVV95cUxOdzFDZlUzZGZCRGdRbEp4clVGTmlLOWh2VFlDV045dWRwVXMydnVGNjRHUVhoZzRRYXZpY2FMZHZEWHZEN1RmUGVZSERqd0VsSjlENE5PMmVOeE5Fd0ZlSlhPUmxBZkl0WXBYUGhsRllheVBtZWlzWEt0ZGRPRVFrblNNdl9yZm4yNFpxSGs5dFBGNU9CMGR3WDJfQUdHTjRJUlpwSW9oM0Zkbk1sRC01aGktdVVVdWFKWkdHNVFEeW9CQnFn?oc=5",
    "published": "2026-12-11T14:54:46+00:00",
-   "source": "TradingView",
-   "first_seen": "2026-12-16T12:53:56+00:00"
+   "source": "CNBC TV18",
+   "first_seen": "2026-12-17T01:55:45+00:00"
   },
   {
    "title": "NLC India Arm Signs 12-Yr BESS Deal With SJVN in Haryana - PSU Connect",
@@ -537,13 +538,6 @@
    "published": "2026-12-11T11:23:00+00:00",
    "source": "Kalkine India",
    "first_seen": "2026-12-12T12:26:28+00:00"
-  },
-  {
-   "title": "NLC India Renewable Unit Wins Solar Storage Bid - Kalkine India",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ3VuV0RmcGlCVHh5S3BjU3JCQzVGRWlmOHEwU3kyZEpmVjZ2bTlHNHl2emhyZHU0VTh4TWFuS0x3X0lZeXRCeG8wekhhbUY2ZDlENk9iV05GN1dUMmNweERNd1pvcld2N3pqUFNIenRBQXlkZGxIeTJoRnEzUE9KaEhzRkwtamRFNjRtUHlhRXRZa1VrN0syWnFmUVZEbjdtdjhGTlBvcGsteTg5TC15S1diM19PRmRROXVrSElhSG5xUGVq?oc=5",
-   "published": "2026-12-11T10:25:00+00:00",
-   "source": "Kalkine India",
-   "first_seen": "2026-12-16T01:38:10+00:00"
   },
   {
    "title": "NLC India Renewables Wins Solar-BESS Project at Rajasthan’s Pugal Solar Park - Energetica India Magazine",
@@ -614,6 +608,13 @@
    "published": "2026-12-10T13:10:00+00:00",
    "source": "PSU Connect",
    "first_seen": "2026-12-11T23:20:21+00:00"
+  },
+  {
+   "title": "NLC India Renewables wins Rajasthan 1 GW solar-storage award - Multibagg AI",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNT3EzbTBpQ2NhV3FwTHRReGQ5S1UtSnVQaUtVUkdJVHRHaGdXemc3N0s2Wm54LU0tR1dpaHNqendLM0gxeUJJS1NZRlBZemlWU1JpcGljVzdMMjJGV0EyN2Yzem9FcEFYNHREeTB3TGxvRllhXzY3aEhwSFoydEdnWm9DNGFkZXo1VGZMRWEzWEk5N0FwNGpSZC1VSkZVbzcwVGlDSHNReU02OTdoT3hWYXowdWRpM3o0aUNOSFdjNA?oc=5",
+   "published": "2026-12-10T13:08:12+00:00",
+   "source": "Multibagg AI",
+   "first_seen": "2026-12-17T01:55:45+00:00"
   }
  ]
 }
