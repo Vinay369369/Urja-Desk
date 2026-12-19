@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T14:40:55+00:00",
+ "updated": "2026-12-19T18:55:35+00:00",
  "status": {
-  "seci": "ok, 21 rows"
+  "seci": "ok, 20 rows"
  },
  "seci": [
   {
@@ -183,15 +183,6 @@
    "due": "2026-12-07",
    "url": "https://www.seci.co.in/tender-details/YmZ-",
    "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "id": "SECI000288",
-   "ref": "SECI/C&P/IPP/12/0011/26-27",
-   "title": "RfS for 1200 MW ISTS-Connected Wind Power Projects in India (SECI-Tranche-XXI)",
-   "published": "2026-10-07",
-   "due": "2026-12-04",
-   "url": "https://www.seci.co.in/tender-details/Ymp_",
-   "first_seen": "2026-12-11T06:56:03+00:00"
   }
  ],
  "news": [
@@ -329,6 +320,13 @@
    "first_seen": "2026-12-18T15:25:20+00:00"
   },
   {
+   "title": "NTPC Invites EoI from C&I Consumers for Captive Power Projects - Mercomindia.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFVGcnoyVW0wV0l6VzBxdnkzTnBYejIxQUFDVHRvS3pueG5wV1laZjFGSFBNWUxjekNuRENtdUhhOWtlTDRUY19WQ2tEcHRweWZWSGxFMFhueW9oZlU5ZENfbklzckxYd3JHREtMbDAxdmhUcDhfWlNhSllmVTc0THFxVVlBcjUxX0I2LVNtcm50R0k?oc=5",
+   "published": "2026-12-17T05:28:56+00:00",
+   "source": "Mercomindia.com",
+   "first_seen": "2026-12-19T18:55:35+00:00"
+  },
+  {
    "title": "ACME Solar Commissions 25.59 MW/102.36 MWh Battery Storage Capacity in Rajasthan - SolarQuarter",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWURGTGVoOHA4MjZXZzNTZ3RkQS1KRTRIdDY1Q3Rwc1g3NmNsUU5rUEFFeUt3UXJTMEkzZjJtckhUejZvTGJzTTlVdnZQOVVseVkydVlnWVoxMEZ5eDlDbGhIblE3X0ZEd05HSk84bG05MG1mQWljLXJYc0d1SWVPVU81dFdCSUI3elZFWkc0QkJGc1Axb2oxN0Nmd1gxeHB6M0JZZnA4ZEdzOEZ1bnl6WDAzSjJETThz?oc=5",
    "published": "2026-12-17T04:45:57+00:00",
@@ -362,13 +360,6 @@
    "published": "2026-12-16T17:19:18+00:00",
    "source": "ESG News",
    "first_seen": "2026-12-16T21:36:10+00:00"
-  },
-  {
-   "title": "SECI invites bids for 1.5 GW/12 GWh pumped storage, 1.2 GW solar with battery storage - pv magazine India",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMS1UWGdGRE5GT09lUjhiVXY2VUJEODdibEF0QUlqUU1FN25hVjNHWVhfX21pbThXeC0wdlk5c2YteENVVkFGMkY4Nm1DT1VBYldhblg3WGlsR1MtWEJCOU1BakpFckhMVjFfMkhLT1Y3eEROempHU1hKUXJyWHN1NVpURFQzd1JYNENRa3hPMDdSclRKTHI5dnU0NlNlMTFWUWpIbjhEODBkQlFnRTZRa3dkbUdQOFJLa05ZOUlXNVZhLTJCTUFXRGdB?oc=5",
-   "published": "2026-12-16T16:22:02+00:00",
-   "source": "pv magazine India",
-   "first_seen": "2026-12-19T02:38:46+00:00"
   },
   {
    "title": "Terra Clean Tenders InSTS-Connected Wind Energy Project in Gujarat - Mercomindia.com",
@@ -462,13 +453,6 @@
    "first_seen": "2026-12-16T12:53:56+00:00"
   },
   {
-   "title": "Maharashtra's 6.56GW wind base gets spotlight at MNRE task force meeting in Pune: Repowering old wind far - The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxQbFZuT0RPemZXSS0tY1dWT21oS2UyRDdEN3l0T1ZnTVFfVnlDZHg4RFU5NkZjaGJXUE5MR1F3MExpZ0FwQktEcnFxd092YWpGTGtteGhxOElfMWV5dXdkZnhZNmhDVXRfbVN4cXd2LVFIeTRmZm5CRkttSXBMb2VHMkpWSWZZbkJ5bjZlelc3dUo3TzJsS0NaYzBkd2hLdVF6WVN0MjhydUtIZ1pBdWhZTlRwY0pkSDEyYjBkX185bURXUXptQ2VOX3pLaDJOQW5YdFU4dmpwUm9nNDZmY2lDQUx0eGJLX1dPZXJxYUdJT3p3blZrVHNYU25Ob1dtNGc1MDlWaHZnd1lSelAwbmhtZ0E3ZmYtU1hsSEZzbTJPVE0zcm9ubVVIRTc0OXJsUGFUT042Z1dLYkwwdzBYaHJwMm9tclNDTjhIX2RMV3BfclE2VHJjTFBTblE1ZXFRbjFmeXFNVF9qTDZSaWwxZWplcGg3TFQyOXBvZjB6NdIBggNBVV95cUxPSld0SG1kdXFIYTd6WjhxM0pIdHB4ZDNmbjNiVnpZanFzNFRLZmxudlY5X25ZMnNvSEczRDZBVGw4TmZpYWVrNTVvRzlvS2FwVEFpQTBaTVpIUGJ3V2M5WWFXN3V4b0xYYkx6LW1pTWZBa1Badjg3OHlyemJUc0ZzZmhvRm0xRXloNnNPekNSRkNwXzdva3pIZGQ1c0RDY3BILWRNajFybG5qdTdVWTZESTNjdWp1Vm1ZYXlmVHF6UkwtcUxGMF9fVDd6QllMek5zczYzTkZaRlROM0VuXzBxdjU5Z3R2MEZhYjVZUTNGTE1hTTl2Si1yQjVRUzkzdHpPX0I2SkVDaC1uX2lYbDdvRFY4dXlBdEJJM3F1ZFJYcjR3VHZQQkpMVlIxYW4xdEtWaU1EYjNFcVQ3OWR6Qm9semh4LW5LeEl3TTZab1loQWM3QTlVWVpHSjlDdlFYYnJsVHhVSkxyTkpsVVdtS25WTVNuWFdlSGFPMXVURm81WE5yUQ?oc=5",
-   "published": "2026-12-15T17:01:00+00:00",
-   "source": "The Times of India",
-   "first_seen": "2026-12-19T02:38:46+00:00"
-  },
-  {
    "title": "Record Run: Wind hits a new high, but offshore and repowering yet to take off - Renewable Watch",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzlCV2t3Sy1vYkZ0VUpGbmtubUZqekFxN1JSbkNaN0FXeWNpNkUteEZTSFFGNGhhQ3l4V0pMMjQ0dVJ5aGYzOGdMei0xLUpmYkF6bGd6MFhXNVVYTXd3YXFTajlPNmdDVmZlTzltU01SVndvTlcxczhfSEZjbVJLelkyUWlXQWZYRkZRZTJYZWNzUl83aEgtblVwaFhjWlp0ZTlvdUswM25nbVhubWJLeHMtajFjWU53?oc=5",
    "published": "2026-12-15T12:41:47+00:00",
@@ -532,6 +516,13 @@
    "first_seen": "2026-12-15T05:45:50+00:00"
   },
   {
+   "title": "Meghmani Group Signs 50 MW Renewable Energy PPA With GUVNL - SolarQuarter",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjRTTFhySURiZ2pMbHJsVlhnRmNtcVRxZ1pfcGxGQzhJT1BJcGNpMGlZQ2FpX05ORFNPbklKMXktQ1FpbUpRM3lZNEU5d2p2VlV6dGdiZEtIc3diMDZHcFA0dl9jU3EtVVdLTFJicTlVcWlGOUZGTWRvU0dWZ2luaFZaMHV6Q0x5bjBTWndycmpKLVdUdE8yT0JZaw?oc=5",
+   "published": "2026-12-14T10:27:19+00:00",
+   "source": "SolarQuarter",
+   "first_seen": "2026-12-19T18:55:35+00:00"
+  },
+  {
    "title": "Juniper Green Energy Commissions 26.4 MW Wind Capacity, Signs 50 MW Gujarat Wind PPA - SolarQuarter",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN0FIZkdhNWF1OTZGUDVKdndJcHZ4eDAyYnRIWEpZWVY5QXp2SmoxQkFjeEFUQTNuWlRVbTZvTGN2eWQweGJGRld6Qzg2UnZfNzRNdVJMYnROM09BekJrc2RJOEJjMmN3NjdndlBfZXU2ZmJjaFJ5X2hTNGRyV3kwZXJwbndpMkFIa042djhqWnlkbTVqMnRSM05sWEZGbUliRkEybC0tOVN5blB1S1lTMzhobDUtMGd4bDA5ZA?oc=5",
    "published": "2026-12-14T08:03:39+00:00",
@@ -581,6 +572,13 @@
    "first_seen": "2026-12-18T19:58:37+00:00"
   },
   {
+   "title": "DEWA Gets 3.2 GW of Solar With Six-Hour Storage at 2.485 US Cents a Unit - Saur Energy",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWFCdDZVZkRnWkQta3NvU2taZ1RxZ3NfZE1yMWpuVjRGWVZab0RZV3RVWDNVeHR0LXcyMi1ZU3NJWkNQMFVOZnZ6MzhGTEdHYUZFVmk3c3Mxb2JwSFlRMzJTd0pmZFVUTmpyZ3Vjc05TRloyaXVVQU5PaWxuT0N3U0w0SEFnY2Q2Nzh6SEtnMVBESzFsbDVHX0EwTWQzLW15ZlBjVlk4UGdsZFJ4ZmdyakZSM1BfQjdNa19lSmxPak16QQ?oc=5",
+   "published": "2026-12-14T04:18:41+00:00",
+   "source": "Saur Energy",
+   "first_seen": "2026-12-19T18:55:35+00:00"
+  },
+  {
    "title": "AT Capital Commits ₹50,000-Crore Green Capex - ESG News.earth",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVTFMcEVVdDZDSjRxYUhQbW83a0JhX3llZF80TkFocXVDYW1waUJNYVN3T3R3ME1YVzRUVEZZcmY1WWYyZEpfSG93bVBDTUJTcTdJeFpTUDlkNW8xNFQ1NW5PYUY3cXJLd3hzbng3U0NtSk9GU0NDU2JTS2dnWkhjamtQZTJpY1VYY0l3VWVRS0NiOTJCRk5aaTdsZVBya012cEE?oc=5",
    "published": "2026-12-12T05:58:11+00:00",
@@ -606,13 +604,6 @@
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLV9Va2xyRU81SGxWUUI2NExIOXZNMkw1aFMxR0xsbnBTeXlfYUNScUpJR0hIaGdnZlFRamEzZnZkWHIwa2JUdHVuZTc3cnAzemtreUtZbmttLVlsQXl2VmlxNWpMWU5CcVNldlVaTEVRRnJLazFRZmtqOERaUU9vNWJibDl0ejFZcFYzT2VLWmJqN1ZocjNqU1o1UjhOSWdRdlQzOUhqWVE4QnJQczQycjFKVFpvZm8?oc=5",
    "published": "2026-12-11T14:10:00+00:00",
    "source": "PSU Connect",
-   "first_seen": "2026-12-19T02:38:46+00:00"
-  },
-  {
-   "title": "NTPC REL Announces Winner of Its BoS auction for 110 MW Wind Project - Mercomindia.com",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOODBad3BqcUFvNUpubzBKNmQtTUZCOW9TQm1ZMm5fdTM2cUVtQXdkVU81Smo0UXNCbVRDdWxGUW1saWsyMTYwLTdLeTRmSjVWS3lTLWxmVFB2TFVTZnVqV3QwdmN2SExnN1RJQjB3ajFvcW4tSmhXTDBld2tBdk5MeVpVNXM0TzNCQVVQNjdkWXdqbmx2M1hV?oc=5",
-   "published": "2026-12-11T13:52:30+00:00",
-   "source": "Mercomindia.com",
    "first_seen": "2026-12-19T02:38:46+00:00"
   }
  ]
