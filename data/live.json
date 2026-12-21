@@ -1,7 +1,17 @@
 {
- "updated": "2026-12-21T02:44:21+00:00",
+ "updated": "2026-12-21T09:47:23+00:00",
  "status": {
-  "seci": "ok, 20 rows"
+  "seci": "ok, 20 rows",
+  "news:SECI tender": "failed: HTTP Error 503: Service Unavailable",
+  "news:SECI RfS BESS": "failed: HTTP Error 503: Service Unavailable",
+  "news:NTPC Green Energy tender": "failed: HTTP Error 503: Service Unavailable",
+  "news:NLC India Renewables tender": "failed: HTTP Error 503: Service Unavailable",
+  "news:NHPC BESS tender": "failed: HTTP Error 503: Service Unavailable",
+  "news:green hydrogen tender India": "failed: HTTP Error 503: Service Unavailable",
+  "news:FDRE tender India": "failed: HTTP Error 503: Service Unavailable",
+  "news:wind power tender India ISTS": "failed: HTTP Error 503: Service Unavailable",
+  "news:solar BESS tender India": "failed: HTTP Error 503: Service Unavailable",
+  "news:KPCL KREDL tender solar": "failed: HTTP Error 503: Service Unavailable"
  },
  "seci": [
   {
