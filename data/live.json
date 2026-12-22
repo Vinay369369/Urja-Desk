@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T16:12:38+00:00",
+ "updated": "2026-12-22T21:34:15+00:00",
  "status": {
-  "seci": "ok, 20 rows"
+  "seci": "ok, 19 rows"
  },
  "seci": [
   {
@@ -174,15 +174,6 @@
    "due": "2026-12-08",
    "url": "https://www.seci.co.in/tender-details/Ympw",
    "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "id": "SECI000249",
-   "ref": "SECI/C&P/IPP/13/0002/26-27",
-   "title": "RfS for assured Peak Supply of 1000 MWh (500 MW x 2 Hrs.) under CfD Mechanism from ISTS-Connected RE Projects (SECI-CfD-I)",
-   "published": "2026-04-19",
-   "due": "2026-12-07",
-   "url": "https://www.seci.co.in/tender-details/YmZ-",
-   "first_seen": "2026-12-11T06:56:03+00:00"
   }
  ],
  "news": [
@@ -191,20 +182,6 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQZDc1bDNLWTd2Y1ZUNTNfZTl0cksxZlBueEUwQ2RsZ3l1dDlBaFdnWFJtU01PdjU1NWtTU3Z5QjFhWEdvWHZ2NjMxdEJtLV9tdjdaSE5EbW4tWmZ4VzBKbEVwcHN5NTQ3UDNoSUhiVmY3ZHQtVk5CckNjSUZISHRvN0c4RE9rVUJjU3hFOHlxYVh0M0tGY2FqTDZyMk1JcE1CZGdfaHgzQUJ5SV9j0gG6AUFVX3lxTE14bGo5elhGZ0RNS3g2LWstc3I2clZ2MEpGVE9sVTJXTjYwVml1Tmk5YlE3WlRTbnVDVE5HT3lZdmIwdERhZVZFN1ljeWZOb29sZXBqWEJHWjJzZzJGMmx6bnNxc1BEd3UzbGJoM29mWUlvTGZ6LXhZVXNnc3IxMXFTckoyUm5sVjF4LVNNcnJwMVA1VC1TbkFpa3RHVUlVVWpmZTdmLWd2Q2VvQUZEUlp1SEh2VWlaUldWQQ?oc=5",
    "published": "2026-12-22T15:13:55+00:00",
    "source": "PSU Watch",
-   "first_seen": "2026-12-22T16:12:38+00:00"
-  },
-  {
-   "title": "India’s Renewable Energy Capacity Reaches 309.70 GW, Attracts $123 Billion Investment - Sarkaritel.com",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQ3h4aFByRk9hVHNSc09hdGhLU3VXbjlCN19VdWdPMWR3cXVFODR6Tml3ZG1zVC1nTFBMSEl6MmVmZVVEbGg2STQ3MzNaa1hvZW5wdmdNODNlcHdFaVN2ZEJsNUdpU3l6d0l0bE5UQjJUUUR5TTFkaUlOdmZVei0xaHhXZGZZZ2pxRmJlaURQQWliSUU?oc=5",
-   "published": "2026-12-22T11:36:10+00:00",
-   "source": "Sarkaritel.com",
-   "first_seen": "2026-12-22T16:12:38+00:00"
-  },
-  {
-   "title": "Namibia inaugurates its first green ammonia plant after nearly three years of delays - Hydrogen Insight",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdVIwV1NuODZqOERKcHdZZFI1ZnhQcGFsR0FnTGFpMnJHQ3BZVlBCNU1zcUlQZGdvZlNteVgxaTB1WWM3NUM2bFFLZ2tDZl9Mb1BZNVNkdFhaaTkzT3JjVmNTX1h5dXZZODltUEU4dGoyNkNIYnVFM0JXV3MxdnROc0gwWUtzT1F6TndIZzhybzJVa1NoSFpBN05TbEhndWx2Q1hielkwWWRreXlMMXhkNnkxRFJoNzVJZFR1U3ZsMXZzM1gzU3RGZmFBOU5uYnlJQkwzaFdB?oc=5",
-   "published": "2026-12-22T10:57:26+00:00",
-   "source": "Hydrogen Insight",
    "first_seen": "2026-12-22T16:12:38+00:00"
   },
   {
@@ -220,6 +197,20 @@
    "published": "2026-12-22T06:26:38+00:00",
    "source": "Renewable Watch",
    "first_seen": "2026-12-22T08:39:21+00:00"
+  },
+  {
+   "title": "Interview with Akshay Hiranandani: “Demand for FDRE and RTC solutions is growing” - Renewable Watch",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWHF6aldyTGVuMVJ6YjlaTmloZ3NEcC1IWU5vTUVzSW9IYzNEbmY4RWVoM2lFcTVtdzFaOXgwR0xqWWtoQ0pGWTdrdEpZaC1VNEtNNUF0eDlzaktsTjJqd0luTS12U1R0c0RWMXlIZWVfNVVLbUhsNndJWHF4M1dxWkRfTGhMQ0ZTOUJBT2VQV180Sllual9sSTV6SWRCVkRDWGt4RjJ6VDhDbEg5UkJYVW0tQ1hvamJXVmpENnRNVWVKVGs?oc=5",
+   "published": "2026-12-22T05:51:59+00:00",
+   "source": "Renewable Watch",
+   "first_seen": "2026-12-22T21:34:15+00:00"
+  },
+  {
+   "title": "Daily News Wrap-Up: India’s Top 5 Utility-Scale Solar Tenders in 2026 - Mercomindia.com",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUlwUjF4Y09ObmhtS0FzbGdtTUl2em54NzFXUFUtTjBlcUNYcXY5SnNQZmlSc1RDWDBlZ3NDX01iNFdyZkhJX1FGZVItNnowZUV2S3hQS083alNOMGd3aXBZaEFlQ3pwalczcHZ1U2hvRWs3VFFvZVRpX1pwU2dXd2ZFbHdROVJwM2FPRXVITVhKYmpyaS1CTWFRYw?oc=5",
+   "published": "2026-12-22T05:48:40+00:00",
+   "source": "Mercomindia.com",
+   "first_seen": "2026-12-22T21:34:15+00:00"
   },
   {
    "title": "Unlocking Potential: Next steps for the distributed renewable energy segment - Renewable Watch",
@@ -268,13 +259,6 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeW43SmE2QlJnNDRVVi1HejlhZGNLdkY5TEdWdXZac3djLS1wZkhadTVncDBERFJJQ0U4SnAxcEpRN2x5VUJVLS1hX0NibG5WMUxqeTJTUks2N1hPTnBRa0xZUlB6Vm9IR3dnbG80eUgtTUJVZ3VuQVl0bVVNUHo0TEtCTGFxOXBOcVN1UnZaRTQ1T0JtQ0hMdzFB?oc=5",
    "published": "2026-12-21T10:54:48+00:00",
    "source": "Energetica India Magazine",
-   "first_seen": "2026-12-21T19:33:42+00:00"
-  },
-  {
-   "title": "SECI Tenders 1,500 MW of Pumped Storage Under 40-Year Contracts - ESG News",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE13Tk1GVXNES1U5RWV2b3k2YnNvNVhUaFdiWTA3d2R4UWxaRXVCbW4xUjBFdUpyQVBmSlY1OTdiSGJyRzlFV1N5UFNzU2lQZXVzeVhHS0hsTm1ZY0lXNml4WmNnRXVfMkx3VTVFN1pzYw?oc=5",
-   "published": "2026-12-21T08:53:06+00:00",
-   "source": "ESG News",
    "first_seen": "2026-12-21T19:33:42+00:00"
   },
   {
@@ -411,6 +395,13 @@
    "first_seen": "2026-12-21T02:44:21+00:00"
   },
   {
+   "title": "Vestas Wins 64 MW Wind Turbine Orders from Statkraft and RenoEnergie in UK and Czech Republic - GreentechLead",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMWZMNktrc05HU2dNNU8zVlFzU0JwaGY5QkpWY0hpLTRXeHRGWEt6YkxkRzN3dlpCODNlWllZZ0d1UjhaQVpFVC1OMXRkaTBZSFZDdDZjZ0c1a0RvclhXREd1dkpYNmhKR1ZoYXIydG1qeEtPak9FaHR3bEVJWkk2UGJtWWpEQWJ5RmJnT1VB?oc=5",
+   "published": "2026-12-17T11:57:44+00:00",
+   "source": "GreentechLead",
+   "first_seen": "2026-12-22T21:34:15+00:00"
+  },
+  {
    "title": "SECI tenders for 1.2GW/4.8GWh solar-plus-BESS in Ladakh - PV Tech",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0s0d2h6eURYQ05JX2VRbUdPQ1RXVXRqMkMyRVMybnJpOTVtMW53QUlFOWRDbXQxT28tLUtCdDRQQlpTdkJtenpxcDlzN04wdmpfZjZyanRHOVVtRW9mS2dHeGhTaFVEQkliNjBQZEhpSXpETERnYVgzS2QyTEl1WnJmUXY?oc=5",
    "published": "2026-12-17T10:40:11+00:00",
@@ -430,6 +421,13 @@
    "published": "2026-12-17T07:31:50+00:00",
    "source": "https://www.mvapulse.com/",
    "first_seen": "2026-12-20T11:14:39+00:00"
+  },
+  {
+   "title": "ACME Solar Commissions 25.59 MW/102.36 MWh Battery Storage Capacity in Rajasthan - SolarQuarter",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWURGTGVoOHA4MjZXZzNTZ3RkQS1KRTRIdDY1Q3Rwc1g3NmNsUU5rUEFFeUt3UXJTMEkzZjJtckhUejZvTGJzTTlVdnZQOVVseVkydVlnWVoxMEZ5eDlDbGhIblE3X0ZEd05HSk84bG05MG1mQWljLXJYc0d1SWVPVU81dFdCSUI3elZFWkc0QkJGc1Axb2oxN0Nmd1gxeHB6M0JZZnA4ZEdzOEZ1bnl6WDAzSjJETThz?oc=5",
+   "published": "2026-12-17T04:45:57+00:00",
+   "source": "SolarQuarter",
+   "first_seen": "2026-12-22T21:34:15+00:00"
   },
   {
    "title": "Terra Clean Issues Gujarat Wind Energy Tender - https://www.mvapulse.com/",
@@ -558,6 +556,13 @@
    "first_seen": "2026-12-20T05:44:24+00:00"
   },
   {
+   "title": "MSEDCL Floats 1,000 MW/4,000 MWh Standalone BESS Tender Under Phase-4 In Maharashtra - SolarQuarter",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlVmRDJySGZzZ1FBS0xxX0RscGFnTHgzV2FCZG1jXzRWeUplcTdlZVljRFI1YXNTVXdvb0V2RU0tYWNvb0ZLaS1GeVQxekEzcE85OTdqMlk1NHo4cmZHY2NITi1fZ21BUGJzQkhjdExPTVdubmxVWUhkYmZsQ3BycHRKYlJDU0dsWldnYlFuc2wzVmJ4VXNneHJyR0hpQlNaWDNZVThyV3NXeTZjZlgwNUZ3cVZnR2wtTkdv?oc=5",
+   "published": "2026-12-14T08:00:00+00:00",
+   "source": "SolarQuarter",
+   "first_seen": "2026-12-22T16:12:38+00:00"
+  },
+  {
    "title": "Maharashtra Discom Issues 4 GWh BESS Tender - https://www.mvapulse.com/",
    "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wYVZ2S25JV0VLY0xyUE5vbFd0NTlUcEtZajZ5cktSVkdlUHJldjhzeGhwYkx1d3dpel9HcktXY280eE5uemRfcTBUR25IQnpjQVlTdWRFSEh4dnRiUTlzUXhQUUxfWWhQQ25sZDlRREJaWmdwQmUyUQ?oc=5",
    "published": "2026-12-14T07:36:03+00:00",
@@ -570,13 +575,6 @@
    "published": "2026-12-14T07:33:10+00:00",
    "source": "SolarQuarter",
    "first_seen": "2026-12-20T05:44:24+00:00"
-  },
-  {
-   "title": "MSEDCL Floats 1,000 MW/4,000 MWh Standalone BESS Tender Under Phase-4 In Maharashtra - SolarQuarter",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSlVmRDJySGZzZ1FBS0xxX0RscGFnTHgzV2FCZG1jXzRWeUplcTdlZVljRFI1YXNTVXdvb0V2RU0tYWNvb0ZLaS1GeVQxekEzcE85OTdqMlk1NHo4cmZHY2NITi1fZ21BUGJzQkhjdExPTVdubmxVWUhkYmZsQ3BycHRKYlJDU0dsWldnYlFuc2wzVmJ4VXNneHJyR0hpQlNaWDNZVThyV3NXeTZjZlgwNUZ3cVZnR2wtTkdv?oc=5",
-   "published": "2026-12-14T07:13:07+00:00",
-   "source": "SolarQuarter",
-   "first_seen": "2026-12-22T16:12:38+00:00"
   },
   {
    "title": "NIRL secures 1 GW solar project with BESS in Rajasthan - Indian Infrastructure Magazine",
@@ -598,13 +596,6 @@
    "published": "2026-12-14T04:42:53+00:00",
    "source": "SolarQuarter",
    "first_seen": "2026-12-22T01:52:21+00:00"
-  },
-  {
-   "title": "DEWA Gets 3.2 GW of Solar With Six-Hour Storage at 2.485 US Cents a Unit - Saur Energy",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNTWFCdDZVZkRnWkQta3NvU2taZ1RxZ3NfZE1yMWpuVjRGWVZab0RZV3RVWDNVeHR0LXcyMi1ZU3NJWkNQMFVOZnZ6MzhGTEdHYUZFVmk3c3Mxb2JwSFlRMzJTd0pmZFVUTmpyZ3Vjc05TRloyaXVVQU5PaWxuT0N3U0w0SEFnY2Q2Nzh6SEtnMVBESzFsbDVHX0EwTWQzLW15ZlBjVlk4UGdsZFJ4ZmdyakZSM1BfQjdNa19lSmxPak16QQ?oc=5",
-   "published": "2026-12-14T04:18:41+00:00",
-   "source": "Saur Energy",
-   "first_seen": "2026-12-22T16:12:38+00:00"
   }
  ]
 }
