@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-23T15:39:10+00:00",
+ "updated": "2026-12-23T20:55:01+00:00",
  "status": {
-  "seci": "ok, 19 rows"
+  "seci": "ok, 16 rows"
  },
  "seci": [
   {
@@ -147,36 +147,16 @@
    "due": "2026-12-11",
    "url": "https://www.seci.co.in/tender-details/Ympx",
    "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "id": "SECI000289",
-   "ref": "SECI/C&P/IPP/13/0012/26-27",
-   "title": "RfS for Assured Peak Supply of 4800 MWh (1200 MW x 4 Hrs.) from ISTS-Connected RE Projects in India (SECI-FDRE-X)",
-   "published": "2026-10-07",
-   "due": "2026-12-08",
-   "url": "https://www.seci.co.in/tender-details/Ymp-",
-   "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "id": "SECI000281",
-   "ref": "SECI/C&P/IPP/11/0008/26-27",
-   "title": "RfS for setting up of 4083.75 kW Grid-Connected Rooftop Solar PV Projects under RESCO mode at Constituent Colleges/Institutions of Central Agricultural University (CAU), Imphal - North Eastern Region (RTSPV T-XIII)",
-   "published": "2026-09-18",
-   "due": "2026-12-08",
-   "url": "https://www.seci.co.in/tender-details/Ymp2",
-   "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "id": "SECI000287",
-   "ref": "SECI/C&P/IPP/11/0010/26-27",
-   "title": "Request for Selection (RfS) of Solar Power Developer for setting up of 3680 kW Grid-Connected Rooftop Solar PV Projects on NDMC Buildings under RESCO Mode through Tariff-based Competitive Bidding (RTSPV T-XV)",
-   "published": "2026-10-07",
-   "due": "2026-12-08",
-   "url": "https://www.seci.co.in/tender-details/Ympw",
-   "first_seen": "2026-12-11T06:56:03+00:00"
   }
  ],
  "news": [
+  {
+   "title": "Ammonia spot trade slow ahead of holiday season - Quantum Commodity Intelligence",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUnBuSXljRlNuZnRiaktnZ09KRXJQZkg4elpybG9OTFVmdWh2VklJMGNLNWJlS1BnWlh2aE5KNmdCdHZrYXhQZUprN3JlU0hDbHNMcEo1Yk1uX1U0R0RqTTF2akxyYUQ3Y1RsQlJjWUM0S2NIZUlpT0hSREJxRGtSUDV5N2wzcXdxOXBxRnR5VzdqRGg1LVRpRE5jbDNCdjA?oc=5",
+   "published": "2026-12-23T17:13:58+00:00",
+   "source": "Quantum Commodity Intelligence",
+   "first_seen": "2026-12-23T20:55:01+00:00"
+  },
   {
    "title": "India Moves Towards Green Ammonia Production with USD 3.6 Billion ACME Project - Energetica India Magazine",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQ1JtcENpWHZzdUktNTRaTWFjZVZmanpnNGgyMklvSTBVdUhvcnNrNkpLWGlfQ0hsTHZxMXljSHJfajF6VGN5RTkweHFxdV95aDViYTZsY2dXSHdwaEtFSEJ5LWtkNDlGWjZid1BlSkdHY2szYzE1QjVQNUtqaVNZMjhVNnlQdVNCZlBCczBBMEc0MmJpX2tQZ3hFTm9qdHFoTGVQYkVWLTMzbFJlNFgtMw?oc=5",
@@ -185,17 +165,17 @@
    "first_seen": "2026-12-23T15:39:10+00:00"
   },
   {
+   "title": "Wind Power Tender Tracker | Latest India Wind Auction Results & Tariffs - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZE5aY1NUVGtNdy1TQk9RUVpCVUdFelVHS2xQRHdpaVBoSVhQNVFBT1ItN05rY2xBUVBPcGxrNGRMSFF5QXZjUDBCRGEyZ2YyajRpZ1dONW1xSXlfdWVmZw?oc=5",
+   "published": "2026-12-23T09:38:20+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2026-12-23T20:55:01+00:00"
+  },
+  {
    "title": "India receives $123 bn investment in renewable energy in 2021- H1 2026 - ET Manufacturing",
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNeWpVWDhUUmhfNFhRR0FSLWN6eDR5eUhEdVVIOVRWMlNqR0I1NTFwR3pUbWxqMUJMU3c5bkFnRlFPa1lWZmd3dm1uX05jZVFnNkIyb3YtaExZMVpXTWlJUnlwRWQyQVRlTExadW5BRGFKaDgzaGUtcGJZdXA4ckQ4NDE5dnl5cHBZdlJxSXh0M3c2Z2dNVEpNbE1wZmtyemIxQzAyOGQwZm1XN2FWNkhJY01vQXNtTGFQX2pZOG90bHhWYjJ2b3lTbGNaSFMwYjFaTXlKVG1nWHPSAd4BQVVfeXFMTWN3NWdaOWRXczgtZVRfand1akFRNHF6N0xuUUpXTDltamt1NnZMUEZEZ19wTVpVZjd2aXVjTGRRUnpXbEhiV19pUXZQeXprNmJXSGUwSVQ2UlpqWGJUY28yUU9yZVYxUWQ0ZzBjNXIzbWNvQVduTFlfTHZWbmp4cnRIbmd2VUp5QmxkdzN1U3pZVlB1Q09yYkprTjlZbC1pZ0gweHI4S1AwbXRuNm5zMHlkS0xQQjhvRldMcjhFVFhURk1jUUQzWDkzV2dWYUFUSXNabEQ1dXNjMFRLMUF3?oc=5",
    "published": "2026-12-23T07:52:30+00:00",
    "source": "ET Manufacturing",
-   "first_seen": "2026-12-23T15:39:10+00:00"
-  },
-  {
-   "title": "CMPDI Invites Bids For 25 MW Solar Project With 10-Year O&M In Odisha - SolarQuarter",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnNsak55UUxudFRJUmd6bW85LVAzSjNFbE5hek9ET2pCRWJUOTRLeTBSNGI0bnotOHhIM05vWGRydTV1bjIxU1FDVzExR0ppcG9VSi05RlhOcFRUTWpIa01naDg2SWNVVHZMc04tMi1KaDF1SFAwXzZ3ZklEdVhvV2dKLXZ4YWd3WEp3MU5lQ09FaFZLVXBoeHc1Zk9EQlBaVDdrY2dmeE8?oc=5",
-   "published": "2026-12-23T07:17:53+00:00",
-   "source": "SolarQuarter",
    "first_seen": "2026-12-23T15:39:10+00:00"
   },
   {
@@ -227,6 +207,20 @@
    "first_seen": "2026-12-23T15:39:10+00:00"
   },
   {
+   "title": "Storage Imperatives: Can India scale up battery storage while reducing its reliance on imports? - Renewable Watch",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVW9XLXdZNGFnRGdRTUZGeG1NWUdVMUR0czJqT3ljcVVwYUxCMnZnUU9zQXV4dkRubFVLZFJlTjNmSndQQ1BaeDRJazhSQWZucTJrV1VPX2pKeTRMUXJWQW5iRUZ6OXVJdHVfYlp0Q1NuSlJlVmZjMFBWNDRpQV9mVWt5eFpmQmszOGRTZ3AtbXZuR1FaY3VMOVZhRkJIazBaLXNlS3lUeEJtNVVVWG1yc0FRSWJQYnZkV09fNmQtUkJSVUhKSV8xc3RrLVRMdkFNaVZBYTY3MA?oc=5",
+   "published": "2026-12-22T11:21:57+00:00",
+   "source": "Renewable Watch",
+   "first_seen": "2026-12-23T20:55:01+00:00"
+  },
+  {
+   "title": "Super+el+niño+impact+on+india+power+demand | Tag | energy - ET EnergyWorld",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNXFTUWhmakZ4V2xGbGFIeldBNEFfS01YZTRtT0V1S05KZDdPRVpuSlQzdmVMMXYtR2pQb2twUl9aNmFaWVY1YS1jaUJ2V3V4cW83Smw4Yk1rX21RUDRNU3l4c2t0TmlpbGRJY0VhUzR1Zk9DdUVHcFk2TUlSUU5CcURmRl9sZGRoWGI4MnpvUUJJbXJqLXZLTzB3WQ?oc=5",
+   "published": "2026-12-22T09:07:06+00:00",
+   "source": "ET EnergyWorld",
+   "first_seen": "2026-12-23T20:55:01+00:00"
+  },
+  {
    "title": "NLC India floats 550 MWh BESS EPC tender in Gujarat - Renewable Watch",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUFM1blUwOVNfT1V3V0NZS3ZVR3hHT1NwdUtCWEllNzZHWThRaXN5cUI3WEVGanBXQ1BYNU9JSnZia1hzeHhidDM3bi1aYXNTWHg5VEllT3NDSzh3VW1aSTB1RjhCZ1F1UVh3Zm9iQXVHdWZoMFVPdlpOcnNKeUFBSzN5dHRLTE5BU0NKSFdDSUpjSUZEQlE?oc=5",
    "published": "2026-12-22T07:07:40+00:00",
@@ -245,13 +239,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWHF6aldyTGVuMVJ6YjlaTmloZ3NEcC1IWU5vTUVzSW9IYzNEbmY4RWVoM2lFcTVtdzFaOXgwR0xqWWtoQ0pGWTdrdEpZaC1VNEtNNUF0eDlzaktsTjJqd0luTS12U1R0c0RWMXlIZWVfNVVLbUhsNndJWHF4M1dxWkRfTGhMQ0ZTOUJBT2VQV180Sllual9sSTV6SWRCVkRDWGt4RjJ6VDhDbEg5UkJYVW0tQ1hvamJXVmpENnRNVWVKVGs?oc=5",
    "published": "2026-12-22T05:51:59+00:00",
    "source": "Renewable Watch",
-   "first_seen": "2026-12-22T21:34:15+00:00"
-  },
-  {
-   "title": "Daily News Wrap-Up: India’s Top 5 Utility-Scale Solar Tenders in 2026 - Mercomindia.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSUlwUjF4Y09ObmhtS0FzbGdtTUl2em54NzFXUFUtTjBlcUNYcXY5SnNQZmlSc1RDWDBlZ3NDX01iNFdyZkhJX1FGZVItNnowZUV2S3hQS083alNOMGd3aXBZaEFlQ3pwalczcHZ1U2hvRWs3VFFvZVRpX1pwU2dXd2ZFbHdROVJwM2FPRXVITVhKYmpyaS1CTWFRYw?oc=5",
-   "published": "2026-12-22T05:48:40+00:00",
-   "source": "Mercomindia.com",
    "first_seen": "2026-12-22T21:34:15+00:00"
   },
   {
@@ -402,6 +389,20 @@
    "first_seen": "2026-12-20T11:14:39+00:00"
   },
   {
+   "title": "Government Hits Nearly 70% Of FY27 Revenue Goal, Disinvestment Proceeds Surge Past ₹60,000 Crore - Free Press Journal",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQTWJGdm1DMmFkWWl3QTdKYjFjV3FTc0FMWVBfd3VNOURLNUo4N1FrR0tKMXRHRjU5YWc1eHVtYXJGeFpUenlHWVN4VUtHdzdkcGxVUlRQOGtEaTdOSGdjcDJCd2VWOE5JWld1bDNkekZrSV9zZFRFUGFDZzdkMk4tYjNKZkpDdThiLS0tRVl3NUREVTQ5WUhVenNfbzVBQWJqVEY0ZzRxUFdadGpsOUNqYlN0Qk1MTVZ0QzRRY29LcUhPZ2pRbDJuUXFRTFVIQdIB0wFBVV95cUxPSXA0LTNVWVMtTjY3QkRXSS0yYjRCNXlkalpmeGwwdWdVak5ZUThkM3Yzc3czQW5yNExBMHEyeVkzWDZaa1JDcFV1LXRaSkhmVUQ5QWZpZy1QeXlaRjhRWDczSXpkYUFrbjlqQjNQWDJNa3B0TUZJUENybFpOcDA4LTJTZDNpRjE4VF9aZjUwNWNHUHNoaGZCZXBjLTk4YlNBNGRRQ0w2MlNQSDl6WUNiNENHbDFqa09SckhtZXhSVTVpZ2VRb2c0SmFzMEx4eGwtdWZ3?oc=5",
+   "published": "2026-12-18T11:03:29+00:00",
+   "source": "Free Press Journal",
+   "first_seen": "2026-12-23T20:55:01+00:00"
+  },
+  {
+   "title": "MVVNL Floats 60 MWp Rooftop Solar Tender for 40,000 Homes Across UP - Saur Energy",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVkRvMWRNRnVPaVZRTVBJeGNmZjBWQmRPaGhtQkdUc3F2MEdCZGpyNnp5NFdpeFVTVHBpempDRTU0ekZlN0hoYXA4VTU0LW5fZVY0YTlYSnczSUFXZHFndVhla3A1UUtGaW1VNE01ZFE5cmZERFRTS3lBc1FkSnR1LUNaSGJQTkp4aTBDU3hISXRNbFVmYWZ3TTVDdjFxNkxldW8zMnFCMHp6UTlZd1E?oc=5",
+   "published": "2026-12-18T09:11:19+00:00",
+   "source": "Saur Energy",
+   "first_seen": "2026-12-23T20:55:01+00:00"
+  },
+  {
    "title": "Solar Energy Corporation of India invites bids for solar-plus-storage with 4.8GWh BESS capacity in Ladakh - Energy-Storage.News",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOX2pqc08xMFpjNENSSEJCN1dLTUlrY2U5UlItNFBQejFRZFFhOENuN1lnd280ZzFuNUo3QUd5MFJmR0tHbUJ4VzdWRnRyUldzSmdLNnlMOU50YmlCQXFYZWlrWTM0eWtqOFdMWFZfWHdGQ0hMWDM4aWt1RDVEWXNQeklEYWtKSVQwVm1kd3U2Ty1JMldfNExia2oySkpfV01Ea3ZXN2lZaEdkc3Q1NVREbGhCQTdLTllhakhGcmNkNjZteGc4WjZKV1B6UDdMSDFTWDhXQQ?oc=5",
    "published": "2026-12-18T08:32:32+00:00",
@@ -456,13 +457,6 @@
    "published": "2026-12-17T11:57:44+00:00",
    "source": "GreentechLead",
    "first_seen": "2026-12-22T21:34:15+00:00"
-  },
-  {
-   "title": "SECI tenders for 1.2GW/4.8GWh solar-plus-BESS in Ladakh - PV Tech",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQS0s0d2h6eURYQ05JX2VRbUdPQ1RXVXRqMkMyRVMybnJpOTVtMW53QUlFOWRDbXQxT28tLUtCdDRQQlpTdkJtenpxcDlzN04wdmpfZjZyanRHOVVtRW9mS2dHeGhTaFVEQkliNjBQZEhpSXpETERnYVgzS2QyTEl1WnJmUXY?oc=5",
-   "published": "2026-12-17T10:40:11+00:00",
-   "source": "PV Tech",
-   "first_seen": "2026-12-17T15:13:42+00:00"
   },
   {
    "title": "NTPC Invites EoI for Captive Power and Renewable Projects - https://www.mvapulse.com/",
@@ -542,20 +536,6 @@
    "first_seen": "2026-12-23T15:39:10+00:00"
   },
   {
-   "title": "SECI Invites Bids For 1500 MW/12000 MWh Pumped Storage Projects Across India - SolarQuarter",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSHFmeWx0RzhmdzdvX2VEdzZ6Mjk0cjdBdEhmYUk5NzFfeHFiQ21xNFRISThXQkdaYnM4ZFMwenVubXJhcEtHOEJnV2J0eEk4ME90Sk1ncnhuVkFoeEhKWG52MVhTUXBSWVBicHVpc0picndlLUM1cHdpYnRDbzVndzNKLWpNS21mQWRtTURGUFZDMGtLekVDM28wbllnM0NkSG8xOEZUR3g2WVluNEQybXpJcw?oc=5",
-   "published": "2026-12-16T05:12:54+00:00",
-   "source": "SolarQuarter",
-   "first_seen": "2026-12-16T12:53:56+00:00"
-  },
-  {
-   "title": "SECI Invites Bids For 1200 MW Solar Projects With 1200 MW/4800 MWh BESS In Ladakh - SolarQuarter",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNTl9tUzJfd2t2TUdtWWoxWGswYTlUVVRWX3RONEtwQVZRcUFQZzN3YUhjOHJoelBjbks0V1NJS2xDb2NhV2dtS0ZsSG5lV3UxN2NVMXhQM3ZpeHFZNnZoZ3BTeHNtSmhmWE1FeDU5Y3UzODJtb0JkeVlmeUs2Tkh1UkxHMklXVFdTcXVfYmxxZ1ZrNXl1dVBua2l4bnpObmpSc24xRGpLZTN6UU0tMFQyWG4wUG5nLUp6SXc?oc=5",
-   "published": "2026-12-16T04:23:26+00:00",
-   "source": "SolarQuarter",
-   "first_seen": "2026-12-16T12:53:56+00:00"
-  },
-  {
    "title": "Record Run: Wind hits a new high, but offshore and repowering yet to take off - Renewable Watch",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRzlCV2t3Sy1vYkZ0VUpGbmtubUZqekFxN1JSbkNaN0FXeWNpNkUteEZTSFFGNGhhQ3l4V0pMMjQ0dVJ5aGYzOGdMei0xLUpmYkF6bGd6MFhXNVVYTXd3YXFTajlPNmdDVmZlTzltU01SVndvTlcxczhfSEZjbVJLelkyUWlXQWZYRkZRZTJYZWNzUl83aEgtblVwaFhjWlp0ZTlvdUswM25nbVhubWJLeHMtajFjWU53?oc=5",
    "published": "2026-12-15T08:00:00+00:00",
@@ -589,13 +569,6 @@
    "published": "2026-12-14T18:30:00+00:00",
    "source": "PropNewsTime",
    "first_seen": "2026-12-18T15:25:20+00:00"
-  },
-  {
-   "title": "Juniper Green Energy Commissions 26.4 MW Wind Capacity, Signs 50 MW Gujarat Wind PPA - SolarQuarter",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPN0FIZkdhNWF1OTZGUDVKdndJcHZ4eDAyYnRIWEpZWVY5QXp2SmoxQkFjeEFUQTNuWlRVbTZvTGN2eWQweGJGRld6Qzg2UnZfNzRNdVJMYnROM09BekJrc2RJOEJjMmN3NjdndlBfZXU2ZmJjaFJ5X2hTNGRyV3kwZXJwbndpMkFIa042djhqWnlkbTVqMnRSM05sWEZGbUliRkEybC0tOVN5blB1S1lTMzhobDUtMGd4bDA5ZA?oc=5",
-   "published": "2026-12-14T08:03:39+00:00",
-   "source": "SolarQuarter",
-   "first_seen": "2026-12-20T05:44:24+00:00"
   }
  ]
 }
