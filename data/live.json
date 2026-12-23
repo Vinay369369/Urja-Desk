@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:34:15+00:00",
+ "updated": "2026-12-23T01:44:43+00:00",
  "status": {
   "seci": "ok, 19 rows"
  },
@@ -86,6 +86,15 @@
    "first_seen": "2026-12-11T06:56:03+00:00"
   },
   {
+   "id": "SECI000296",
+   "ref": "SECI/C&P/IPP/15/0013/26-27",
+   "title": "Supply of Energy from 4000 MW/ 16000 MWh Standalone Battery Energy Storage Systems in Rajasthan and Gujarat",
+   "published": "2026-10-28",
+   "due": "2026-12-30",
+   "url": "https://www.seci.co.in/tender-details/Ymtx",
+   "first_seen": "2026-12-11T06:56:03+00:00"
+  },
+  {
    "id": "SECI000295",
    "ref": "SECI/C&P/PMC/11/07/2025-26",
    "title": "RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding",
@@ -101,15 +110,6 @@
    "published": "2026-12-16",
    "due": "2026-12-28",
    "url": "https://www.seci.co.in/tender-details/Y2J1",
-   "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "id": "SECI000296",
-   "ref": "SECI/C&P/IPP/15/0013/26-27",
-   "title": "Supply of Energy from 4000 MW/ 16000 MWh Standalone Battery Energy Storage Systems in Rajasthan and Gujarat",
-   "published": "2026-10-28",
-   "due": "2026-12-24",
-   "url": "https://www.seci.co.in/tender-details/Ymtx",
    "first_seen": "2026-12-11T06:56:03+00:00"
   },
   {
@@ -283,6 +283,13 @@
    "first_seen": "2026-12-21T19:33:42+00:00"
   },
   {
+   "title": "GAIL Awards 600MW Solar and 550MWh BESS Project in UP - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOXzN6dnBoSzh0QWl0UGpTOFBJZlpFY2VOWndRUWxyOVhUc2hEZkEtTmR0ajY0RW1HeDAxRW9TaGptcHlmZlctR1F4MlVPTVR4TzZzbVl4TU9Sc2ZWclJ6eFE3T0xFaVF1dFFJd1Y5ZTF2RjBjRm83RV9waTNMUkFYdHMzcTdrUQ?oc=5",
+   "published": "2026-12-21T07:31:19+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2026-12-23T01:44:43+00:00"
+  },
+  {
    "title": "Skipper teams with HAD-FAB on UK transmission tenders - Multibagg AI",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObHRaYkNqUm95VUx1RENCV1Y3WWpqcEFCSlR6Z1lmRlY2UEV6dTFOa054Z0wzME1UMTlWQl9kVEk3VlBLQ3BoZkJrUjFmNG1wN3UzcXhueDBSYlNtYWprOXIwOXYyYk1yX2tfQkg2SzBvT3doVm5oR3JYb25CMi1KSkpjS1lVT3hweWN4dnRlNA?oc=5",
    "published": "2026-12-21T04:07:38+00:00",
@@ -316,13 +323,6 @@
    "published": "2026-12-19T03:34:21+00:00",
    "source": "scanx.trade",
    "first_seen": "2026-12-21T19:33:42+00:00"
-  },
-  {
-   "title": "Europe’s India Deal Stops at the Solar Panel - Modern Diplomacy",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQM085TTNFZTF6ZjVycTAzbUlYNzRPUlAySUpXbnFhWkVVVXp2UTNnMGJ3NnktRWdsOWo0TkFqWmZlNTRHNExKYmF6eWEyV1otRGllNlFtc3RQOVdZaTBmWDBTZ3RBOHhhMkRDNExCTmlwbkgwRG9TdnhFbVBNakplWlI3WnVMUWl1S0E?oc=5",
-   "published": "2026-12-18T23:00:49+00:00",
-   "source": "Modern Diplomacy",
-   "first_seen": "2026-12-20T20:10:56+00:00"
   },
   {
    "title": "NLC India Renewables Bags 1,000 MW Solar-Storage Project In Rajasthan - TradingView",
@@ -379,13 +379,6 @@
    "published": "2026-12-17T13:38:37+00:00",
    "source": "https://www.mvapulse.com/",
    "first_seen": "2026-12-20T16:13:58+00:00"
-  },
-  {
-   "title": "Green Stocks Face Mixed Market Sentiment Amid Policy Delays - https://www.mvapulse.com/",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdl9BQ3BERGV1VXFVc2llQkhDbFVLXzhvOHl1Z0xhdEUza0lnN01ZdnpYSllRQW1mTWluZHVld2RJNU1CVUU5bnhRdjQtaDQ2Y3NEN2RROWJqZmduZnZFRUpBWHlXWFpOaHNrWnF0b2xPay1ra3VUTmtWT1RKVGtrbEVVaDBBNUtYOGFES3pn?oc=5",
-   "published": "2026-12-17T13:36:52+00:00",
-   "source": "https://www.mvapulse.com/",
-   "first_seen": "2026-12-22T08:39:21+00:00"
   },
   {
    "title": "Ørsted wins UK tender to continue 1.5-GW Morgan offshore wind project - Renewables Now",
@@ -463,13 +456,6 @@
    "published": "2026-12-16T08:36:47+00:00",
    "source": "Construction World",
    "first_seen": "2026-12-16T01:38:10+00:00"
-  },
-  {
-   "title": "NLC India Renewables to Develop 1,000 MW Solar Project - Construction World",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOT3c4d2xjUW1iNk5CYnBodWVRUzR3Z2huQ3lLLU1GRFBFUUZ4VGloLWEtM3hqelhoeWE5Skw4SWMwcDBCX3lxbldJM1FvV3BIM003N2tDTUlCOTg5d0JNeTdRX0FjeXRpb0FWNVRuUEV6Z0tBdVZoMTB5blNqLUY5MjI0VEE0LWVtUEd6QnZJTUNmLXJWLWJic2RVNUhGQWVlSDBDb2xHZW9ZYjJzZzl1U3RJREh0c3JkcHRJMklxUXpQWlJsME41SFJfUE4yT1Z5RUIzcjlNQ2h4UQ?oc=5",
-   "published": "2026-12-16T08:36:47+00:00",
-   "source": "Construction World",
-   "first_seen": "2026-12-18T15:25:20+00:00"
   },
   {
    "title": "SECI Invites Bids for 12.25 MW Rooftop Solar Projects - Construction World",
@@ -596,6 +582,20 @@
    "published": "2026-12-14T04:42:53+00:00",
    "source": "SolarQuarter",
    "first_seen": "2026-12-22T01:52:21+00:00"
+  },
+  {
+   "title": "NLC India Renewables Signs 12-Year Agreement with SJVN for 265 MW Battery Storage Project in Haryana - Indian Masterminds",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd3VTSUdsekNsa294NkVrTjVBRmpVb2dXdV9zRlg1YTFibnJiS3p3eElsSFRmdy12bVh0VVRqQzlOVzAtNTItdzM4a0Y4Zmltbk9LOU55QzZQQXFLSUpJcTZib2tZTjN1R2hZQU1rTVpoOUFndFZMUlBaSHBLLVllYW40Zkhnc1ZxVHNBV2RHc1VBZ3kzTlRqWUdwcGZzcWY3YUhJcUd6UEVxc28?oc=5",
+   "published": "2026-12-12T12:05:58+00:00",
+   "source": "Indian Masterminds",
+   "first_seen": "2026-12-23T01:44:43+00:00"
+  },
+  {
+   "title": "Coal India wins 975 MW solar and 2,540 MWh BESS award in Rajasthan - Solarbytes",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNWpidGRfdTNGbkxfaVhBRFEwVUFuYWlOdmpuN2FSWURiRzN1R0Q0cjhpaVV4cWxzTHZEdWFYSnM5c1NSV1JZcHNKNmI3aXJBd0R4RGotMEZzcWxCTFE5amV3UjhnYnJSNElBVTdEaUZqY29lazlxaFVuMFlpR3ZpaTQ4bWRwV2VzZmh2VllXamgwNl9aNDhDVl9SaU5zZzFIQlk1dV9pZjRaMndQVDhHUVNZLVJWeUcyM2h2cERGZ1A3a01ZRWQ2Sw?oc=5",
+   "published": "2026-12-12T08:00:00+00:00",
+   "source": "Solarbytes",
+   "first_seen": "2026-12-23T01:44:43+00:00"
   }
  ]
 }
