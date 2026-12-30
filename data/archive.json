@@ -620,7 +620,7 @@
   "ref": "SECI/C&P/PMC/11/07/2025-26",
   "title": "RfS for setting up Solar PV Power Project for NHAI (Phase-I) under Tariff-Based Competitive Bidding",
   "published": "2026-10-28",
-  "due": "2026-12-28",
+  "due": "2027-01-06",
   "url": "https://www.seci.co.in/tender-details/Ymty"
  },
  {
@@ -718,5 +718,13 @@
   "published": "2026-12-30",
   "due": "2027-01-15",
   "url": "https://www.seci.co.in/tender-details/Y2Jx"
+ },
+ {
+  "id": "SECI000307",
+  "ref": "SECI/C&P/OP/11/0008/26-27",
+  "title": "EPC Tender for Grid-Connected 150 MW (AC) Solar PV Power Plant with 75 MW/ 300 MWh BESS at Aurangabad, Bihar, India",
+  "published": "2026-12-30",
+  "due": "2027-02-04",
+  "url": "https://www.seci.co.in/tender-details/Y2Jw"
  }
 ]
