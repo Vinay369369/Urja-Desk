@@ -1,7 +1,8 @@
 {
- "updated": "2027-01-01T04:06:45+00:00",
+ "updated": "2027-01-01T12:45:54+00:00",
  "status": {
-  "seci": "ok, 15 rows"
+  "seci": "ok, 15 rows",
+  "news:SECI RfS BESS": "failed: HTTP Error 429: Too Many Requests"
  },
  "seci": [
   {
@@ -142,6 +143,41 @@
  ],
  "news": [
   {
+   "title": "NHAI Cancels Tender For 110-Km Rajasthan Highway Maintenance After Rejecting Abnormally Low Bid - Swarajya",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYVEyV0ZYb1VRcHNqbk9ta3NSRGZJdFoyUGVXSG0yUUdQeG5QMTRwamVHQ01iQzlqdlVyRGhUb2hRcWZYVzJHUDJGVU9wRE45WTlXdzJTS1lpUlFxMVVqcm5FVW1SNUVHcXFLZVpWcFlqd3NxSjZrbG9TWjN6bkNfTGhoVWh1YXJGcXNTM1NQbG51Z09lS3NNeE91Ym1ucEdlNlU3TzlqanUwN1F4R2VQTkJvdVpLT1U5V21oaURSNks4Q2JaeGJZYkRHeUFTWG_SAd8BQVVfeXFMUFJMUUFMRDQ5Q0hWaC1mWTRNMTZJSlRyVWVoM3FtLUYtOFBuRFBzT1ZJeXZKTm92RUNQMUJnb1RId3pfYmFxZEhzeFBjeDI5QllOVTBhcVRMYWJLWkdVUTZVSGVGMF9JOVR4X2pyOVdIX2FiaXFYdG5NRVBUQklYRDEyNHd6b2hnMkNINVRuQ0I4SFB4dkFKOG84YkZ1amRrMWlSVG1wSFJLYXF4cVI3MjV0dnFaRmp0b1FocHlMdU1wMzdzSlhXY0xVWElUT2Z4QmloWkpCMXpLeTBoYXE3WQ?oc=5",
+   "published": "2027-01-01T11:10:09+00:00",
+   "source": "Swarajya",
+   "first_seen": "2027-01-01T12:45:54+00:00"
+  },
+  {
+   "title": "NTPC Green Energy Invites Bids For 25.24 GWh Battery Energy Storage Projects Across Six States - Swarajya",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNVW1FUlpUV2ZWd09NREJHMnRBZUJES3VkOE0xQWxrX3A5MmJSUDg0ODBlUGRuNXRpZ3lQMzNhWnFqUGE4NTJub0szQ0RfMlVnRklvNHdneVRkdUNxTmdvb0tDME5oelFnUUNjeVBCX0hDTl9HZnBZRW1YWFhhMFZfajJEalpOMk1BR0ozaGlvWmVjRzFZNlZON2Z6YjFoU0YtM0hZM3ZEMjQya3ZkaS1halhwc3owVEdhZEhyX1k0bUJKMTlyYnpGX241OEPSAdwBQVVfeXFMTUp0c1k1UElRdkdPaFNKcnlKUW1veGpaak55TE8xRjdfazhyaFZJS0prNjU4bnVHZm9ILUtQa3E4WVJiVXgzeWEwTnM0UzJybkxua1RKRXhVZzRsaDZXQnhEdlBjVEM3bjREQk9aWm44LVRvMTRpZnowQ3VHb3E2b2FPUWtkUDByUkNkU2ZxVkxwazhPZGJ3a0FkZGVybE93VUwxNGxySWhzcVVmblNjeXpRLVVMMFNhUHRobE9ac2FIellJMmE1bFNxb0pIZWdRbUpuOFJZTVlRaGJwYQ?oc=5",
+   "published": "2027-01-01T09:40:37+00:00",
+   "source": "Swarajya",
+   "first_seen": "2027-01-01T12:45:54+00:00"
+  },
+  {
+   "title": "MNRE Launches Domestic Solar Cell Procurement Portal - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaGtCSE51TXFEWmkta195S0d5a2owRGVIUHBYQ25LMnNBQzVheGhCUmdsMTlEQ0hQbzJfdVlZYlgweGZNdHl5Z2NFQmJ5bXVxUU84djUzOU5EYWxpNVlKZDVLbFEwdmpuUTIydEFmTXNCT3ZySzNQdXJJVzNSYjhmUzBPTVY?oc=5",
+   "published": "2027-01-01T02:31:03+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2027-01-01T12:45:54+00:00"
+  },
+  {
+   "title": "MNRE Set To Seek Soon Union Cabinet’s Nod To India’s “Rs 50,000 Cr 3rd Phase Green Energy Corridor”: Reports - Industry Odisha",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQcHM1MGpnZG5HTXdEbXRiMEwxYUJ1cVpSV2JRREJ1SXdURUhDQzR0dTZHVWxKeE5ZV0Z4RGFLaGxGSDNNRENMeVlzb19KX2ZKMTdwSzZqSnRnMTdjMHVqbXludUJoYS1LT0l4XzBSQ3pxMHpGZUVOTENnSkZaRWtzU1QwS29VTG9zc09aYWZGQWZfTG5mQTdCbTlTWlZqRkdqVmpJRnZLMXJZcVZoRlFPSGZiTFBFb2ZmbExlWE04MGNOZHhRcF9kcWdPVWxYMFU4SU5weHdn?oc=5",
+   "published": "2027-01-01T00:00:05+00:00",
+   "source": "Industry Odisha",
+   "first_seen": "2027-01-01T12:45:54+00:00"
+  },
+  {
+   "title": "NVVN Invites Bids to Procure Peak Power from Energy Storage Projects - Mercomindia.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNd1k5SnlPZFJ1UWlFVUZzeVRBVXlkYXJEOXJUbWRuNG9XRHJZaE1WZkN4dm1BcnRLNHpJOEVETDBmckxCWExJMTMxa0lIRjVaUkN4bElIdXNVZ3IyTDcxdjNDOVB5TnF0U2FzakU2MHRGVEJhNkNZeU96dnVlLUZBekdiU21wNlFDTlNCNWtULUEtQXhBc1U4?oc=5",
+   "published": "2026-12-31T20:38:25+00:00",
+   "source": "Mercomindia.com",
+   "first_seen": "2027-01-01T12:45:54+00:00"
+  },
+  {
    "title": "SECI Tenders Solar Plus Battery Storage Project in Bihar - Mercomindia.com",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS0dJSkhKdlhtWHpEN2VGNVNnN2FMV0pvX0RQS3JHZkJrcEZBbTktYjlYa1N2Z2NKZXNtOU9YX1FONkVkVWNlUFRGaHE1WTlnLVQ2WHE2Uk85aDZScDVTR254UXRMMVBoVVNqMnNqXzZGMlYyMW9acFVSaTVNd1lDNmF2LXVnZGc?oc=5",
    "published": "2026-12-31T20:38:23+00:00",
@@ -156,18 +192,25 @@
    "first_seen": "2026-12-31T23:44:56+00:00"
   },
   {
-   "title": "Wind Power Tender Tracker | Latest India Wind Auction Results & Tariffs - https://www.mvapulse.com/",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZE5aY1NUVGtNdy1TQk9RUVpCVUdFelVHS2xQRHdpaVBoSVhQNVFBT1ItN05rY2xBUVBPcGxrNGRMSFF5QXZjUDBCRGEyZ2YyajRpZ1dONW1xSXlfdWVmZw?oc=5",
-   "published": "2026-12-31T19:07:16+00:00",
-   "source": "https://www.mvapulse.com/",
-   "first_seen": "2026-12-23T20:55:01+00:00"
-  },
-  {
    "title": "NTPC Green Energy Invites Bids for Battery Storage Projects - Mercomindia.com",
    "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPQ3FLSThRNU9OYUVvSHh4MW03ZGRPOFlJbVFOOWEzMTRfVU9IdTBHaml4dVZIaDg3QVd6N1NrT2NxZllGaUJ6Qmk2WHFGazF2MGl0Rm9ObDlYUnRXcm1SRnVlMzNqSktSV0k5dFBtb0lRbFd1NjZENTBxODVYd2traU9peWRYX05mSk9R?oc=5",
    "published": "2026-12-31T15:51:09+00:00",
    "source": "Mercomindia.com",
    "first_seen": "2026-12-31T18:16:26+00:00"
+  },
+  {
+   "title": "NTPC Green Energy Floats 25.24 GWh BESS EPC Tender - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUWpESEVYcEtWb3pVWVZfT25MaTJZVTNpaHRMTDdvTWQzMzFMUlgxbkxjSzI5dm8zMkk4QmJFMmhTang4cUJhU0NEcEJXbWhlQ2ZYQUtpNldoZFNsMmt5VnprTTZlM2hIVnVYc0NsRUEtY0FxWDM1dFNVX1g2dWozdTlB?oc=5",
+   "published": "2026-12-31T13:36:13+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2027-01-01T12:45:54+00:00"
+  },
+  {
+   "title": "NTPC Green Energy Issues Battery Storage EPC Tenders - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzZEeHBpdlUxMEw0aHdwY3dianRPVTMzOWJIdlFuVUpnOXJDaUI3UXJHZmJELWFBV3g5T1JoSlFBX0ZIamVHUklsUGhfQXFxeExISnBlRXlmeVFTYXdqRFh2dFIzYXd0UDRXaFRKUE9MTUp5VnlXdkZkci00N0ZkWHg5YV8?oc=5",
+   "published": "2026-12-31T13:32:56+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2027-01-01T12:45:54+00:00"
   },
   {
    "title": "SECI Invites Bids to Aggregate 250 Acres for Maharashtra RE Projects - Energetica India Magazine",
@@ -224,13 +267,6 @@
    "published": "2026-12-31T07:58:14+00:00",
    "source": "https://www.mvapulse.com/",
    "first_seen": "2026-12-31T18:16:26+00:00"
-  },
-  {
-   "title": "Ongc+expression+of+interest+power+plant | Tag | energy - ET EnergyWorld",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbGkzcmRlam9RbTh2X1pZSURORTBSUW9UblZSZEJEcnAzODVKYmdRU1M4ZV81eTFfcG0wUm5WYW5RZ0RheHVXa3hJUHhiWU5NYmNnUm9vZGd6RWpCMG9WLTl5aFhJbG5xZjNwZFhucTIwVS13cm5yTVhuMG94T3NUbzhRZF9pYVNTREVoOTNVMlc?oc=5",
-   "published": "2026-12-31T07:47:34+00:00",
-   "source": "ET EnergyWorld",
-   "first_seen": "2026-12-31T23:44:56+00:00"
   },
   {
    "title": "Power Engineering Leadership Opportunities in India - https://www.mvapulse.com/",
@@ -380,39 +416,11 @@
    "first_seen": "2026-12-30T22:30:30+00:00"
   },
   {
-   "title": "ONGC Subsidiary Approves USD 50,000 Equity Investment in US-Based OVL USA - Indian Masterminds",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZkVTQkJUdzJSX3lCSjBHOC1MTk16amVKUDFjNWttM3NQQXFJNTZlcm9jMkZQT2xsSHpka0hlZEt6aTVRMUJVRGNVWjBteUxISl9FLVA1N1d4cS1SQUY2QUJ5WmZ4UDlRSllsdk8xY3ZIczlYeURGUDZ2R21MMjM4UXphcWgwZk1kOXJhVTB5RmZwc3ZDbzJHQk1Ybkc?oc=5",
-   "published": "2026-12-30T20:11:07+00:00",
-   "source": "Indian Masterminds",
-   "first_seen": "2026-12-30T16:38:57+00:00"
-  },
-  {
-   "title": "India increased its BESS tenders by 2.5 times and reached 155.1 GWh installed in 2026 - Energía Estratégica",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaWNEZldnVlhKSzktTHljeVloM3llWnMzX09lTTF0emZka1kzTDN2WG1NVC0tdm5HdXBpT3YtUzN3dWJvS2k4WGNYV0R3UndIV0kwR3Z3bUtHOG93U3oyYk1VVElYdjZmVXlIaW1wVXlnMkdfbnBTblp4dEtES2NjLWlBTkYxYlJ6Wk0wQk1wNEMxX0s2cTZjWUpXTktfUnp2MW9MUy1jcXdpWGtva3ZtaTR4dWJoeEx4aEFkb2pSb09LRG0xS01lcw?oc=5",
-   "published": "2026-12-30T17:42:44+00:00",
-   "source": "Energía Estratégica",
-   "first_seen": "2026-12-31T03:03:29+00:00"
-  },
-  {
-   "title": "Argentina launched the SerCA tender for 2500 MW of firm power with 900 MW for batteries and hybrid renewables - Energía Estratégica",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVFJZdC1ya09JTU03eXlPS193VkdjMnhtTlZzWjhxYnJjYlFKR245RlMzakJ5RWZTUXE1amNudHcxZGZ4dW9FdC1pd1J0OVNhTUV6MEswUU9VbDYwaE5YYndTTTJ5NFNSWHhjdGEyTEhSLWNmZmoteHlxWWxJbllETEdaenVrcWhDR2Jsb01MenJocmpuZ0JmV2hGUy00c0ctdVNCVjA3OFJ6aHRlV0JWOUg4R0ZvRk9LYS1EaDFrR25ZR0EyWi14Y2NIYTgzNUJYdzNhLWZsYVQ4QVppSzFySUtreWM3SlRRS2xZaFh3?oc=5",
-   "published": "2026-12-30T14:26:17+00:00",
-   "source": "Energía Estratégica",
-   "first_seen": "2026-12-31T23:44:56+00:00"
-  },
-  {
    "title": "Power cuts risk in India in 2027? Coal stocks, storage and discom finances raise concern - The Financial Express",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSVUyM0lOM2g2c1BKU05DaG40cm9XdXVuc2NTRHZsNTYydTdrR1JvNzFkeUtsNUlnV3M1eENyMjdlYlhqUjRXODJFOFBEVzdKSzNzRm1PNW1vN19EZzl5Nm1jcUVVRVBTSjJuS285MFBVSlpCZmVROEExNFVqdGk0aXJ6bG02aXlpVi1ZMzkzTmtibTJSX0FfTmR2NzQxU0xmLWEtUU1CMExOTFo3RVUyX1A2U0l5VjlFNVBDNWdjTmlOTTlicXE0YW9GalJlNUhGdkJGTE9aU2JTUlXSAeIBQVVfeXFMUHpmLS14RU8tSkM5cU14akFFVHctUS10SUF0V0c1c2NvUVNCOGg2c1JzZVNTbnNTQWlDSEVmU3pxNEk0eWVfdEo1Vzl5NkZieHR0aDV5MGd0YkJLMnRPam1xM2FLdEZxekxmZmU1bUtMVi0wYXNQZ0JOcWZFbFJzclR4aW16SkJhOGhRRVc5Nldlc1hlZTZvV3dIOHQ2NjUwOEdaYjJzU0lvMUY4alVqX1BnOVFSRGdDRUlJcm1XNzlBQ0hIdGFlQU11bTN2TWtfeGVpRXJzSl83dWVWZDJIZTJrZw?oc=5",
    "published": "2026-12-30T14:03:07+00:00",
    "source": "The Financial Express",
    "first_seen": "2026-12-31T23:44:56+00:00"
-  },
-  {
-   "title": "SECI Invites Bids to Lease Land for Renewable Projects in Maharashtra - Mercomindia.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSkFpNk5BQm52RjBaM2FnNTBYb3VjZk5zWDZCOVpkT3JGMTQyZ1NOTkNTNG9yeDUwck1xVzJTOS1uOFNSekpkS1hsVC1lVGZ1b1BrVHROWnRRTnFQVDF3R2FmQkxFbjdfQUp3RlRTbVdPa09wbjNoQU1rTTNLMlpFcVpfLUNJTTJjSEQ1VWZCa05wTDlkbXJaME8yZVZsdw?oc=5",
-   "published": "2026-12-30T14:02:46+00:00",
-   "source": "Mercomindia.com",
-   "first_seen": "2026-12-30T16:38:57+00:00"
   },
   {
    "title": "REIL Floating Solar and Storage Consultancy Tender Bihar - https://www.mvapulse.com/",
@@ -464,6 +472,13 @@
    "first_seen": "2026-12-30T08:43:08+00:00"
   },
   {
+   "title": "India Energy Storage and Renewable Market Trends 2026 - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMmt3Z0ExRUxVNU1wMTZEdk54Y29ENTB1dzZUSFgwRTdSb2hJZDNYX2otODNjeWpWSUd5aE1IbWhRbGpYU3lqcF9PSFVvam1UTTlpTlhKdWZoS2o3cXNlWXRIaEtEQnZEdENqN25jWUdTbkxSVXNCYnNNQlBfZGcxbmtQVXlEQQ?oc=5",
+   "published": "2026-12-30T07:36:01+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2027-01-01T12:45:54+00:00"
+  },
+  {
    "title": "NLC India Invites Bids for Battery Storage Project in West Bengal - Mercomindia.com",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaGpiOVNYTGc5QmlWLUdUTGhtd1ZMNk1fbDd2YTVocHlzQlZJTV9UbHFjdGtYM1h0TU4wZDlEdV9aWGl5UTl1OHBkZ2U5dmZ6eEtHQ1JNRi1XR3RXRTl6eU9Xby1VbmMzaGluLXY2eWxLY2M0VE1vcDl1YktjYzU1NjVKOTZvLWdkMGhTU0JWYTV5Mjk0X2Y2Mg?oc=5",
    "published": "2026-12-30T05:06:07+00:00",
@@ -499,11 +514,11 @@
    "first_seen": "2026-12-29T20:40:31+00:00"
   },
   {
-   "title": "NLC India Invites Bids for Wind Power Projects in Odisha - Mercomindia.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQazVnRlRyODJ6SUU2YWlwYXMwN0R6a3kwOHdwQjBoV015elZqcXhvUG43cU52Q0hvVG1DTFFzcm9RdHZVZ0xsUUhIdnFnZ2lzbTVPWXFhTm5UdC1nU3FZTFBVZFVPSWJKbXUxbmNoYzVWcFBobWNXWllfSjlobmEyZ0xkeDJSY0hj?oc=5",
-   "published": "2026-12-29T13:40:14+00:00",
-   "source": "Mercomindia.com",
-   "first_seen": "2026-12-31T23:44:56+00:00"
+   "title": "Wind Power Tender Tracker | Latest India Wind Auction Results & Tariffs - https://www.mvapulse.com/",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZE5aY1NUVGtNdy1TQk9RUVpCVUdFelVHS2xQRHdpaVBoSVhQNVFBT1ItN05rY2xBUVBPcGxrNGRMSFF5QXZjUDBCRGEyZ2YyajRpZ1dONW1xSXlfdWVmZw?oc=5",
+   "published": "2026-12-29T17:23:18+00:00",
+   "source": "https://www.mvapulse.com/",
+   "first_seen": "2026-12-23T20:55:01+00:00"
   },
   {
    "title": "Four renewable energy agencies float 103 GW of tenders in five years; commissioning lags - Moneycontrol.com",
@@ -545,20 +560,6 @@
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORmJpSV84dFZHbGFycDZMcUU4S21ENEZHMGZyOVBJY3ZxS1ZLQ2NLOVdtZ2ZnYS1vUnE4UjJiTHU5WXljX3BWbnFyTlk2aGpTdDYtQmdPZDdOWHh5NGhVb1pmLTdkTi16cXBNQU5NMG1UMGVsMnBaZkFoTDNVMHEwcmtrcktJRjZKQlh1YUN4SFFxVjU5RmdmeGxjU1NEQmRGR1VlWXlnX3FMbGV3dDRlZXdUVWNNNndRc2ZlT2JOODhrU3lnU2R3RWRsaFJzUQ?oc=5",
    "published": "2026-12-28T21:07:57+00:00",
    "source": "pv magazine India",
-   "first_seen": "2027-01-01T04:06:45+00:00"
-  },
-  {
-   "title": "Mexico Allocates 9 GW of Solar and Wind Power Projects - Mercomindia.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZHRXTlRSOFlrb2ItMlpGb0gyakNYWGZObXk4MlJNSUNJVDdaMVVmX2pKWVQ2dkFwblBkUFNQUDdOQUszUDFyeXRkc2JtSHNUZ2hUV0ZaSkRCQVNTUU1COW5jbjVIek1vUXZXRmlDMHh0U0l6MkFnUnNvOEJBdFBhUWkweGxzMHprcHc?oc=5",
-   "published": "2026-12-28T11:37:29+00:00",
-   "source": "Mercomindia.com",
-   "first_seen": "2027-01-01T04:06:45+00:00"
-  },
-  {
-   "title": "The Rise of Hybrid Renewable Energy Projects: Integrating Wind, Solar and Battery Storage for Round-the-Clock Power - Energetica India Magazine",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ0dPcXlNZE1jQngtRlN4WkFJUVhBRnVTaHV1aTFlRzZETDVHeDFaOVp4S0hrbnNsQXVwb3lpc3pSWVVITExUWjYtdWhnRTBTZHlncVF2TlBPVVJKcnFVcEk3aGZCWlRLLXJ2Z285ZndQeWNCQkJXdTlXSDl6cmI3T2ZFbW45empaMDIyZUNTcDdZR1JqZWdNdjhKa0U0NzYxMzBZWG9LdW15Z01WVmFaLWpTb09sdkxtQk1xVHd6czdRM094RmJjcWR6TkZJaktXWl9oUXB4NjVJNDJFWjBfdUhKVG5vZDVwV1Y4?oc=5",
-   "published": "2026-12-28T11:01:28+00:00",
-   "source": "Energetica India Magazine",
    "first_seen": "2027-01-01T04:06:45+00:00"
   }
  ]
