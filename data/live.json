@@ -1,7 +1,7 @@
 {
- "updated": "2027-01-02T15:50:43+00:00",
+ "updated": "2027-01-02T20:36:31+00:00",
  "status": {
-  "seci": "ok, 15 rows"
+  "seci": "ok, 14 rows"
  },
  "seci": [
   {
@@ -129,15 +129,6 @@
    "due": "2026-12-31",
    "url": "https://www.seci.co.in/tender-details/Ymt_",
    "first_seen": "2026-12-11T06:56:03+00:00"
-  },
-  {
-   "id": "SECI000299",
-   "ref": "SECI/C&P/MI/00/07/2026-27",
-   "title": "Request for Selection of Collaboration Partner for Trading of Renewable Power available with SECI",
-   "published": "2026-11-20",
-   "due": "2026-12-18",
-   "url": "https://www.seci.co.in/tender-details/Ymt-",
-   "first_seen": "2026-12-11T06:56:03+00:00"
   }
  ],
  "news": [
@@ -149,18 +140,11 @@
    "first_seen": "2027-01-02T08:35:19+00:00"
   },
   {
-   "title": "Renewables to account for over half of India's 835-845 GW power capacity by FY2031: Report - Big News Network.com",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNUhUZVZtMFZBYV9qN0ZyTmFxaGlsUC1zVmFQWm93LW5uUVlIU0gtczU1N01WWmF1MjY5UzNQOVFUVkpXRERfbEZfd2dZSlRRVW1BVEM1cGt6Y1M4X0lnVW5BakIwbXVseklPS1BwSEpEN09ENjNEN0hha016N3NJMXVlc2IybE1JbW5VU2dPZUJIZUtPaHZjWDVkUkZ1eDNSa3ZrVWdUeEl3WXJNNEtEbVdOUExESmpSWFV1SjBGN0pfRHJwRC1VclZNTFBRdw?oc=5",
-   "published": "2027-01-02T07:04:00+00:00",
-   "source": "Big News Network.com",
-   "first_seen": "2027-01-02T15:50:43+00:00"
-  },
-  {
-   "title": "India’s Renewable Energy Sector To Prioritise Storage, Grid Reliability And Project Execution In 2027 – Year-End Story - SolarQuarter",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQb2hUOVZnR1JwcFJFaVZxNFlmVjJvN01ReFVGWUlyMFE0ZXBHdkkyeTFlUm9tQjByMVh4ZG5kSHBsZnNHMDhyNWF0RkQxNWNMRndCMUs5Tmt0M2FYTXoyOWYzWHp1NkpLUkk3RmNXd2p1WU1iZXVfeGpvbTdvTzNLUnJrS3YyYkRPeGJpbHRCbDkyZi1OemlweDdOZ0dCNm10Zm52RTNSdWk0bmZONkVib0hKcFhOOXd5OW9xQkZtelNfZjZRT0o4dWRnaXRTRzcxbmJ5UEU4N2Y4aFF5cUZHMG42dzZrdw?oc=5",
-   "published": "2027-01-02T06:50:48+00:00",
-   "source": "SolarQuarter",
-   "first_seen": "2027-01-02T08:35:19+00:00"
+   "title": "Renewables to account for over half of India's 835-845 GW power capacity by FY2031: Report - ANI News",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPdnJicjFzd3ZMSV83VjZoaDZCUzlnVjZ2YnVtcUlxb0JoT1UxYnhKU3hTX0FZUmRXaldQb042bkhvZzhJdGhEUzhsSHRLWnNUN2ppWWRkYS1rU01IaW1QUVdZUnRydlNBNU5GNjRhR1Y2UnFfb1FVX3U0VVo2TWlxQnRldlg0dWR3a3RTeWUtbzR3dlNBdFhzUFFxZWZiOUxpV0UtbEpTSjRwMFlPaHdYWEJEQVUwMmY0c0NPbVBwYVJ4V1dtVThDVnk1UFBfcy0tWHowQ0ItSQ?oc=5",
+   "published": "2027-01-02T06:47:00+00:00",
+   "source": "ANI News",
+   "first_seen": "2027-01-02T20:36:31+00:00"
   },
   {
    "title": "NLC India Invites Bids For 300 MW Solar Project BoS Works In Gujarat - SolarQuarter",
@@ -203,20 +187,6 @@
    "published": "2027-01-01T23:53:23+00:00",
    "source": "Projects Today",
    "first_seen": "2027-01-02T08:35:19+00:00"
-  },
-  {
-   "title": "Mahagenco Renewable Energy invites bids for consultancy services for green hydrogen and ammonia project at Uran - Projects Today",
-   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNR0p6TU14VEQzalo1dkhrdFN5MTJuNkRCeF9NdGNUU0J2dHdYcERYMDk4ZWx0UlZHRjA3T1kwTlJXTGpqREVPeXNjZTRXaDhxUnU4OXljdnhia2YwUzZnY0V6UHFrcndkV3hvLS12dGFpYTd6QVg0ajE4cm1PUThrVW1WSGJ2RzFuWHZESzEzblhaN3hER1RQUGk4alE5Y216U2p5OW9oZ0tmS2M0NmZPbDdGS3N4SHRianlXT19oeEJwa09ONTlMZGhSQ1VOSGkxcjlVb2prVWNWekg3aHRlX3JmQQ?oc=5",
-   "published": "2027-01-01T20:26:42+00:00",
-   "source": "Projects Today",
-   "first_seen": "2027-01-02T08:35:19+00:00"
-  },
-  {
-   "title": "NHAI Cancels Tender For 110-Km Rajasthan Highway Maintenance After Rejecting Abnormally Low Bid - Swarajya",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPYVEyV0ZYb1VRcHNqbk9ta3NSRGZJdFoyUGVXSG0yUUdQeG5QMTRwamVHQ01iQzlqdlVyRGhUb2hRcWZYVzJHUDJGVU9wRE45WTlXdzJTS1lpUlFxMVVqcm5FVW1SNUVHcXFLZVpWcFlqd3NxSjZrbG9TWjN6bkNfTGhoVWh1YXJGcXNTM1NQbG51Z09lS3NNeE91Ym1ucEdlNlU3TzlqanUwN1F4R2VQTkJvdVpLT1U5V21oaURSNks4Q2JaeGJZYkRHeUFTWG_SAd8BQVVfeXFMUFJMUUFMRDQ5Q0hWaC1mWTRNMTZJSlRyVWVoM3FtLUYtOFBuRFBzT1ZJeXZKTm92RUNQMUJnb1RId3pfYmFxZEhzeFBjeDI5QllOVTBhcVRMYWJLWkdVUTZVSGVGMF9JOVR4X2pyOVdIX2FiaXFYdG5NRVBUQklYRDEyNHd6b2hnMkNINVRuQ0I4SFB4dkFKOG84YkZ1amRrMWlSVG1wSFJLYXF4cVI3MjV0dnFaRmp0b1FocHlMdU1wMzdzSlhXY0xVWElUT2Z4QmloWkpCMXpLeTBoYXE3WQ?oc=5",
-   "published": "2027-01-01T11:10:09+00:00",
-   "source": "Swarajya",
-   "first_seen": "2027-01-02T15:50:43+00:00"
   },
   {
    "title": "NTPC Green Energy Invites Bids For 25.24 GWh Battery Energy Storage Projects Across Six States - Swarajya",
@@ -485,13 +455,6 @@
    "first_seen": "2026-12-30T22:30:30+00:00"
   },
   {
-   "title": "India increased its BESS tenders by 2.5 times and reached 155.1 GWh installed in 2026 - Energía Estratégica",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaWNEZldnVlhKSzktTHljeVloM3llWnMzX09lTTF0emZka1kzTDN2WG1NVC0tdm5HdXBpT3YtUzN3dWJvS2k4WGNYV0R3UndIV0kwR3Z3bUtHOG93U3oyYk1VVElYdjZmVXlIaW1wVXlnMkdfbnBTblp4dEtES2NjLWlBTkYxYlJ6Wk0wQk1wNEMxX0s2cTZjWUpXTktfUnp2MW9MUy1jcXdpWGtva3ZtaTR4dWJoeEx4aEFkb2pSb09LRG0xS01lcw?oc=5",
-   "published": "2026-12-30T17:42:44+00:00",
-   "source": "Energía Estratégica",
-   "first_seen": "2027-01-01T20:34:53+00:00"
-  },
-  {
    "title": "Argentina launched the SerCA tender for 2500 MW of firm power with 900 MW for batteries and hybrid renewables - Energía Estratégica",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVFJZdC1ya09JTU03eXlPS193VkdjMnhtTlZzWjhxYnJjYlFKR245RlMzakJ5RWZTUXE1amNudHcxZGZ4dW9FdC1pd1J0OVNhTUV6MEswUU9VbDYwaE5YYndTTTJ5NFNSWHhjdGEyTEhSLWNmZmoteHlxWWxJbllETEdaenVrcWhDR2Jsb01MenJocmpuZ0JmV2hGUy00c0ctdVNCVjA3OFJ6aHRlV0JWOUg4R0ZvRk9LYS1EaDFrR25ZR0EyWi14Y2NIYTgzNUJYdzNhLWZsYVQ4QVppSzFySUtreWM3SlRRS2xZaFh3?oc=5",
    "published": "2026-12-30T14:26:17+00:00",
@@ -560,6 +523,34 @@
    "published": "2026-12-30T02:32:46+00:00",
    "source": "https://www.mvapulse.com/",
    "first_seen": "2026-12-31T23:44:56+00:00"
+  },
+  {
+   "title": "India commissions just 1,060 MWh of 12,230 MWh VGF-backed BESS - Power Peak Digest",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1rVnlETjRYSFVxaXBSXzVSaXJUaVhWdjJJMHJpckJUSjY0R1NUWl9RXzkwRmZROGUxTlBnMi11MTBZSVl0ZWpsLUc1ZXBjTEJvcExGd2VCZmJ0dFRZeFUxZ0NQZy1jMEROdnFMRExxVVdlNUZsTmJaby1Bdw?oc=5",
+   "published": "2026-12-29T23:00:54+00:00",
+   "source": "Power Peak Digest",
+   "first_seen": "2027-01-02T20:36:31+00:00"
+  },
+  {
+   "title": "Sembcorp stock wins 200 MW in India's storage-backed auction - AD HOC NEWS",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNG1pN0lRRGRoekx1aU5SdmFYVUU3eUVUcXNWOU1zOGY2QlFYNzI1R2huWFRVNkZlbXlFU1l5VWRhcUxlbmQzV3ptY3otSERDVV84aFJYekdUM3F2VkcxMjRpR2pOTUFONWVtQTJaOWpsQjZ3MFR5UWZiaWJIdHdSYlZjMTlRTFZxVTJ3RnNXZlBYOXB0ejRhd1FiUUJNZkZtRW5KdW9SX09TVWRnOXNmNnhLT2lLZ2JQdnEzdjF1QUs?oc=5",
+   "published": "2026-12-29T19:16:23+00:00",
+   "source": "AD HOC NEWS",
+   "first_seen": "2027-01-02T20:36:31+00:00"
+  },
+  {
+   "title": "NTPC Green Energy: Deepak C. S. ceases to be Company Secretary after transfer - PSU Connect",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYkFPYm13ZHFuR0pjQlRRbk1ta2hiQWpUMHN1elEyakR4UUZzRWVCaVh1ZjV4UmxkVjMtYmFZaU9McVJ2UTBEV1YyRmZlOWZFcS1mQ3NPNGt6b1Jzc1hseS1HOEx3YmltaFdRamhsSlIydHNoUFI2ZEttMW91TmpLdW40TF90RjExMkU1cnIwbjFkUGFUSEltSVhnSWhDM240MzB3X25EZmxWWHc1OXNDcmJRQ0k2Zw?oc=5",
+   "published": "2026-12-29T13:30:00+00:00",
+   "source": "PSU Connect",
+   "first_seen": "2027-01-02T20:36:31+00:00"
+  },
+  {
+   "title": "Four power PSUs floated 103 GW tenders in five years; implementation gaps persist - Moneycontrol.com",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNUFA1cjF4OVBzOHJvVjVTQ0E3YzJMYTJ3VW8zREFxVmdrY1BBV0xic0V6QnFFZ3lwX1ZvekY2Z3N5QTlfdVoxWVZjSkphMmdUUDlBT3dyN2lNSnpkbk5oMUhHd0VuYXliSm9QZWtVa3F4N3Z2ZEE4MDY3OXh2cGNlcHZwcFhGV295bkJ5WXU4ckRCWVlGdWk0ck1NUDlLamVKUFlYVzdUUGF4VmFxaGN2ZXd2WWNzNGc4NUxmSlBmeXoxYU4yYVlORzZzRF9DWDBJWWJDN1pfMER6Q0930gHiAUFVX3lxTE9MdUJlZnVHajRUa0FTS1lHZ0E0MUt1QURhLTRFbFBFVE1pRzdETXA1SXd5ck9nRzRjNzA3ZzA2c0tacGhndzZLVk9zSnhBNXplTTNvNXBmRGhTOHktd3lSd010VldfVTU2bVBiVS1zYkkxTy1iemR5aGJqMVFBR3pVMjV3a0pNZkl4NTU1Z0FkM1l6X2tMOEJFZVN2c014cHlhQUNUUW81SGhncENRZUFHQTd2V1l6ekRxWDl4S0owTkZWemVvV0RnbnUydl9UaFhZV1JFMFFrTG1BNlE0RklqM3c?oc=5",
+   "published": "2026-12-29T13:28:04+00:00",
+   "source": "Moneycontrol.com",
+   "first_seen": "2027-01-02T20:36:31+00:00"
   }
  ]
 }
